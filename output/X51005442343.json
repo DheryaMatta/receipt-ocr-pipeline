@@ -1,0 +1,29 @@
+{
+  "file": "X51005442343.jpg",
+  "overall_confidence": 0.6666,
+  "store_name": {
+    "value": "YOnG TAT HARDWARE TRADING",
+    "confidence": 0.5264,
+    "flagged": true
+  },
+  "date": {
+    "value": "13/03/2018",
+    "confidence": 0.4773,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "102.00",
+    "confidence": 0.9961,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Time;0",
+      "price": "12.41",
+      "confidence": 0.3318,
+      "flagged": true
+    }
+  ],
+  "raw_text": "N267 | YOnG TAT HARDWARE TRADING | {JM0292487-D) | NO 4,JALANPERJIRANAN D, | TAMAN AIR BIRU: | 81700 PASIR GUDANG | JOHOR, | TeL | 07-2514733 | FAX . 07-2614733 | YONGTATI9@YAHOQ.COMMY | GST ID | 001570349055 | TAXJNVQICE | Doc Np | CSODQ3SB6Z | Date;  13/03/2018 | Cashier | USER | Time; 12.410 | Salesperson | Ref. | (GST) | (GsT} | Item | Atx. | 8Price | 9Price | Amacint | Tai | 3603 | 1.Q0 SHTS | 67.02 | 72.00 | 72 DQ | 0.8pR | 59\" | 60\" AR RED TASKET | Slci | otab | 72,00\" | Total Sales | 'Exchuding GGST) | 67.92 | piscount | Q,00 | Total GST | 4.,08 | 0.OO | Tota | Saiee (I)c [usive of GET) | 72.00 | cASH | 102.00 | Change | 30,00 | GST SUMMARY | Id Code | Aint (RW) | Tax(RM | SR | 67.92 | 4.08 | Total | 67,92 | 4,03 | GOODS SOLD ARE NCT RETURNABLE; | THANK Yol | Roundig"
+}

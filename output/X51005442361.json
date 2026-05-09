@@ -1,0 +1,35 @@
+{
+  "file": "X51005442361.jpg",
+  "overall_confidence": 0.7222,
+  "store_name": {
+    "value": "Ao3o96",
+    "confidence": 0.1719,
+    "flagged": true
+  },
+  "date": {
+    "value": "2018-03-23",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "593,10",
+    "confidence": 0.9948,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "SR",
+      "price": "259,90",
+      "confidence": 0.4946,
+      "flagged": true
+    },
+    {
+      "name": ",35",
+      "price": "19,32",
+      "confidence": 0.6431,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Ao3o96 | Morganflelde | Hona o Stichy | fimeless Kitchenette Sdn Bhd | Conipany | 1174703-K | GST Reg no | Oood 6771 0976 | Lot 50, Floor T2,Sky Avenue Genting Highlancke | Pahang , 69000 Pahang Halaysla | Guest Check | Invoice no; 000039121 | Date; 2018-03-23 | Gashjer | Mizan Genting Server | Upen ; | 18;4334 | Table: 25 | Pax; | R7bs Platter | SR  259,90 | Maughty Spare Rib | Fu] 1 | SR   106. 90 | Slab | Apple | 350r} | 13.90 | Spur Apple Mojito | 1B.90 | Berry | Aust Rib-eye Steak | 1 | 24 | 3 | Frulty Garden Salad | H# Asahi  1+1/2 | 77 . 80 | Sub-totaf | 593,10 | (Incfusive) GST  6k | 33,57 | Tota] | 19,32,35 | Total: | 593.10 | GSi_Summ | Aut | \"ax(kh | SR= | 559 | 0,Q0 | @onea | Easy"
+}

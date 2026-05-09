@@ -1,0 +1,29 @@
+{
+  "file": "X51005230616.jpg",
+  "overall_confidence": 0.4875,
+  "store_name": {
+    "value": "Dr.",
+    "confidence": 0.4394,
+    "flagged": true
+  },
+  "date": {
+    "value": "18/01/2018",
+    "confidence": 0.5932,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "39,47",
+    "confidence": 0.43,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "N.3, Jalan SS21/400 Petal ing Jaya",
+      "price": "39,47",
+      "confidence": 0.48,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Dr. | 190 | Gerbang Alaf Restaurants Sdn Bhd | (65351-M) | foraerly known as | Golden Arches Restaurants Sdn Bhd | Licensee of McDonald 's | Level 6 | Bangunan TH, Damansara Uptown3 | N.3, Jalan SS21/39,47400 Petal ing Jaya | Selangor | (GST  ID No: 000504664064 = | McDonaId 's Petronas Tanan Melati OT | Te] Mo _ | 03-4147-3107 | TaX INVOICE | HFY Side | 1 | InVa | ~141900016842 | ORD \"90 ~REG #19-  18/01/2018 17:09:21 | QTY ITEM | TOTAL | 2 | M SpicyDeluxe | 25 . 40 | 2 | M Coke | 2 M Fries | M Gri IChicBgr | 12.50 | M Coke | M Fries | Sma ] 1 | Cone | 1,00 | Takedut Total | (inc| GST) | 38. 90 | Tota| Rounded | 38. 90 | Cash Tendered | 50 . 00 | Change | 11.10 | TOTAL INCLUDES 6X GST | 2.20 | Iove to hear your feedback= | Visit | www . mcdfeedback .com .My | OR | Down load My McD Feedback | from | Google Play/App Store | to share your experience | Thank  You ad Please Come Again. | 'Jstomer Service HotIine | 03-2726-5600"
+}

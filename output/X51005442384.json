@@ -1,0 +1,47 @@
+{
+  "file": "X51005442384.jpg",
+  "overall_confidence": 0.4166,
+  "store_name": {
+    "value": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "58.20",
+    "confidence": 0.2497,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "19 Mat 2018",
+      "price": "18.26",
+      "confidence": 0.8936,
+      "flagged": false
+    },
+    {
+      "name": "Tata} Amount",
+      "price": "8.20",
+      "confidence": 0.6428,
+      "flagged": true
+    },
+    {
+      "name": "@5T @896",
+      "price": "0.48",
+      "confidence": 0.2067,
+      "flagged": true
+    },
+    {
+      "name": "Nett Tatal; S",
+      "price": "8.20",
+      "confidence": 0.4815,
+      "flagged": true
+    }
+  ],
+  "raw_text": "UNIHAKKA INTERNATIONAL SDN BHD | 19 Mat 2018 18.26 | (867338-L} | 12, Jalan Tampoi 7/4,Kawasan Pernduskian | Tampoi,81200 Johor Bahr,Johor | TAX INVOICE | Involce | 0818031902160324 | Item | Qty | Tota | 5R  100700u00001 | Chlcken | 52.70 | 52.70 | SR ICm1dooquoe0 | S6,50 | 55,50 | Tata} Amount: $8.20 | @5T @896: $0.48 | Nett Tatal; S8.20 | Payment Mode | Amaunt | CASH | 58.20 | Change | S0,00 | GST Summaly | Amauintts] | Toxls] | Sx-GST069 | 7.74 | 0.46 | 35T REG #dQ0b58t95584 | BAR WANG | RICE@PERMA6 JAYA | {Prlce Inclustve OI @ST) | Thank You | Come Ageinl | Like and Fpllow Us oh | acebookl | Facebaok com BarlangRlce | Apzvi | | Yege"
+}

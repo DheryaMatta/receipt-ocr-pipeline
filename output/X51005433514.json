@@ -1,0 +1,41 @@
+{
+  "file": "X51005433514.jpg",
+  "overall_confidence": 0.7382,
+  "store_name": {
+    "value": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "03 Mar 2016",
+    "confidence": 0.812,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "97.10",
+    "confidence": 0.4026,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "03 Mar 2016",
+      "price": "18.22",
+      "confidence": 0.712,
+      "flagged": false
+    },
+    {
+      "name": "Amount",
+      "price": "58.20",
+      "confidence": 0.9354,
+      "flagged": false
+    },
+    {
+      "name": "otal",
+      "price": "8.20",
+      "confidence": 0.4446,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Hi 3022 | UNIHAKKA INTERNATIONAL SDN BHD | 03 Mar 2016 18.22 | (887388-U) | Jaiah Tampoi 7/4,Kawvasan | erindusttian | 'ampoi, 81200 Johor Bahru,Johor | TAX INVOICE | Invoice # | OR18030302170430 | Iem | Qt | Total | SR !00To000do35. | Meat + 3\" | 97.10 | 57.f0 | SR IQQTOOOOOOt6- Vegetable | S1.f0 | 51.10 | Amount: 58.20 | GST @3%= | SQ,48 | Nelf | otal: $8.20 | Payment Mode | Amount | CASH | Sa.20 | Change | SO,00 | GStSumiary | ArnjikinArsI | Tzxs} | GST #t% | GSt REG #000856195584 | WANG RICE@PERMAE JAYA | (Price Inclusive Of CST_ | Thank You | Come Againl | Like &nd Follow Us on Facebodkl | Facebock-com BarWangRice | Vece | Total | BAR"
+}

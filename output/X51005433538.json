@@ -1,0 +1,35 @@
+{
+  "file": "X51005433538.jpg",
+  "overall_confidence": 0.8477,
+  "store_name": {
+    "value": "UNIKAKKA INTERNATIONAL SDN BHD",
+    "confidence": 0.9488,
+    "flagged": false
+  },
+  "date": {
+    "value": "12 Mar 2018",
+    "confidence": 0.8206,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "8.20",
+    "confidence": 0.7737,
+    "has_keyword": true,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "12 Mar 2018",
+      "price": "18.19",
+      "confidence": 0.7206,
+      "flagged": false
+    },
+    {
+      "name": "GST @6%6",
+      "price": "50.46",
+      "confidence": 0.436,
+      "flagged": true
+    }
+  ],
+  "raw_text": "702047 | UNIKAKKA INTERNATIONAL SDN BHD | 12 Mar 2018 18.19 | {867388-U} | 12, Jalan Tampol 7/4,Kawasan | erindustrlan | Tampoi,81200 Johor Bahru,Johor | TAXINVOICE | Involce # | OR18031202170432 | Iten | At | SR 100100000035- | Meat | 3 Vege | S7.10 | 87,10 | SR IQC100000015- Vagotable | 51.10 | Si,id | Total Amount; $8.20 | GST @6%6: 50.46 | Mett Total; S8.20 | Payment Mode | Amount | CASH | 98.20 | Change | S0.00 | ast summnary | Anount } | Taxts} | SR=GST @E% | 0.28 | GST Re@ #000856195584 | BAR WANGRICE@PERMAS JAYA | (Piice Incluslva Oi 9ST} | Thank You | Cpre Agaln} | Like and Folfow Us on Faceboakl | Facebook com BarWangRlca | Tola"
+}

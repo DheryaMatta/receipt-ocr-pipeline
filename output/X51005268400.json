@@ -1,0 +1,29 @@
+{
+  "file": "X51005268400.jpg",
+  "overall_confidence": 0.733,
+  "store_name": {
+    "value": "RESTORAN  HASSANBTSTRO",
+    "confidence": 0.7041,
+    "flagged": false
+  },
+  "date": {
+    "value": "12/28/201",
+    "confidence": 0.5682,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "15.00",
+    "confidence": 0.9267,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "ZR",
+      "price": "15.00",
+      "confidence": 0.9767,
+      "flagged": false
+    }
+  ],
+  "raw_text": "RESTORAN  HASSANBTSTRO | NO.2-1-1 | JALAN | f TIA PRINA 0 | U | 13/4 SETT' | M AN  401 70 | SHA | | N AM | SEL#CUbdIR | KIRIIRERIXSX*IKTIIRKKRIsKKKKAII | Tax LNVOICE | Kr*XIXXXKIXIXIXXX | KIKXRIKKIXKXXXIKIIIRIK | TERHTNAL | Cl | CASHIER | HASSAN | BILL NQ | C1-0170718 | MATE | 12/28/201/ |0:17:32 PH | TOKEN | Ct1 | TABLE | CT | Prc | ~ | @ty | U.Pi ice | GST | MAKANAI; | 1S. () | 15.00 ZR | Total  Items | Total Qty | Sub Tatal | RM | Discount | RM | 15.00 | 0,00 | Tota| Exch.6* GST | GST 6* | RN | 15. 00 | Tota|   Inch.6* GST | RH | 0,QQ | Rounding | RH | 15,00 | 0.Q0 | CASH | RH | CHANGE | 15.Q0 | RH | 0_ | Oq | Thank Yuu;Cqne Aqa In | 2017-12-28 22: 17PM | Total"
+}

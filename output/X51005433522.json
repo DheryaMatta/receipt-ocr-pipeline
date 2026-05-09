@@ -1,0 +1,41 @@
+{
+  "file": "X51005433522.jpg",
+  "overall_confidence": 0.4789,
+  "store_name": {
+    "value": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "confidence": 0.869,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "58,20",
+    "confidence": 0.5677,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "10 Mar 2O18",
+      "price": "18.24",
+      "confidence": 0.6689,
+      "flagged": true
+    },
+    {
+      "name": "GST @8%",
+      "price": "0.48",
+      "confidence": 0.482,
+      "flagged": true
+    },
+    {
+      "name": "otal; #",
+      "price": "8,20",
+      "confidence": 0.8303,
+      "flagged": false
+    }
+  ],
+  "raw_text": "UNIHAKKA INTERNATIONAL SDN BHD | 10 Mar 2O18 18.24 | {867388-U) | 12, Jalan Tampoi 7,4,Kawasah Perindustrian | Tampoi,81200 Johor Bahru,Johor | TAX INVOHCE | Invoice | OR18031002060274 | Itam | Dtv | Totab | SR 1Q0100000035 | Meat + | S.10 | S2.10 | SR IQot00000015- Vegetable | S1.t0 | S1.10 | AMount: 58.2C | GST @8%: $0.48 | Nett \" | otal; #8,20 | Payment Moda | Amount | CASH | 58,20 | Change | #o,00 | Summary | AMoUnt{s) | Taxe} | SR=GSTeax | 0.48 | 9Sj REG #00u656105584 | BARWANGRICE@PERMAS JAYA | (Prlce Inclysive Ol GST) | Thank You | Come Againl | Like and Follaw Us on Facebogkl | Farebook; | com 8arangRica | 0o3ozo | Vege | Total"
+}

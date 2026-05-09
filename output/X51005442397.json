@@ -1,0 +1,29 @@
+{
+  "file": "X51005442397.jpg",
+  "overall_confidence": 0.6906,
+  "store_name": {
+    "value": "4oz{zg",
+    "confidence": 0.3244,
+    "flagged": true
+  },
+  "date": {
+    "value": "25-03-2018",
+    "confidence": 0.7553,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "10.00",
+    "confidence": 0.9922,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "25-03-2018.19 AM",
+      "price": "09.42",
+      "confidence": 0.6553,
+      "flagged": true
+    }
+  ],
+  "raw_text": "4oz{zg | Triple Six Foint Enterprise 886 | No 14816 .alan Perinas 4/3 Bandar Bary Pemas | Tel | 010-7574886 | Receipt no: REC-0015016 | Date_ | 25-03-2018 09.42.19 AM | Payment Type: Cash | Receipt | {RecciplNc. | REC 0Q12018} | QTY | ITEM | PRICE | TOTAL | (RM} | (Rm) | 2x | Hey Song | 4.30 | 7.60 | Camellia green | tea 580ml | {Disc: | DOOO) | Diszount | '00 | Total Arrount | 60 | Tendered | 10.00 | Change | 2.40 | Ja} | 255"
+}

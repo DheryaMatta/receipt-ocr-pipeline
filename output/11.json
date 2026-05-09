@@ -1,0 +1,22 @@
+{
+  "file": "11.jpg",
+  "overall_confidence": 0.4693,
+  "store_name": {
+    "value": "WHOLE",
+    "confidence": 0.7774,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "2.69",
+    "confidence": 0.6306,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [],
+  "raw_text": "WHOLE | FOODS | SHARON | RD _ | TORTILLA\" $ | CrGe FREE | ALL | VHIT | BLACK @EAnS | Frozen #angoes | 160 | Uho [ e | Strauberr | es | 99 | 06 | LF COTTAGE CHEE | 49 | HAMI MAKI FILLETS | 8 . 99 | Vc | 52 | of f | (1 } VC | Fin | 00 - | Cal [fornla | Harvest | 2.69 | 08 | 16 | Y9 | lb | Tare | PLUHS | BLaCK | CV | 2.15 | ITeH | 4040 | NHP | SLICED OVEN | Ro | 3 99 | NHP SLICED HICKORY | 3 99 | 64 | [b @ | 99 | (b | tare | 01 | gaLA | APPL [ s | 0g | 3 26 | ITEH | 94135 | \"M | TaX | 93 | BAL | 45 _"
+}

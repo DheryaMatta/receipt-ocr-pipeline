@@ -1,0 +1,29 @@
+{
+  "file": "19.jpg",
+  "overall_confidence": 0.8019,
+  "store_name": {
+    "value": "Gfve",
+    "confidence": 0.4761,
+    "flagged": true
+  },
+  "date": {
+    "value": "10/16/21",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "157.29",
+    "confidence": 0.9295,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".45",
+      "price": "11.22",
+      "confidence": 0.7176,
+      "flagged": false
+    }
+  ],
+  "raw_text": "Gfve | survey | yout | xfeo9ecK7885y94k | col | Walmart | 853 | 56765141 GoNE | UE #eS FL' | \u20ac \u20ac | ST_ 00879 G\"i 009026 TEI  26 TR# | GiLL COvE}   471785390027 | FIERR COIGE | 077925600194 | 38 | CERY #ORf 0 3787o7e01 | 2.4 | N | 682 52416 | \"{rnzf | ~SrjotaL | 34 | Ta 1 | Ro ~ | SHOAPINGGS | 1 | 3 | 1 | 0_ | SP_cird REDEPTIC | 35.05 | ACCOUNT | 0246 | Beg Bal | Ed Bal | 157.29 | 35.05 | 122.24 | # ITEIS su | IC  6949,.6652 E322 EOO] 1705 | ww Frices | You Can | Evecy Day | 10/16/21 | talnart _ | Thark | KTNARIL | 2000 | 33898 | 02422 | Tra | Tnst _ | 11.22.45"
+}

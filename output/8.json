@@ -1,0 +1,35 @@
+{
+  "file": "8.jpg",
+  "overall_confidence": 0.4214,
+  "store_name": {
+    "value": "Conc",
+    "confidence": 0.3593,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "89.13",
+    "confidence": 0.9048,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "A7 TaX",
+      "price": "8.50",
+      "confidence": 0.3926,
+      "flagged": true
+    },
+    {
+      "name": "E2 Tax",
+      "price": "3.76",
+      "confidence": 0.4302,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Conc | Thornton | #629 | 16375 | Washington St _ | Thornton, CO 80023 | 2X Member | i! Fp62g EREA5T | 23.99 E | 673919 FF BS | 49 E | 633561 KS DICED ToX | 6. | 967596 JACKORGSALSA | 2.97 E | 2 4.29 | 12.87 \u20ac | 878137 18CT EGGS | 6.29 E | 77053 GRAPE_ ToHaTO | 404609 ECO HALF PaN | 6.49 A | 55992 GRND TURKEY | 18.47 | E | 263423 CHPD CNION | 3.59 | 22101 HonT JacK 2t | 4.45 E | subtotal | 85.61 | TaX | 3.52 | 89 | xxkx]  TOTAL | Check  lexber Prntd | 89.13 | CHANGE | 0.00 | A 8.507 TaX | 481 | E 3.762 Tax | TOTAL Tax | # | TOTAL NUHBER | TTeNS SOLD | BTzoon 15;442 | 172 14 | OPt; 19 Name: FEFPR | Thank | You! | Please | Come | A9ain | Hhse:629 Trm:4 Trn:172 OP:14"
+}

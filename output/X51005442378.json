@@ -1,0 +1,35 @@
+{
+  "file": "X51005442378.jpg",
+  "overall_confidence": 0.418,
+  "store_name": {
+    "value": "TQFCR SHOPPING WTH mYNEWS.crm}",
+    "confidence": 0.3199,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "20,00",
+    "confidence": 0.9342,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "CASH MYR",
+      "price": "20,00",
+      "confidence": 0.9842,
+      "flagged": false
+    },
+    {
+      "name": "23 /03/2018.40 AM",
+      "price": "9,34",
+      "confidence": 0.6731,
+      "flagged": true
+    }
+  ],
+  "raw_text": "TQFCR SHOPPING WTH mYNEWS.crm} | PAGOH REST AND SERVICE AREA | LOT R1, KWS REIAT & RAWATFAGOH ARAII UTARA, | SIMPANG AMPAT PAGOH, LEBUHRAYA UTARA SELATAN, | 84600,PACOHt,JOHOR | mVNEWScarellne | 180088 1231 | myNEWScareline@mynews cam,my | MYNEWS RETAIL SB(3052\"5-4 FKA BiSOM STORES 58 | TAY REG | DCBP 000709361664 | PRICE | DISC | 4MT | JALAM JALAN | IO.I | 0,0 | 10.0 ZRL | sije TOTAL | 10.00 | GRAND TOTAL | 10 CC | CASH 20,00 MYR | 20.00 | CHANGE OUE | {O.00 | TQTAL QTY | Zal | 0% GOODS | 10.DO | TAX : G.0o | 23 /03/2018 9,34.40 AM | BILL 18550 | 389 | 4768 | 2303180113 | PRICE !S GST INCLUSIVE | Aozus | (Maalal)"
+}

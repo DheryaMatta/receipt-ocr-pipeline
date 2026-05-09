@@ -1,0 +1,29 @@
+{
+  "file": "X51005433548.jpg",
+  "overall_confidence": 0.5437,
+  "store_name": {
+    "value": "PASAR MINI  JIN SEHG",
+    "confidence": 0.4359,
+    "flagged": true
+  },
+  "date": {
+    "value": "03/03/18",
+    "confidence": 0.4564,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "38.80",
+    "confidence": 0.7388,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "ZRL",
+      "price": "2,40",
+      "confidence": 0.9171,
+      "flagged": false
+    }
+  ],
+  "raw_text": "{103os | PASAR MINI  JIN SEHG | 379_ | JALAN PERMAS SATU_ | BANDAR BARU PERMAS  JAYa | 61750 PLENTONG | JOHOR _ | 07-3874904 | {co | NO _ | JN019536B-D) | QST  Mo _ | 00r150511616) | TAXINV: 001-1541798 | 03/013/18 | Gashier | CASHIER | VEGETABL ES | 16,\u20ac0 ZRL | TELUR | TELUR MASIN | 2,40 ZRL | VEGETABLES | Bo ZRL | GL STEWED PORK 2560_ | 6,80 | agtan Ikpn SARDIN 425G | iten Count | SURTOTAL : | 38.80 | TL:RM | 33.80 | CST | 0,77 | Payment Detai15 | CASH | 50 , 0d | CASH QHANQE | 16,20 | 03/03/18 RO;1E #001-1541798# | GALHIER | GSTT   Stmmary | Amount (EM) | ax(RH _ | @N | 13.60 | ZRL | '@o# | 20.20 | Thark YQu | lease | cOle agajri | GQOIS SOLD ARE NOT REFUNDABLE"
+}

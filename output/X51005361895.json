@@ -1,0 +1,35 @@
+{
+  "file": "X51005361895.jpg",
+  "overall_confidence": 0.6559,
+  "store_name": {
+    "value": "FuYI MINIACARKET",
+    "confidence": 0.065,
+    "flagged": true
+  },
+  "date": {
+    "value": "25/01/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "50.00",
+    "confidence": 0.9026,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "1;PM",
+      "price": "22,56",
+      "confidence": 0.7288,
+      "flagged": false
+    },
+    {
+      "name": "KOTA}",
+      "price": "8.49",
+      "confidence": 0.5405,
+      "flagged": true
+    }
+  ],
+  "raw_text": "FuYI MINIACARKET | 3 BR Na : 01934832 | NS 43-45-47G, | TAMAN_ | LOK, 458Q0 | DezaNcory | BES | XUALA | 03-J379 1851_ | GST No, | 00160+310720 | 25/01/2018 | 1;22,56PM | TAX INVQICE | TRN: 1CRO576494 | COUNTER | 1 | CASHIER: HOCK | aty UOM | U.Price | Amt | Amt Inc Tax Code | 013 SUMMER CUP 40X230ML | KOTA} 8.49 | 8.49 | 9.00 | SR | @ST 69 + | 0,51 | #Total | 1,00 | 9.00 | Total Includes GST 6%k | 9.00 | Customers Pavment | Cash | 50.00 | Change | 41.00 | GST Summary | Amount | Tax | SR | 8.49 | 0.51 | #Goods sald are not returnable | Thank you for shoppirig at | FUYI MINI | MARKET | Qty:"
+}

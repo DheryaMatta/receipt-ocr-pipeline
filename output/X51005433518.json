@@ -1,0 +1,35 @@
+{
+  "file": "X51005433518.jpg",
+  "overall_confidence": 0.5668,
+  "store_name": {
+    "value": "A0zoz6",
+    "confidence": 0.1867,
+    "flagged": true
+  },
+  "date": {
+    "value": "07 Mar 2018",
+    "confidence": 0.8728,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "58.20",
+    "confidence": 0.641,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "07 Mar 2018",
+      "price": "18.22",
+      "confidence": 0.7728,
+      "flagged": false
+    },
+    {
+      "name": "otal",
+      "price": "58.20",
+      "confidence": 0.691,
+      "flagged": true
+    }
+  ],
+  "raw_text": "A0zoz6 | UNIHAKKA INTERNATIONAL SDN BHD | 07 Mar 2018 18.22 | (867388-U) | 12, Jalan Tampoj 7j4,Kawasan Peindusbian | ampoi,81200 Jahor Bahr,Johor | TAX INVOiCE | Invojca # | OR1803072170417 | Item | Dby | Tclal | ER 10d700000036- | Meat | 57.10 | 57,10 | SR IQ01OQO00015- Vegetable | S1.10 | 51.10 | Fotat Amourt; SB,20 | GST @6%6_ | S0.46 | Nett | otal: 58.20 | Paynont Mode | Amount | CASH | 58,20 | Change | S0.00 | GS1 SUrnrary | Amouitt) | Tax{s) | SR-GST@59 | 3ST RE@ #000856195884 | BAR WANG RiCE@PERMAS JAYA | (Price Indusive Of GST) | Thank Yau | Come Againl | Like and Fallov Us on Facebookl | Facebook com BaWVangRlce | Vege | ciC"
+}

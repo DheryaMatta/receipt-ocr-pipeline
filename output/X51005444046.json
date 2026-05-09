@@ -1,0 +1,65 @@
+{
+  "file": "X51005444046.jpg",
+  "overall_confidence": 0.9909,
+  "store_name": {
+    "value": "Desa Pandan, Off kampong Pandan,",
+    "confidence": 0.9768,
+    "flagged": false
+  },
+  "date": {
+    "value": "25/03/18",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "66.17",
+    "confidence": 0.996,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "13",
+      "price": "43.11",
+      "confidence": 0.8559,
+      "flagged": false
+    },
+    {
+      "name": "*8",
+      "price": "1.59",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "*4",
+      "price": "0.21",
+      "confidence": 0.773,
+      "flagged": false
+    },
+    {
+      "name": "*3",
+      "price": "0.52",
+      "confidence": 0.7495,
+      "flagged": false
+    },
+    {
+      "name": "*2",
+      "price": "8.60",
+      "confidence": 0.9885,
+      "flagged": false
+    },
+    {
+      "name": "0 837",
+      "price": "1,29",
+      "confidence": 0.8545,
+      "flagged": false
+    },
+    {
+      "name": "*1",
+      "price": "7.50",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "STAR GROCER SDN BHD (1171881-W) | No | 4 | Desa Pandan, Off kampong Pandan, | 55100 Kuala Lumpur | (GST REG NO: 000915943424) | Tax Invoices | Invoice | DSPO52O1803250022 | 25/03/18 | Cashier | Raja Nur | 13 43.11 | CARROT SIM SOOGM CH (PKT) | 1800001501 | 1.59*8 | 12 72 Z | JAMBU BATU (GUAVA SEEDLESSI MUTIARA) KG | 200033100148002149 | 6,92*0.214 | 1 48 z | MANGO HONEY (SUSU) (KG) | 200010800259005280 | 4.91*0.523 | 2,59 | 2 | PINEAPPLE LOCAL 15 | 1810064501 | 8.60*2 | 17 20 | 2 | TIMUN JEPUN (JAPANESE CUCUMBER) KG | 200017100108008367 | 1,29-0 837 | 1 08 > | US GREEN APPLE (175) 105 | 1810078202 | 7.50*1 | 7.50 | 2 | VALENCIA SA (105) 85 | 1810061602 | 5 90*4 | 23.60 | 2 | Item | Total with GST | 60i | 66 17 | Qty | 18 | Rounding | -0.02 | Total Saving | 0,00 | Total | 66 15 | Tender | Cash | 67 OO | Change | 0.85 | GST Analysis | Goods | Tax Amount | S | 6\"0 | 0.00 | 0o | z | Oiju | 66.17 | Consider PTS. | 66 | Tax"
+}

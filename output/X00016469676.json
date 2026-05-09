@@ -1,0 +1,22 @@
+{
+  "file": "X00016469676.jpg",
+  "overall_confidence": 0.9031,
+  "store_name": {
+    "value": "tan",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "23-01-2019",
+    "confidence": 0.7959,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "20.00",
+    "confidence": 0.9133,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "tan | chay yee | S,H,K; HUTOR | SUHGHI PEHGIT | SDK;  HHD; | 80 |580-7 | No_ | 343 _ | Jalan Kurau, Sungai | Rengit , | 81620 Pengerang , Johor | Tel = | 07-8263254 Fax; 07-8265888 | IMVOICE | ITEM/DESC _ | QTy U.PRICE RMGTOTAL ) | 4132 | 20 . 00 | 20.00 | CROCS 3O0X17   TUBES | SUB  TOTAL | 20 , Q0 | ROUNDING   ADJUSTHENT | 0,00 | GRAND  TOTAL | 20 . 00 | CASH | 20 . 00 | CHANGE | 0.00 | 23-01-2019 13:14:15 PM_ | PRINT BY = | root | TOKEM NO: 0, STATION Id: A1 , PID: POS | INVOICE   NO : 22497 | Thanks Your Support | Muu"
+}

@@ -1,0 +1,22 @@
+{
+  "file": "X51005361923.jpg",
+  "overall_confidence": 0.7106,
+  "store_name": {
+    "value": "SWc ENTERPRISE SDN BHD",
+    "confidence": 0.4863,
+    "flagged": true
+  },
+  "date": {
+    "value": "02/01/2018",
+    "confidence": 0.9278,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "50.20",
+    "confidence": 0.7178,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "SWc ENTERPRISE SDN BHD | {125830-V) | 8 & 10, | Jalan | Ijok Permai | 1 | # | Pusat Niaga Ijok Permai, | 480Q0 Ijok , | Belangor. | Tar [yoice | (EST | ID ND, | 8 | 002017808384 } | 02/01/2018 | Cashier; | [23 | 10;46*55 | Np;0100036262 | Item(Desc_ | Price | Amt. | 5x8 5006 | (1Bo) | SXB &Q06 | 4.20 | 4.20 | Total Qty | 1 | IOTAL AMOWNI | 4,20 | CASH | 50.20 | CMANGE | 46.QQ | CST 046 Indluded [n Tnial | 0,24 | Thank You | Flease Come Again | Boods Sold Only Exchangable | Within | 3 Days | @ty"
+}

@@ -1,0 +1,35 @@
+{
+  "file": "10.jpg",
+  "overall_confidence": 0.4909,
+  "store_name": {
+    "value": "SPAA",
+    "confidence": 0.6074,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "218.68",
+    "confidence": 0.8654,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "102696",
+      "price": "4.50",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "23 .",
+      "price": "02.21",
+      "confidence": 0.6853,
+      "flagged": true
+    }
+  ],
+  "raw_text": "SPAA | 21 | 04148124' | 8xG | Ji | Jsppa utelkafki | vAT Mo | 4.50102696 | TFa NG : KZn 032577 | \"Y #JKCESTER SALEE | Z5ML | viLkY RAR CHOC | 8QGR | SYOkE) VIENNAS | SQOGR | FEALED) PEACHES | 4EJITERRANEAN MIX | SP4R (OOKING OiL | 37SML | 14.99 | ENGLISH CUCUMB | #ESTLE AERO | 8SGR | 20 | CAJELRY DAIRY MI | 16.39 | SFAPES MIXED TUB | TUB | 24.99 | #ST_C RICE | SCOGR | 11.99 | XAC CAT SMOOTH | Z7UGR | 27 .99 | ~ARRIER BAG 24L | 02.75 | PPNANAS LOOSE | 7KG | .59kg | 15,99 R | /kg | 9,53 | jQTAL | FOR 14 Itehs | 338, 16 | !WECFC Nedbank | 338 , 16 | taX INVOICE | ate | exc; | TAX | inc | {8 | 119.48 | 0,00 | 119,48 | 190.16 | 28.52 | 218.68 | :LP | tilL | CASHIER | DATE | TIME | :780 | 005 | 101 | 23 .02.21 | 16;17 | ASHTER NAME = | SWAZI | Jease Retain Slip | 'ilarik YcU Far Sliopping With Us! | 96l | Fcl"
+}

@@ -1,0 +1,41 @@
+{
+  "file": "X51005441398.jpg",
+  "overall_confidence": 0.8805,
+  "store_name": {
+    "value": "BREWERY",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "30/03/2018",
+    "confidence": 0.8719,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "189,75",
+    "confidence": 0.7697,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "PM",
+      "price": "8.13",
+      "confidence": 0.8332,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "95.00",
+      "confidence": 0.8291,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "22.00",
+      "confidence": 0.9753,
+      "flagged": false
+    }
+  ],
+  "raw_text": "BREWERY | TAp | Owner | by Castle Blue 5/5 | (1035683-T ) | GST No | 092102047366 | Avtivo Plaza Lot A-F-f!a | Block B | Npl Jalan | PJU 911.d's3r3 Avevue | Bandar | Sr} | D 'sara, | 52000 | KL | TEL: | +60j-62629219 | GueST | CHECX | Table No: Dob | Order | No | J4649 | Date | 30/03/2018 # | 8.13 PM | Cashjer | ORDER LGGIN | Waiter | Harry,Paing | FRN @N | 30/03/2018 | 11:8 Pm | QTY | ITEM | RM | 004 Dine | In | 044 | Tiger 2 Bcket | HH | 95.00 SR | 2 | Tiger | Bucket- | HX | Chicken wings | 22.00 SR | French Frles | 12.09 | Tiger Bucket- HH | 50.00 | SR | 4 | Sublotal | 179,09 | GsT | 267: | {0.74 | Round_ | Adj | 0] | Wet Total | 189,75 | 008 30/03/2018 11:11 | PM 0 | Tax | Summar y | Amolnt | Tax | SR:Gst 06% | 179.09 | 10.74 | Thank | YQu, | FLEASE CCME AGAIN | Gpods Scld Are Won Refundable | ing"
+}

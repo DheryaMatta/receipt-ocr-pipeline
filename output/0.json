@@ -1,0 +1,35 @@
+{
+  "file": "0.jpg",
+  "overall_confidence": 0.3049,
+  "store_name": {
+    "value": "WAL MART",
+    "confidence": 0.6133,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "28.20",
+    "confidence": 0.3015,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "Ib",
+      "price": "0.41",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "1567948348,,03",
+      "price": "28.20",
+      "confidence": 0.3515,
+      "flagged": true
+    }
+  ],
+  "raw_text": "WAL MART | ALWAYS | Low | PAICES_ | Alwvave | SUPERCENTER | OPEN 24 HOURS | MANACER | TBA | 515 | 986 | 1783 | ST# 5748 C# | '06000966 TEX789 TR# 03178 | BANANAS | OQOOO0004011KF | 0.41 Ib | /0.49 | FRAP | 001260010431 | g.28 N | DISCOUNT_ GIVEN | SuBTOTAL | CHSNGE' | DUE | 41 | # ITEMS SOLD | 2 | 1567948348,,6485.7828.2003 | HH | THANK | FOR | WITH US | 706ne7 | o1 | Bust | Get | 26Z | 81 | Less_ | Ezle | 1q86 | shep | tor"
+}

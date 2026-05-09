@@ -1,0 +1,29 @@
+{
+  "file": "X51005442334.jpg",
+  "overall_confidence": 0.9034,
+  "store_name": {
+    "value": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "confidence": 0.9678,
+    "flagged": false
+  },
+  "date": {
+    "value": "28 Mar 2018",
+    "confidence": 0.9252,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "58.20",
+    "confidence": 0.8171,
+    "has_keyword": true,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "GST @646;",
+      "price": "50.48",
+      "confidence": 0.2445,
+      "flagged": true
+    }
+  ],
+  "raw_text": "031x8 | UNIHAKKA INTERNATIONAL SDN BHD | 28 Mar 2018 18;14 | (867388-8) | 12 Jalan Tampoi 7{4,Kaiasan Parindustrlan | Tampol,81200 Johor Bahru,Johor | TAX INVOICE | Invaice # : OR18032602170324 | Qty | Totat | 5r 100100000035 | Meat | 3 Vege | 07.10 | 57,10 | SR Iqqiooo0Q015- Vegetable | S1.40 | 91,10 | Total Amount: 58.20 | GST @646; 50.48 | Nett Total; 58,20 | Paymant Mode | Amount | CASH | 58.20 | Change | SO,@D | aST Summary | NIUn4Y} | Taxs} | GST @6% | 0.46 | GsT reg #000558185584 | BAR WANG RICE@PERMAS JAYA | (Prca Incluelve Ol GST} | Thank You | Come Againl | Llke and Folloi Us on Facabaokl | Facabook coBarWangRlcb | Ien"
+}

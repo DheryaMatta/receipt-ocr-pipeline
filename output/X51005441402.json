@@ -1,0 +1,22 @@
+{
+  "file": "X51005441402.jpg",
+  "overall_confidence": 0.8162,
+  "store_name": {
+    "value": "THREE",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "03/03/2018",
+    "confidence": 0.6637,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "25,10",
+    "confidence": 0.785,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "THREE | STOOGES | BISTRO & CAFE | 109 , SS21/14, | DAMANSARA UTAHA | GST  ID | 001681886464 | TAX INVOICE | TABLE | G7 | LNV | 'ID; POSO1/O0O123(9 | INV OATE: 03/03/2018 | CASHIER; CASHIER | INVv DT= | 03/03/2018 10:58;51 PM | RN | QTY ITEM | AMQUNT | HH GUINESS   12 GLASSES | 150 _ | SVC | SUB  TOTAL | 15Q . Su | SERVICE CHARGE   1OX | 15 | GST  6* | NET   TOTAL | 174, | CASH | CHANGE | 25,10 | Tax Summary | Amount | Tax | SVC SERVICE CHARGE 10 | 150 , 00 | 15,00 | SR | GST 6X | 165 , 00 | 9,90 | Thank You . | Plz Come Again"
+}

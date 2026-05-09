@@ -1,0 +1,53 @@
+{
+  "file": "X51005337877.jpg",
+  "overall_confidence": 0.696,
+  "store_name": {
+    "value": "7lfk",
+    "confidence": 0.2093,
+    "flagged": true
+  },
+  "date": {
+    "value": "20/03/2018",
+    "confidence": 0.8797,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "53.00",
+    "confidence": 0.999,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "20/03/2018.02 PM",
+      "price": "6.41",
+      "confidence": 0.7797,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "24.00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "1.00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "15.00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "6.00",
+      "confidence": 0.8379,
+      "flagged": false
+    }
+  ],
+  "raw_text": "7lfk | Yi$ . | Uroko JAPANESE CUISINE SDN BHD | 22A-1 | JALAN 17/54, | SECTION 17 _ | 46400 PETALING JAYA, | SELANGOR. | 03-7932 1023/0191 | GST Reg No; 001126838272 | Bill No | 01H-25029 | Date | 20/03/2018 6.41.02 PM | Cashlel | RESAN | Table No | S09 | Qty Description | Amount | Ko NABE JNANIWA | 24.00 SR | UDON | 24.00 | GRLEN TEA @ | 1.00 | 1.00 SR | GYOZA Spcs | 15.00 | 15.00 SR | GGARLIC CHAHAN | 6.00 SR | Total | 46.00 | Discount | (.Oo) | {ervice Chg 10.O0% | 4.00 | GST | 3.00 | Grand Total | 53.00 | Net Total | 53.00 | GST Sumniary | \"o | Amount(RM | Tax(RM) M | SR | 6 OQ | 50 O0 | 00"
+}

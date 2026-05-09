@@ -1,0 +1,35 @@
+{
+  "file": "X51005433552.jpg",
+  "overall_confidence": 0.6634,
+  "store_name": {
+    "value": "WARAKUYA PERMAS CITY SDN BHD",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "57.80",
+    "confidence": 0.9901,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Date: 1003/2018.05",
+      "price": "6.41",
+      "confidence": 0.9487,
+      "flagged": false
+    },
+    {
+      "name": "RM",
+      "price": "57.80",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "0 3060 | WARAKUYA PERMAS CITY SDN BHD | No: 1203194-W | JALAN PERMAS UTARA | PERMAS JAYA 81750J MASAI JOHOR | Tel; 0111-558 0OOQ | GST ID: 0O16 6393 5104 | IAXINVQICENQ | 42 | 68244 | Date: 1003/2018 6.41.05 | PAX NO: | Cashiet: | [:tlahief3 | Waitet; | HA.vY Z4 | Qty CoxleiDesc; | Total RM | SABA SHIO) YAKI SET | 53.70 | SALMON SHIO SET | Z1.90 | ICED GREEN TEA | 4.00 | SUpTO);AL_ | 76, 60 | Df SCOi)m' | 30.Q0 | Fota | #iJIIc))aT? | | 49,f0 | Sv (harge | 10% | GST' 0 69 | 3.27 | Rounding Adj | ~0,03 | Total | Amlooiln - | 57. Su | TotaL= | RM 57.80 | Type 3$ | CST | 3HclILiity | AuooLGr) i   Ru] | TaX RS | SF U# | '-.i6 | \"x | Y_ | iloaxe | con:: hcein | Reg"
+}

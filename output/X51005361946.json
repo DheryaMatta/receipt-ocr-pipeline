@@ -1,0 +1,35 @@
+{
+  "file": "X51005361946.jpg",
+  "overall_confidence": 0.7816,
+  "store_name": {
+    "value": "SDNGBHD",
+    "confidence": 0.4226,
+    "flagged": true
+  },
+  "date": {
+    "value": "14-03-18",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "50,00",
+    "confidence": 0.9221,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "RM",
+      "price": "37.10",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "RM",
+      "price": "50,00",
+      "confidence": 0.9721,
+      "flagged": false
+    }
+  ],
+  "raw_text": "TX | 2018 | SDNGBHD | Res ;8606 | Loti1051-4 | & | 1851-8, 'JALAN KPB; 6; | AwaSAN\" PERINDUSTRIAN BALAKONG_ | 43300 SERI KEMBANGAN | SELA NGOR | (GST | ID | No: | 000366020352 _ | (TESCO: MuTiapa:DAMANSARA) | TAXINVOICE | SQUR ING   Pad #401814+48 | WaQ3 | 24/440 | 9655221301001 | BO | 11320 | SCISSORS G/FISH: | #8 | ADs | 24/380 | 9064422 | 150 | 3.00 | TRAILING SKT 6GN+SP JXV;25MM: CABLE 2 | #S | WA2z | 20 | 9553114461966 | 22 90 | 22 ,90 | Item(s) | @ty(s) | 7 | Total; Inc] | GST@6%: | RM 37.10 | CASH | RM 50,00 | CHANGE | RM: 12 . 90 | GST | Siimmar | Amt (RN): | Tax(RM) | GST | S@6% | 35500 | 2 | 10 | 14-03-18 | 21:49 SHo3s2J2O | T1 | Ro0o418193 | OPERATOR   TMDC | SAH BIJAY} KUMAR | EXCHA NGE  ARER ALLOWED: WithiN | Days 'WITH RECEIPT | STRIGTLY  NO; GASH REFUND; | MAR"
+}

@@ -1,0 +1,41 @@
+{
+  "file": "X51005442333.jpg",
+  "overall_confidence": 0.5814,
+  "store_name": {
+    "value": "Avzo]",
+    "confidence": 0.2294,
+    "flagged": true
+  },
+  "date": {
+    "value": "27 Mar 2018",
+    "confidence": 0.9331,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "58,90",
+    "confidence": 0.5816,
+    "has_keyword": true,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "27 Mar 2018",
+      "price": "18.46",
+      "confidence": 0.8331,
+      "flagged": false
+    },
+    {
+      "name": "Amount",
+      "price": "96.90",
+      "confidence": 0.7414,
+      "flagged": false
+    },
+    {
+      "name": "GET @69",
+      "price": "80.39",
+      "confidence": 0.3873,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Avzo] | UNIHAKKA INTERNATIONAL SDN BHD | 27 Mar 2018 18.46 | (867388-U) | 12, Jalan Tampoi 7/4,Kawasan Perindustian | Tampol,81200 Johor Bahru; Johor | TAXINVOICE | Invoice # : OR18032702170334 | Total | Item | At | SR 100700100056-Ftiad Noodie (S) | S2,00 | S2.00 | SR {qqidooooo0&- Pork | 52.70 | 92.70 | Sr /0010000o016 | Vegetable | 81,10 | 52.20 | Total | Amount: 96.90 | GET @69: 80.39 | Nelt Total: 58,90 | Payment Mode_ | Amount | 58,90 | Change | S0.00 | 0S1' Sumrely | Aount(t} | Taxs} | 651 | SRJGST  @691 | GST REG #000658105584 | BAR WANG RICE@PERMAS JAYA | (Price Inclusive Q1 aST) | Thank You | Cone Againl | Like and Fallow Us on Facebockt | Facgbook com BarWangRice | CASH"
+}

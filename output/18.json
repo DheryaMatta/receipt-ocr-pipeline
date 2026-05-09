@@ -1,0 +1,29 @@
+{
+  "file": "18.jpg",
+  "overall_confidence": 0.4241,
+  "store_name": {
+    "value": "[v\"",
+    "confidence": 0.1812,
+    "flagged": true
+  },
+  "date": {
+    "value": "10/31/21",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "4953,73",
+    "confidence": 0.0912,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "ICH /b6i33872",
+      "price": "4953,73",
+      "confidence": 0.1412,
+      "flagged": true
+    }
+  ],
+  "raw_text": "[v\" | Ymit | Ii) # | M ,NSS | (.Om | 82 318 0/2 | Jb4 GRiSs GAKI}; NSARK | Winiiur | NS BL VI) | 1# 401 | ()1*41 | IIAVIN | Gv WafF | #,36 IRh 0i386 | WaTii | 83 | (XL | 0 98 | GAIN | Ba | GAIN | 97 X | (V | Ohi | FS | 00/87422io00 | LAJFI? | 0184 430006953 | E | MI XII) | 0040(0047687 | MIM | 0043268800.2 | 37 | HY | (813700082355 | PH 035497333521H | 0101280051783 | 202 MINI | 4107874219999 | CRNBRY  SAUCE  003120201609 | FGes RGcr | 002740026499 | 3 | 007874212709 | SUBTOTAL | iaX | 7.000 | TOFAL | DEBTT | TEND | CHANGE  {JUE | 0.00 | I1 IJi 07 | PAY | FROM PRINARY | 836 | IOTAL | PURCHASE | f[F TTh!KI) [JF DI | IIt | KKrR | 9832 [ 0 | IFF | 4 130400/2587 | NE: | WORK }b | (Jk76 APr CODE  001740 | US IJebi | AIL  ROc)cw)()c1(H142203 | AAC   ASF ARF 3fOF[7485 | TEIRMINN | SC011151 | 10/31/21 | 10:08:22 | Ti+HS SULd | ICH /b6i3 1623.2938 4953,7372 | 0u | (Ls | You Can | rst | Everv Dav | 1(31/21 | Nme | Ium # | mlm4 | #u' | Walmart - | 91a84 | {AYJlso | 484/S/4206203 | 0078/420623 | 003700077007 | 4037001076954 | VL L | SNILKFR | chkc | CIp rillt = | RSMG | BAT TERIFS | 10:08:26"
+}

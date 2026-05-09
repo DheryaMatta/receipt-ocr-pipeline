@@ -1,0 +1,21 @@
+{
+  "file": "X51005288570.jpg",
+  "overall_confidence": 0.2677,
+  "store_name": {
+    "value": "SECURE PARKING",
+    "confidence": 0.8031,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": [],
+  "raw_text": "3180301 | SECURE PARKING | CORPORAT ION | S/B | Riverwalk | Vinage | Batu | Ja | ai) | poh | 51200 | AL | GSTNo . UI[2966228UQ | TEL | No | 1300881698 | RECEIPT | C13 | Rece ipt | Numnber= | K013 |800235097 | ENTRY | IME | 23 . 03 | 18 | 14 | 59 | EXIT | ME = | 23 . 03 _ | 18 | 15:27 | PARK-DUR , | D | HH:MM | (} ; (IO: 28 | K [ ND | ()f | I:AYMLNT | CASH | Park ing Fee | RM | [ ,94 | Add | GST | RM | D , 06 | #AMT | RM | 1 .OJu | #Rate | inc | . | 6* | GST | Thank | YUU | F(k | YUur | VISI"
+}

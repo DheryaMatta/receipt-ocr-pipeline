@@ -1,0 +1,29 @@
+{
+  "file": "X51005268472.jpg",
+  "overall_confidence": 0.6542,
+  "store_name": {
+    "value": "ASIA MART",
+    "confidence": 0.9804,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "40.00",
+    "confidence": 0.9821,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Oo.",
+      "price": "06.00",
+      "confidence": 0.5235,
+      "flagged": true
+    }
+  ],
+  "raw_text": "ASIA MART | (SAO264195-T) | NO.23 BATU 10, TAMAN | JALAN KAPAR, 42200 KLANG, | GST ID | 001609584640 | TAX INVQICE | Do; No | CS02070163 | Date: | Cashier | EIRA | Time: | Salesperson | EIRA | Ref - | (GST) | (Gst) | Item | SIPrice | S{Price | Amount | Tax | 955664132002,; | 17 | 0.85 | 0.90 | 15.25 | SR | DELICIA CHOCOLATE [SOG] | 9556231/1004} | 3.55 | 3.55 | 3.55 | Zrl | GARDENIA ORIGINAL CLASSIC JUMBO [BOOG] | 9556127101331 | 1.41 | 1.50 | 1.50 | SR | HU\" | 'S LIME 50G | 885019932072; | 42 | 1.51 | 1.51 | SR | OOREMON CATCAT JOY 15G | 385019032072; | 1.42 | 1.51 | 1,51 | SR | DOREMON CATCAT JQy 15G | 808800218851 = | 2.30 | 2.44 | 2.,44 | SR | 'AINUTE MAID PULPY (ORENI [JSOML] | 364 | J0 | 2.44 | 2,44 | SR | '0i | 'SRENI {35OML] | 1.60 | 1.80 | SR | Uikit ik #UOM | 9360670312| | 2,74 | 2,00 | 2.90 | !L +! :IS (1 | SR | Total < | 25 | 32,69 | Total Sales (Excluding GST) | 31.03 | Discount | 0.00 | Total GST | 1,65 | Rounding | 0.02 | Salee (Inclusivo of | 32,70 | CASH | 7,30 | GST SUMMARY | #LCsde | Amt LRM) | SR | Iex | 27.48 | ZRL | 3.55 | 31.03 | GOODS SOLD ARE NOT | SENTOSA, | SELANGOR; | 202017 | 22/12 | Oo.06.00 | Oty_ | Tnal | GST) | 40.00 | Change | (aM) # | 1.65 | Tolal | 0.00 | 1.85 | RETURNABLE , | THANK ~ | YoU:"
+}

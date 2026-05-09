@@ -1,0 +1,29 @@
+{
+  "file": "X51005442394.jpg",
+  "overall_confidence": 0.4728,
+  "store_name": {
+    "value": "Yo31s6",
+    "confidence": 0.1808,
+    "flagged": true
+  },
+  "date": {
+    "value": "30 Mar 2018",
+    "confidence": 0.5386,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "3.20",
+    "confidence": 0.6989,
+    "has_keyword": true,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "30 Mar 2018",
+      "price": "18.17",
+      "confidence": 0.4386,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Yo31s6 | UNIHAKKA INTERNATIONAL SDN BHD | 30 Mar 2018 18.17 | 867388-U) | 12, Jalan Tampoi 7/4,Kawasah Perindustrian | Tampoi,81200 Johor Bahru,Johar | TAXINVOICE | Invoice # | OR18033002170334 | Itein | aiyy | Total | SR | 00100000035 | Meat | 67,10 | 57,10 | BR I00100000015- Vegetable | S1.10 | 61.10 | otal Amcunt; SB.20 | GST @6x | 30.43 | Nett Total: %3.20 | Payment Made | Amotrt | XASH | 08,20 | Change | S0,00 | GSF Summary | NOLitt] | Taxs) | SR-GSTe3X | GST REC #000656195584 | BAR WANGRICE@PERMAS JAYA | (Price Inclusive Oi GST} | Thank You | Againl | Like and Follow Us on Facebopkl | FacebookcomBarWangRice | vege | Come ="
+}

@@ -1,0 +1,29 @@
+{
+  "file": "X51005361908.jpg",
+  "overall_confidence": 0.703,
+  "store_name": {
+    "value": "TED HENG STATIDNERV& Buoka",
+    "confidence": 0.109,
+    "flagged": true
+  },
+  "date": {
+    "value": "5/03/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "127.20",
+    "confidence": 0.9999,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "71 9072",
+      "price": "03.32",
+      "confidence": 0.9239,
+      "flagged": false
+    }
+  ],
+  "raw_text": "433757178 | TED HENG STATIDNERV& Buoka | (001451 637-M) | No. 53; JALAAGDESAR; 45600 BATANG | BerzQta | SHLANGORHARUL EHSAN | FEL | 03.3271 9072 | -3271 9401 | GST No; | 000689713856 | SIMPLIFILD [AN INYOICE | CASH | Receiji No; | CS1803/28617 | Date | 5/03/2018 | TTEM; | @T | UPP | DISC% | AMOUNT | (RM) | '4974052801334 | 270 | 7.41 | 120.00 | ARTLINE70 | Total Qty. | 120.00 | SUB-TOTAL (EX) | 120.00 | TOTAL TAX | 7.20 | ROUNDNG | 0.00 | TOTAL | 127.20 | CASH | 127.20 | CHANGE | 0.00 | GST SUMMARY | TALCODE | AMOUNT | TAX | (RM) | (RM) | SR | 6.00 | 120.00 | 7.20' | Lil | TOTAL | 120.00 | 7.20; | Note_ | Indicated The Item Sold Has Been Related_ | To GST (Goods | Services Tax | GOODs 8OLD ARE NOT RETURNABLE; | THANK YOU]"
+}

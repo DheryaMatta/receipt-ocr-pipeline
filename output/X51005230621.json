@@ -1,0 +1,29 @@
+{
+  "file": "X51005230621.jpg",
+  "overall_confidence": 0.3211,
+  "store_name": {
+    "value": "VANtap *BD",
+    "confidence": 0.0431,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "7.30",
+    "confidence": 0.9201,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "pc",
+      "price": "1.00",
+      "confidence": 0.4502,
+      "flagged": true
+    }
+  ],
+  "raw_text": "VANtap *BD | LOT 13, JALAN | Variercd | LOT 13, JALAN IPOtt; | KG BATU 30 | ULU YAULAW | Mjq0 BTG KALI , ZELaNGOR_ | 13O*C07SZ74HMNdUaFX 0}t | (Compaly RegM: | 284922-0 ) | (GST | No: 001610333920) | Ta envokce | Cacto@n | hmri | +enqjaj9 | Dete | 0018 | Cantc_ | PPD 4nuDavE | 1.887 | RR | 1.O0QPc | 2.00 | 6023#CARTEEN | s.00p | 3 | 1.00pc | 5.30 | Ooola | 7.30 | Ma Sak EnaatrGst ; | 6.69 | Tot3i Sait Atni GGET: | 730 | Iunxy3Acpietmemt = | 0.00 | Payment = | 7.30 | Chznge Due | 0.00 | Toal Ilem() = | LIAN/ | GfT Sramz | Tar | G | 041 | 6kt | THWNNK YOU #tttttt | PLEASE COME AGAN** | Reg"
+}

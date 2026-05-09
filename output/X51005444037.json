@@ -1,0 +1,35 @@
+{
+  "file": "X51005444037.jpg",
+  "overall_confidence": 0.7913,
+  "store_name": {
+    "value": "Nandos:",
+    "confidence": 0.8946,
+    "flagged": false
+  },
+  "date": {
+    "value": "28 Mar 18",
+    "confidence": 0.6535,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "129,30",
+    "confidence": 0.8258,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "1/4 ChictIsd-T @",
+      "price": "17.90",
+      "confidence": 0.452,
+      "flagged": true
+    },
+    {
+      "name": "1/4 ChictIsd-T",
+      "price": "017.90",
+      "confidence": 0.5958,
+      "flagged": true
+    }
+  ],
+  "raw_text": "4 | Nandos: | PeRi-PeRI CHICKEN | Nando 's Chickenland Ma laysia | Sdn Bhd | Nando' s | 1 Mont Kiara | Unit G-13_ | Ground Floor , No,1 | JIn Kiara_ | Mont Kiara | 50480 Kuala Lumpur | Te) ; 1300-88-6555 Fax: 603-6203 6355 | Tax Invoice | GST | ID :000097492992 | NANDOS3 | 76 SYAFIQ 2 | Chk 8660 | Guesto | 28 Mar 18 18:32:36 | 1 | DELIVERY CHG | 4,00 $ | 1/4 ChictIsd-T @17.90 | 71,60 $S | 1 | 1/4-H | 8 | CharGriI1 Veg(R)-TC | S | GriIIVeg-H | Gri ) IVeg-H | Grj 1 IVeg-H | Grj IIVeg-H | 3 | 1/4 ChictIsd-T 017.90 | 53,70 $ | 3 | 1/4-M | S | 3 | Coles law(R)-TC | S | Sub Total | 129,30 | Amt | Due | 129,30 | GST @6x | 7,30 | How Was it for you? | Your feedback | is important, | S0 please complete our | WWw howwasitAyou-my .net | A | mea] for you & 10 friends | js Up for grabs . | Survey Code:MALO25 | TRC apply _ | For Take Away and Del ivery , | food is best consumed Within 2 | hours | GSTSummary | Amount (RM) | GST (RM) | S-GST  @6% : | 122. 00 | 7.30 | Z-GST  @OX : | 0.00 | 0,00"
+}

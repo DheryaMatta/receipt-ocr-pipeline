@@ -1,0 +1,35 @@
+{
+  "file": "X51005433492.jpg",
+  "overall_confidence": 0.3775,
+  "store_name": {
+    "value": "A03ol&",
+    "confidence": 0.1058,
+    "flagged": true
+  },
+  "date": {
+    "value": "05 Mar 2018",
+    "confidence": 0.648,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "62.70",
+    "confidence": 0.3788,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "05 Mar 2018",
+      "price": "18.24",
+      "confidence": 0.548,
+      "flagged": true
+    },
+    {
+      "name": "GST @6%6;",
+      "price": "0.48",
+      "confidence": 0.4354,
+      "flagged": true
+    }
+  ],
+  "raw_text": "A03ol& | UNIHAKKA INTERNATIONAL SDN BKHD | 05 Mar 2018 18.24 | (867388-U) | 12, Jalan Fampoi 7/4,Kawasan Petindustrian | Tampoi,81200 Johor | ahrc Jphor | TAX INVOICE | Invoice # | OR18030502180349 | Item | aty | Total | 5R 1001 oooqqo60- | Vege | $5.50} | {6,60 | SR !oole | Oop00006- Pork | 32.70 | 62.70 | Totel | 58.20 | GST @6%6; $0.48 | Nett Total | 58.20 | Payment Mode | Arnount | CASH | 58,20 | Change | 30.00 | GST Summary | Aunourtht) | Taxn | SR-GST@m# | SST REG #000656195684 | BAR WANQ RICE@PERMAS JAYA | (Ptice Inclusive 0} GST) | Thank | Come Again! | Like and Follaw Us on | acebokt | Facebcokcom BarlyangRice | Amount: | You"
+}

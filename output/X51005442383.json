@@ -1,0 +1,29 @@
+{
+  "file": "X51005442383.jpg",
+  "overall_confidence": 0.4711,
+  "store_name": {
+    "value": "CARREFOUR RESTAURANT",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "42,00",
+    "confidence": 0.4134,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "12*",
+      "price": "42,00",
+      "confidence": 0.4634,
+      "flagged": true
+    }
+  ],
+  "raw_text": "CARREFOUR RESTAURANT | JMO726765-UJ | 18,JALANPERMAS 1017 | BANDAR BARU PERMAS JAYA; | MABAI,JOHOR | GST HD | C00433614848 | IEL | 0z-3822812 | ENE | POINIS | @QQ | RECEIPT | C867070751 | DATE:  72003v2011 | SALESPERSON | TIME: | 12*42,00 | CABHIER: | BAI HE | ITeM | ATX | UIp | DiBC% | AMQUNT | Tm Tpam | 238 | T0.00 | 10.00 | Zhlz | 1023 | 3Q0 | 300 | TOTALQTY: | TOTAL POINTS: | O.00 | SUB-TOTAL | 13.00 | dIBC | 0,00 | 8ERVICE CHARCE | 0.00 | GOV TAY | 0.78 | ROUNDING | 0.02 | TQTAL | 3.80 | CASH | 3.80 | CHANGE | 0.00 | GOODs 8OLD ARENOT RETURNABLE; | THANK YOU | Ao31x0"
+}

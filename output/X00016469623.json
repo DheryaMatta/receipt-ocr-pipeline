@@ -1,0 +1,35 @@
+{
+  "file": "X00016469623.jpg",
+  "overall_confidence": 0.398,
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 0.9767,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "30.91",
+    "confidence": 0.2172,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "RM",
+      "price": "30.91",
+      "confidence": 0.2672,
+      "flagged": true
+    },
+    {
+      "name": "Rm",
+      "price": "30,90",
+      "confidence": 0.3511,
+      "flagged": true
+    }
+  ],
+  "raw_text": "tan woon yann | Mk' W | X | '0) SWn mhu | CO,#Fb | 8b40 | V) | 01 | 1Sl-R | iai An KPB | Fahasan PEr]NDUSTRIAN AALAROMG | 3Ju0 SERI KEHBRNG;AH _ | SELANGOR | TESCV PUTRA NILAI | InvOiCE | I , | Alii0 Fco wash & SHINE | ES |0uu | #44' | 1 {A | 12 | 'j' | 9165u01j3 | 3,01 | kA-/ | [Ci Aiii WASH RHAK | Em | 1ouu | Ji | HA44 | 12 | 953'4/6',0)1/6 | 4.02 | 4.6, | Hfs4 | IIt | Muu 2572 | HA+ | '24 | 079267610U084 | 11.2, | 11 | KleFnsO AJAIB | 99 SEKA] | Wany [ 900G | MDuo | 15 | 455565/400385 | 7.45 | 7 45 | HANbk ERLHIFF | 7138642PLS | PMPJI | 6/300 | 9u9l82z | 4 , 50 | 4 , 50 | Iten(s) | Otyls) | Tata | RM 30.91 | Ruunpiml: ADJUyimeh | Rh ( | Tutal | ROUNDE V | Rm 30,90 | Cash | 80.7 | Rh 51 | Lhiamul | RH 20 .#u | I | Ix | Ts:bu  Jllul 2153 | [2 Kooouu29u2 | UPEt A | Nk | IFAINEE CASHIER | L*/'HaNGE | ARE ALLOWED MITMIH | DAYS | HITK RECE IPT _ | IRJuilY | nd CASH RefunD _"
+}

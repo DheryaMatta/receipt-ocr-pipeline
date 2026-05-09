@@ -1,0 +1,35 @@
+{
+  "file": "X51005433533.jpg",
+  "overall_confidence": 0.6271,
+  "store_name": {
+    "value": "Fc3o4i",
+    "confidence": 0.1229,
+    "flagged": true
+  },
+  "date": {
+    "value": "09/03/20",
+    "confidence": 0.9385,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "718.81",
+    "confidence": 0.8198,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Time',0",
+      "price": "08.49",
+      "confidence": 0.3168,
+      "flagged": true
+    },
+    {
+      "name": "SR: AEC BROOM N1O# CN IRON HANDLE",
+      "price": "0.51",
+      "confidence": 0.5762,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Fc3o4i | PERNIAGAAN ZHENG HUI | Jm0325955-V | NO.59 JALAN PERMAS 9/6 | BANDAR BARU PERMAS JAYA | 81750 JOHOR BAHRU | TEL : 07-386 7524 | FAX | 07-386 3793 | GST NO : 00o800589824 | SIMPLIFIED TAX INVOICE | GOGIANT ENGINEERING (M) SDN BHD | Receipt #; | Cs00084670 | Salesperson; | Data' 09/03/20*8 | Castiier | USER | Time' 08.49,0 | (RM) | (RM; | Itein | RSP | Aieun- | 10273 | GA iol | 170,00 | 170.0C | SR | 14\" | TRU-CUT CUTTiNG DISC | PC} | 2547 | G11861 | 35.00 | 36,CC | SR: | KOBELCO G12#02.6MM} WELDING | 12133 | Gf }8 } | 7.60 | 160C | SR; CS 3\"(760) PAINT BRUSH | 10157 | G#I*v( | 5.50 | 19.0C | SR: CS 2\" (760) PAINT BRUSH | 12131 | 614 (86 | | 3.50 | 2.6C | SR: CS 1-1/2\" (750) PAINT BRUSH | 9556752815725 | I1; I8o | | 25,00 | 2G.0C | SR: 2\" LAMBVIOOL YANDA ROLLER REFIL | '20 PCS | 2226 | Gntkol | 6,00 | 6.0C | SR: DIAMOND COTTON GLOVE 81C4 | 3679 | Q1 I81 | 1,00 | 5.0C | SR: 1O# WELDING GLA88 (BLACK) IPC8 | 3680 | @ni?o | | 0,30 | 3.CC | SR: | WELDING GLASS (CLEAR) | PC | 9655068800698 | 8,00 | 16.0C | SR: AEC BROOM N0.511O# CN IRON HANDLE | 689 | GB181 | 12,00 | 24 OC | 8R; SISTEEL DUST PAN L CMHANDLE23Xz8X_ | 28 | 7313,6C | (Exctuded GST) Sub Total (RM} | 313.50 | Discount (RM) | ( Q0 | Total GST (RM) | 18.81 | Rounding (RM) | -0.01 | Tofai {RM) | 332.30 | CASH | 332.30 | Change (RIV) | 0.0Q | GST SUMMARY | Tax Code_ | Amount | GST | SR | 313.50 | 718.81 | otal | 37370 | \"1831 | GOODS SOLD ARE NQT RETURNABLE, | THANX YOU. | 60ld}"
+}

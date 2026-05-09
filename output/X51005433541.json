@@ -1,0 +1,41 @@
+{
+  "file": "X51005433541.jpg",
+  "overall_confidence": 0.4157,
+  "store_name": {
+    "value": "Hozosv",
+    "confidence": 0.258,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "8.20",
+    "confidence": 0.9891,
+    "has_keyword": true,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "14 Mar 2WIB",
+      "price": "18.40",
+      "confidence": 0.2752,
+      "flagged": true
+    },
+    {
+      "name": "Arourt",
+      "price": "08.20",
+      "confidence": 0.449,
+      "flagged": true
+    },
+    {
+      "name": "GST @890;",
+      "price": "0.46",
+      "confidence": 0.3468,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Hozosv | UNIHAKKA INTERNATIONAL SDN BHD | 14 Mar 2WIB 18.40 | 867388-V) | Jelan | Tampoi J{4,Kawasan | erindustrian | Tampoi,81200 Johor Bahru; Johor | TAX INVDICE | Invoice | OR18031402160311 | Item | Total | SR Iqo1dooooo6d | Vege | 55,50 | 55.50 | SR I001000000O6- Pork | 82.70 | 82.70 | Tutal | Arourt: 08.20 | GST @890; $0.46 | Nett Total: S8.20 | Fayment Mvode | Amount | CASH | 58.20 | Change | 50.00 | G ST Sumimay | Amoimnlia | Taxw} | SR-SS | @653 | 7.74 | GST REG #0D06561 95524 | BAR WANG RICE@PERMAS JAYA | Price Inclusive Of GST} | Thank You | Cane Again? | Llke and Folloi Us on Facebookl | Faceboak com BariVargRice"
+}

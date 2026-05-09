@@ -1,0 +1,35 @@
+{
+  "file": "X51005442327.jpg",
+  "overall_confidence": 0.5589,
+  "store_name": {
+    "value": "Ao3c",
+    "confidence": 0.2176,
+    "flagged": true
+  },
+  "date": {
+    "value": "13 Mar 2018",
+    "confidence": 0.6752,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "98,80",
+    "confidence": 0.7838,
+    "has_keyword": true,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "13 Mar 2018",
+      "price": "18.25",
+      "confidence": 0.5752,
+      "flagged": true
+    },
+    {
+      "name": "GST @836: #",
+      "price": "0,49",
+      "confidence": 0.2462,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Ao3c | UNIHAKKA INTERNATIONAL SDN BHD | 13 Mar 2018 18.25 | {867388-0) | 12, Jalan Tampo) | 1/4,Kawasah Parindustrian | ampoi,81200 Johor Bahru,Johor | TAX INVOICE | Invoice | OR18031802170364 | Itern | SR 001 QODO0o3t | 44.40 | 24,40 | SR InGi0oo00064-Add Vegetable | SQ,50 | SC.50 | SR I001@OO00114-Add Chicken | 53.70 | 53.70 | Total Amount; 58,60 | GST @836: #0,49 | Nait Total: 98,80 | Pavment Mode | Aninunt | CASH | 52.66 | Change | SD,00 | G31 Summary | Amauntts} | Taxft} | 83-G37@7% | V4C | Gst ReG #000556195584 | BAR WANG RiCE@PERMAS JAYA | {Prlce Inclusive Ol @ST) | Thank You_ | Come | Likz and Fallow Us on Facebcokt | Facebookcnm RarWangRice | vege | Agaln!"
+}

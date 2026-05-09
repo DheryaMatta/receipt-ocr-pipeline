@@ -1,0 +1,35 @@
+{
+  "file": "X51005442366.jpg",
+  "overall_confidence": 0.4519,
+  "store_name": {
+    "value": "(ozp3",
+    "confidence": 0.1045,
+    "flagged": true
+  },
+  "date": {
+    "value": "22-03-2018",
+    "confidence": 0.6705,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "22.60",
+    "confidence": 0.5807,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "Date: 22-03-2018.20 FM",
+      "price": "04.01",
+      "confidence": 0.5705,
+      "flagged": true
+    },
+    {
+      "name": "(Diso:00)",
+      "price": "0.30",
+      "confidence": 0.6565,
+      "flagged": true
+    }
+  ],
+  "raw_text": "(ozp3 | Triple 8ix Point Enterprise 686 | No 14818 Jalan Fermas 4/3 Baldar Baru Permas | Tel ; 016-7574886 | Recelpt no: REC-0014888 | Date: 22-03-2018 04.01.20 FM | Payinent Type: Cash | Receipt | (Receipu No ; REC-0014388) | QTY ITEM | PRICE | TOTAL | (RM} | (RM} | Ix | vs FUJISOOml | 10.00 | 10.00 | Ix | Apollo cake | 6.80 | 6,50 | original 30s | (Diso: 0.3000) | Ix | TG Cashew | 4.20 | 4.20 | nuts mixwd | Almond | smoke | Ix | TG Coated | 1,90 | 1,90 | coconut | peanuts | scolnt | 0.30 | Amount | 22.60 | Tendered | 22.60 | = | =Z | Jay' | Total"
+}

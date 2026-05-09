@@ -1,0 +1,35 @@
+{
+  "file": "X51005268408.jpg",
+  "overall_confidence": 0.5683,
+  "store_name": {
+    "value": "JaLAN Aigsa,",
+    "confidence": 0.3531,
+    "flagged": true
+  },
+  "date": {
+    "value": "20-14-17",
+    "confidence": 0.5628,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "189.80",
+    "confidence": 0.7889,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "RK;",
+      "price": "17.90",
+      "confidence": 0.5118,
+      "flagged": true
+    },
+    {
+      "name": "RmJ",
+      "price": "4,90",
+      "confidence": 0.2689,
+      "flagged": true
+    }
+  ],
+  "raw_text": "99 SPEED MAFT 5/8 {519537-X) | LGT P,T, 2811, | JaLAN Aigsa, | tamaN  BCRKELEY | 41150 KLANC, SELANGOR | 1413-SETIA ALAM | 1 | GS7 | Id, | No | ((0181747712 | INWDIcE N | 18222/1102/70341 | 03:29PM | 502536 | 20-14-17 | Yt 4 | 2973 PEOlASURE COMFLETE 5j | RK;17.90 $ | RmJ4,90 $ | 069 MEiD 21n8 | 2709 ZING HEING JFT | 8 WEAT | RnG,J0 $ | 2893 DISNEY 05112 WIDE NECK | Riis.89 | JbhnSONS FlKs. 5 ZIH] | UC | Rrs. 99 | 5 | 4385 | Tots] Sales | { | Inclusive GST) km | 187.78 | Rourding Adjustaert RM | 07 | Rounding RK | 189.80 | CaSH RH | 200, (0C; | CXANGE RM | 30, 20 | Amount(RH} | Tax{RH) | GST Suawary | 160.17 | 9.6] | S | XI | Thank You. Please core | irvoice for | returts | Keep the | B | aqain | #pplicable"
+}

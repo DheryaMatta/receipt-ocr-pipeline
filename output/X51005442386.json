@@ -1,0 +1,35 @@
+{
+  "file": "X51005442386.jpg",
+  "overall_confidence": 0.6282,
+  "store_name": {
+    "value": "ho2/>3",
+    "confidence": 0.3624,
+    "flagged": true
+  },
+  "date": {
+    "value": "21 Mar 2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "8.70",
+    "confidence": 0.5223,
+    "has_keyword": true,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "21 Mar 2018",
+      "price": "17,59",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "@ST @696;",
+      "price": "50.49",
+      "confidence": 0.4902,
+      "flagged": true
+    }
+  ],
+  "raw_text": "ho2/>3 | UNIHAKKA INTERNATIONAL SDN BHD | 21 Mar 2018 17,59 | (867388-U) | 12, Jalan Tampol 7/4,Kawvasan Perlndustran | Tampoi,81200 Johor Bahru,Juhor | TAXINVICE | Invaice # | OR18032102170360 | Qty | Total | SR 1C0100o0d121 - Yong Tau Foa (S) | 31,60 | SI.BO | SR 100100000035 | Meat _ | Vege | 57.10 | S7.10 | Total Amount: $8.70 | @ST @696; 50.49 | Nett Total: $8.70 | Payment Mode | Amount | CASH | 58,70 | change | S0.00 | GST Suminary | Noounts} | Taxts | Sh-DS | Q69 | 049 | asT REG #000858105684 | BAR WANA RICE@PERMAS JAYA | (Pice Inchusive 0l GSTZ | Thank You = | Come Againl | Llke and Fallav Us on Facgbookl | Facebaak comBaiWangRlce | Item"
+}

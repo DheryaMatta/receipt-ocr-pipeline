@@ -1,0 +1,29 @@
+{
+  "file": "X51005447841.jpg",
+  "overall_confidence": 0.8681,
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "confidence": 0.8368,
+    "flagged": false
+  },
+  "date": {
+    "value": "09/03/2018",
+    "confidence": 0.7676,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "10.40",
+    "confidence": 1.0,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "09/03/2018.23PM",
+      "price": "4.21",
+      "confidence": 0.6676,
+      "flagged": true
+    }
+  ],
+  "raw_text": "PASARAYA BORONG PINTAR | SDN BHD | BR No: (124525-H) | NO 13-G819-1819-2 JALAN TASIK UJTAMA 4, | MEDAN NIAGA TASIK DAMAI | 016-5498846 , | GST No. | 09/03/2018 4.21.23PM | TAX INVOICE | TRN: CR008252 | COUNTER 3 | CASHIER: 2 | QTY UOM | UNIT Amt | Exc. | Amt | Inc, | GST | Price | Tax | Tax Code | A8m SARSAP JJ0ML | WALK | 1.20 | 20 | 1,20 | ZRL | 1OOPLUS REGULAR BOOML | WALK | 1.90 | 1,.80 | 1.90 | ZRL | Loacker wafer mllk 460 | WALK | 2 70 | 2.70 | 2.70 | ZRL | filehormane.f s/free lomon 25g | WALK | 4.80 | 4.80 | 4.60 | ZRL | 'Total | 4.00 | 10.40 | Total Includos @8T 0% | 10.40 | Customers Pavment | Cash | 10 50 | Change | 10 | @8T summary | Amount (RM) | Tax (RM) | ZRL \"0 % | 10 40 | O.00 | \"Goods sold are not returriable | Thank you for shopping at | PASARAYA | BORONG PINTAR SDN BHD | Qty:"
+}

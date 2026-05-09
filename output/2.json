@@ -1,0 +1,35 @@
+{
+  "file": "2.jpg",
+  "overall_confidence": 0.3767,
+  "store_name": {
+    "value": "Give us",
+    "confidence": 0.7247,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "029200.63",
+    "confidence": 0.4055,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "RFF #9128",
+      "price": "029200.63",
+      "confidence": 0.4555,
+      "flagged": true
+    },
+    {
+      "name": ".42",
+      "price": "11.30",
+      "confidence": 0.424,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Give us | feecback_ | sucvey . walmart-coh | Thank | you! ID #: ZPB65JHCFZ2 | Walmart = | 949-498-5669 WT :MICHAEL | 951 AVEMDA PICO | SAN CLEENTE CA 92673 | ST# | 02527 CP# 003045 TER 45 TR# 06193 | OATMEAL | 007874243408 | OT 2002 Tu | 081236803115 | ATHLETICS | 019104567781 | DEXAS 15x20 | 008429710921 | 12.97 | Subtota | TAX 1 | 7.750 | 49.9 | DEBIT | CGER | 88 | CHAMGE @UE | F7T DEBIT | Pay FROM PRIMARY | 49.90 | TOTAL | PURCHIASE | US DEBIT | ITIT | 9639 I 0 | RFF # 029200.639128 | NETWORK ID_ | 0056 APPR CODE/461500 | US DEBIT | ATD ACOOOOOISBOEAD | AAC | T56F4 B82B54EED | TERMNAL | # SCC11004 | 10n18/20 | 11.30.42 | ITEMS solD 4 | Ich 2400 4776/4305 /8847 | 1471 | W | Introducing Walmart+ | Join lodaxat walriar Lcomiptus | Loy Frice Yo4 Cat | TrztoEvery | Day _ | 10718/2"
+}

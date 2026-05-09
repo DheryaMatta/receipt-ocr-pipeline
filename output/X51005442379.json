@@ -1,0 +1,41 @@
+{
+  "file": "X51005442379.jpg",
+  "overall_confidence": 0.8302,
+  "store_name": {
+    "value": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "confidence": 0.696,
+    "flagged": true
+  },
+  "date": {
+    "value": "24 Mar 2018",
+    "confidence": 0.8806,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "59.20",
+    "confidence": 0.914,
+    "has_keyword": true,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "24 Mar 2018",
+      "price": "18.23",
+      "confidence": 0.7806,
+      "flagged": false
+    },
+    {
+      "name": "Ampunt; S",
+      "price": "9,20",
+      "confidence": 0.5897,
+      "flagged": true
+    },
+    {
+      "name": "GST @6%6: S",
+      "price": "0.52",
+      "confidence": 0.41,
+      "flagged": true
+    }
+  ],
+  "raw_text": "UNIHAKKA INTERNATIONAL SDN BHD | 24 Mar 2018 18.23 | {867388-U} | 12, Jalan Tampoi 7/4,Kawasan Perinduslian | ampol,81200 Johor Bahru, Johor | TAXINVOICE | Involce # | 0R+8032402+70368 | Item | Total | SR I0q1000Q0027- 2 Meat | 58.70 | 58.70 | SR I001000Q0064-Add Vagetable | S0,50 | 50.50 | Tota | Ampunt; S9,20 | GST @6%6: S0.52 | Natt Total; 59.20 | Payment Mode | Amount | CASH | 59.20 | Change | S0.0Q | GST Suinmary | Amourfts) | Taxe} | SR = GSI' \u20ac6% | GST | #0006581 95584 | BAR WANG RICE@PERMAS JAYA | (Frlce Incluslve Of GST} | Thank You | Come Ageinl | and Follaw Ua on Facebookl | Facebook conBarWangRice | {863m6 | Vege | 'Reg | Like"
+}

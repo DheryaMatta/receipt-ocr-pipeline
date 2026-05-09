@@ -1,0 +1,29 @@
+{
+  "file": "X51005442344.jpg",
+  "overall_confidence": 0.7764,
+  "store_name": {
+    "value": "YONG TAT HARDIARE TRADING",
+    "confidence": 0.6507,
+    "flagged": true
+  },
+  "date": {
+    "value": "13/03/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "101.00",
+    "confidence": 0.6786,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "Time;.00",
+      "price": "12.40",
+      "confidence": 0.5632,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Y029*2 | YONG TAT HARDIARE TRADING | JM0292497-D} | NQ 4,JALAN PERJIRANAN 10, | TAMAN AIR BIRU; | 81700 PASIR GUDANG _ | JOHOR. | TEL : 07-2614733 | FAX : 07-2614733 | YONGTATAI@YAHOOCOM.MY | GST ID : 001570349056 | TAXINVQICE | No_ | C500035863 | Date_ | 13/03/2018 | [Joc | USER | Time; 12.40.00 | Cashier | Ref, | Salasperson | (GST} | {Gst) | S Pilca | SiPrice | Arnalit | Tax | Iterd | 50.88 | 50.88 | 2597 | 1.Q0 PCS | 48.0Q | 10' WING COMPASS   6s180i | Do SET | 47.17 | 60.00 | 50.00 | 5736 | 1J8*-3/4\" | HOLLOW PIJNCH SET | Spi | T06.,88 | Total Qty: | Total Sales | Excluding GsT) | 95.17 | Discont | 0,CO | Total (ST | 5.71 | Roundiry | 02 | Total | Sales (Inclusive of GST) | 100.90 | CASH | 101.00 | Change | 0,40 | Tst SUMMAFY | Iax Cede | AintRM) | Tax(RM | 95 | 6 7 | SR | Total | 95.17 | 5.71 | GOODS SOLI) ARE NOT RETUKNABLE, THANK YQU | 12PCS:"
+}

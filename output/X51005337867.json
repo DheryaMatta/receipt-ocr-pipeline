@@ -1,0 +1,29 @@
+{
+  "file": "X51005337867.jpg",
+  "overall_confidence": 0.3935,
+  "store_name": {
+    "value": "4zk",
+    "confidence": 0.1978,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "30.25",
+    "confidence": 0.9828,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Due",
+      "price": "30.25",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "4zk | OLOTOWN | WHITE | COFFEE | Old Town Kopitiam Sdn Bhd (716289-X) | Sri Rampa | Tel : 03-4148   1876 | Guest | Check | #THIS TS NOT | A RECEIPT++ | GST | ID:00080 1587200 | COUNTER3 | 200g LIZA | Check : 37617 | Cover : | 22 Mar | 18 | 12:44:00 PM | Table:5 | T | Dine In | ST30 | 13. 87 S | BRIO Stm Ginger R | S | TF2 (H) Teh Tarik | S | HS4 | 12.07 S | SNS Curry Mee | S | TF7 (C) | Lemon | S | Subtotal = | 25.94 | 1OX Srv Chg: | 2.59 | GST   05X | 1,71 | Total = | 30.24 | Rounding: | 0,01 | Amount | Due 30.25 | INCLUSIVE | 0 . 00 | ~3004  STORED 22 Mar | 18 02:1  .50 PM--- | THANK   YOU | PLEASE COME AGAIN | GST @5X | included | in tota ( | GSTSummary | Amount(RM) | GST (RM) | S-GST  Q6X: | 28.53 | 1.71 | Z-GST @OX: | 0.00 | 0,00 | XW | Sy"
+}

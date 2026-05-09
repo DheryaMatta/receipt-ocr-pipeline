@@ -1,0 +1,22 @@
+{
+  "file": "X51005444045.jpg",
+  "overall_confidence": 0.3528,
+  "store_name": {
+    "value": "LOT P.T;",
+    "confidence": 0.502,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "1,40",
+    "confidence": 0.5563,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [],
+  "raw_text": "99 SPEED MarT S/8 (519537-X) | LOT P.T; | JaLHN | TANaN  BERKELEY | 4II50 | SELANCOR | 1245-DESH SRI HartamAS | GST ID. ND | 0001841747712 | IMVOICE Nd | 3 | 58341/103/T0138 | 09:Q6PH | 569547 | [9-03-J8 | 403 SUMQUICK CREN 8401 | RKIJ.40 $ | Total Sales (Inclusive 6ST) RH | JL,40 | Cam4 & | J1,40 | JN | 00 | 33eT | OST Suteary | Azdunt(rn) | Tax(RH) | 8 | 67. | JO. 75 | 65 | Thank You; Pleaze core | Keep the irvoice for applicable returns | 281J , | Angsa, | KLAHD, | again"
+}

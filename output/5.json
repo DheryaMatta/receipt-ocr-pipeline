@@ -1,0 +1,29 @@
+{
+  "file": "5.jpg",
+  "overall_confidence": 0.8223,
+  "store_name": {
+    "value": "WHOLE FOODS",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "9/15/2020",
+    "confidence": 0.8037,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "828.28",
+    "confidence": 0.6633,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "ea",
+      "price": "810.00",
+      "confidence": 0.682,
+      "flagged": true
+    }
+  ],
+  "raw_text": "WHOLE FOODS | MA RKET | Sunnyvale SVL , 408-419-1290 | 150 | E | Mc Kinley Ave | Sunnyvale_ | CA 94086 | TTL | SEA SALT | POT CHP | $1.29 F | ARAIDED BRIOCHE | $6.99 | F | cHEF | PLATE MEAL $10 | 2 | 810.00 ea | $20.00 | F | Subtotal : | 828.28 | Net Sales: | 828.28 | Total | 528 .28 | Sold Itens: | Paid: | 5i | ;3 | #K' | RETURNS : | We | are | now accepting returns | on | purchases with the fol owing conditions: | Returns | wi 1 | only | be accepted | on purchases | made | on | or | after 9/15/2020 _ | AI 1 | returns | require | a receipt _ | No | returns | on | items | purchased after 90 days. | For | additionl | information please visit wfm. com/return | *xxxxxxxxxxxxxxxxxxxxrrxxxxrxxxxxrrxk | Earn 5% Back | at Whole Foods Market | with | the | Amazon Prime Rewards | Visa. | Learn | more at amazon. COM/amazonvisa | Xrxxxxxxxrxrxxrrrrrrxrxrxr*rx | HOW WaS YOUR SHOPPING EXPERIENCE? | Go to: | http: / /www.wfm. comv/feedback | ENTER FOR | A CHANCE | To win | A $250 GIFT | CARD | 908 6387 02/10/2021 07:10 PM | 63011070790806387021020210 | THQW62ZD | Thanks | fon | Foods"
+}

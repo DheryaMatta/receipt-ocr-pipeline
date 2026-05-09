@@ -1,0 +1,29 @@
+{
+  "file": "X51005268262.jpg",
+  "overall_confidence": 0.5007,
+  "store_name": {
+    "value": "KOME RRSTER HARDWIARE &",
+    "confidence": 0.6824,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "50.00",
+    "confidence": 0.8198,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "221222017",
+      "price": "14,03",
+      "confidence": 0.4839,
+      "flagged": true
+    }
+  ],
+  "raw_text": "KOME RRSTER HARDWIARE & | ELECTRICRL | No.ttG & 115G, JALAN SETIA GEMBILANG | UtjeG BANDAR SETIA ALAM, | 40170 BANDAR SETIA ALAM , | SELANGOR | Compzny Reg No. ;SAOJZItist-P | GST Rey No. '0016379t1168 | TaX (aoice | Iqvolcz No:: | CS67832 | Date | 221222017 14,03 | Caahler#: | CasHER | RM | Code | Z4Mmx7y M.ONIe TAPE | 1.00 | X | 15.9q | 15.90 | Subtota' : | 15.90 | Total Excl, 01 GST | t5,d0 | Totzl Ingl. qt GsT | 45.90 | Total Amt Rounded | 15.90 | Pzyment | 50.00 | Change Ouz | 34,10 | Totz} Item(a} : 1 | 'uhmary | Artourii (RM) | Tax (Q} | SR | 6% | ts.00 | 0,90 | \"\" | 004' | THANK YQU | At GoCDs RETURN PLCASE 0Q WITHIN | 7 DayaWTH ORIGINIAL ReceipT TQ"
+}

@@ -1,0 +1,29 @@
+{
+  "file": "X51005230617.jpg",
+  "overall_confidence": 0.6867,
+  "store_name": {
+    "value": "Gerbang",
+    "confidence": 0.8486,
+    "flagged": false
+  },
+  "date": {
+    "value": "18/01/2018",
+    "confidence": 0.4855,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "39,47",
+    "confidence": 0.726,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Jalan SS21/400 Peta) ing Jaya",
+      "price": "39,47",
+      "confidence": 0.776,
+      "flagged": false
+    }
+  ],
+  "raw_text": "Jc | 1950 | Gerbang | Alaf Restaurants Sdn Bhd | (65351-M) | formerly known as | GoIden Arches Restaurants Sdh Bid | Licensee of McuonaId's | Leve] 6, | Bangunan TH, | Damansara Uptown3 | No.3 , | Jalan SS21/39,47400 Peta) ing Jaya | Selangor | (GST ID Noz | 000504664064) | McDonald' s | BHP  Taman Melawat i ( #328) | Te} | No_ | 03-4162-2318 | TaX INVCICE | MFY Side | Inv# 003281900229170 | ORD #50  ~REG #19-  18/01/2018 10:27:03 | QTY ITEM | TOTAL | 2 ChicMcMuffin | 11.00 | M Porridge | 5.60 | BM ZHotCakes | 10.00 | L | Coke | Takelut Total | (inc] GST) | 26.60 | Total Rounded | 26.60 | Cash Tendered | 70 , 00 | Change | TOTAL InCLudeS 6X GST | We 'd Iove to hear your feedba | sit | Www | mcdfeedback . COM | OR | Download My McD Feedback | from | Google Play/App Store | to share your experience | Thank  You ad Please Come Again. | Customer Service HotI ine | 03-2726-5600 | pu^ | 05?"
+}

@@ -1,0 +1,22 @@
+{
+  "file": "16.jpg",
+  "overall_confidence": 0.7858,
+  "store_name": {
+    "value": "Sea back %f recelpt for vour chance",
+    "confidence": 0.4785,
+    "flagged": true
+  },
+  "date": {
+    "value": "11/13/17",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "23.19",
+    "confidence": 0.8789,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "0 | Sea back %f recelpt for vour chance | to win $1000 | ID | #: | 7L2T9HJM25F | Walmart | Save money- Live better. | 701 | 223 | 3066 | HANACER TIM MORRIS | 2717 Rock ISLAMD PL | BISMARCK ND 58504 | ST# 01534 CPh 009048 TE# 48 TR# 04455 | 6 WING FLATE 020108870398 | 3 | ASST 27 | 053099856595 | 4_ | X | CUTIE | CAR | 063099656644 | TA | {g0a | 3 | 1 | TOTAL | CEBIT | TEND | 3 | CHANCE DUE | EFT | DEBIT | PAY FRCM PRIMARV | 23.19 | TOTAL PURCHASE | US OEBIT | Krir | I*r* | Irtt | 2696 | I 0 | REF | # 731700494718 | NETWORK ID_ | 0081 | APPR CODE 936886 | uJS DEBIT | AID A0000000980840 | TC 5887723904583844 | *Mo SIGNATURE REQUIRED | TERMINAL | # SC011090 | 11/13/17 | 12:34:04 | # ITEMS SOLD 3 | TC# 2188 7274 6444 1567 3762 | Low Prices You Can Trust_ | Every Day _ | 11/13/17 | 12:34:11 | Store receipts | on vour | phona _ | Nalmart | P | ay"
+}

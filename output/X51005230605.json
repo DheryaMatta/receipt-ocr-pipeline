@@ -1,0 +1,29 @@
+{
+  "file": "X51005230605.jpg",
+  "overall_confidence": 0.5418,
+  "store_name": {
+    "value": "PETROH BXT LANJAN $8",
+    "confidence": 0.375,
+    "flagged": true
+  },
+  "date": {
+    "value": "01/02/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.2505,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "A-x",
+      "price": "6.00",
+      "confidence": 0.3005,
+      "flagged": true
+    }
+  ],
+  "raw_text": "PETROH BXT LANJAN $8 | ALSERKAM  ENTERPRISE | Te] : 03-6156 8757 | Co Ko: | 001083069-M | KM 458.4 | BKT LAMJAN UTARA, | L/RAYA UTARA SELATAN,SG BULOH | 47000  SUNGAI BUL | GST   ID Mo: 001210736640 | TAX IMOICE | TaX INVOICE NO: 19729058 | POS: | Store k.= | 129077 | Babu | 01/02/2018 | 4:43:17 PH | 2 | double ,aint te | 3.00 | sandwich vanilI | 1.90 | GSTRM: | 0,28 | Tata] RM inc.GST: | 4.90 | Cash | 5.00 | Change | 0.10 | GST   Summary | Anount (RM) | Tax (RH) | A-6.00x | 4,62 | 0,28 | ITAL INCLUES 6.OOX | GST | Use 3000 Petron Miles | points to pay for | R,45 Fue]"
+}

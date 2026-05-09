@@ -1,0 +1,35 @@
+{
+  "file": "X51005442376.jpg",
+  "overall_confidence": 0.8711,
+  "store_name": {
+    "value": "UNIXAKKA INTERNATIONAL SDN BKD",
+    "confidence": 0.8777,
+    "flagged": false
+  },
+  "date": {
+    "value": "22 Mar 2018",
+    "confidence": 0.9206,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "97,80",
+    "confidence": 0.8151,
+    "has_keyword": true,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "22 Mar 2018",
+      "price": "18.24",
+      "confidence": 0.8206,
+      "flagged": false
+    },
+    {
+      "name": "@ST @8%",
+      "price": "90.43",
+      "confidence": 0.3547,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Ao | UNIXAKKA INTERNATIONAL SDN BKD | 22 Mar 2018 18.24 | (887388-U) | 12, Jatah Tampoi 7/4,Kawasan Perindusttlan | Tampoi,81200 Johor Bahru; Johor | TAX INVOICE | Invoice # | OR180322021701428 | Ilem | Qty | Total | SR /00100000u35: | Meet + 3 Vege | S7.10 | S7.10 | SR 100100000064-Add Vegetable | S0.50 | 90,50 | Total Amounl: 57.80 | @ST @8%: 90.43 | Nett Total; 97,80 | Payment Mode | Amount | CASH | S7.80 | Change | SD.OD | GST Summaryf | Amaunlft} | Taxts} | OST46% | 7.17 | GST ReG #000856195684 | BAR WANQ RICE@PERMAS JAYA | (Price Inclusive 0I GST) | Thank You | Came Again] | Like and Follow Us on | acebookl | Facebook com BarWangRice | 3113"
+}

@@ -1,0 +1,29 @@
+{
+  "file": "X51005365187.jpg",
+  "overall_confidence": 0.8647,
+  "store_name": {
+    "value": "F&P PHARMACY",
+    "confidence": 0.5941,
+    "flagged": true
+  },
+  "date": {
+    "value": "02/03/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "31.90",
+    "confidence": 0.9999,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "16.46",
+      "confidence": 0.7094,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3-1707067 | F&P PHARMACY | 002309592-P) | NO.20, GROIJND FLOOR, | JALAN BS 10/6 | TAMAN BUKIT SERDANG, | SFKSYEN 10. 433J00 SERI KEMBANGAN. | SELANGCR DARUL EHSAN | TFL | 03-89699823 | GST | No | 001880666112 | TAX INVQICE | Dor; No | CS00110240 | Date' | 02/03/2018 | Cashier | F&P | Time | 16.46.00 | Salesperson | Ref | (GST) | (GST) | Item) | Qty | SIP ice | SiPrice | Amount | Tax | 955789210625 | 5.66 | ~.0@ | 6,QQ | SR | HOMECARE GASCOAL 50MG | 1486 | 6 00 | Dd} | 00 | ZRL | P.P | NAPROXEN NA 275 MG | 955783740003: | 4 30 | 4 30 | 4 30 | ZRL | YEl LOWV LOON 30 MI | 1014 | 358 | 80 | 3 80 | SR | PANADI | SOLUBLE TABI ET | 1156 | 6 13 | 50 | 6 60 | SR | PmS GAIJZE #ANDAGE 5cM | X 4M | 955061014 | O0 | 5 30 | 5 30 | SR | DETTOL b MI | Total | 31 90 | Toial Sales | Exck Iding GST ) | 30.68 | Discount | 0.00 | Totai GST | 1 22 | Rou Iling | 0.00 | Tatal Sales (Irclusive uf GST) | 31.90 | CASH | s0.00 | Change | 18.10 | GST SUMMARY | Iex Code | Ant (RM) | Tax (RI | SR | 20) 38 | 1.22 | ZKL | 0 | 10 30 | 0.00 | Total | 30.68 | 1.22 | GCODS SOLD ARE NOT RETURNABLE & EXCHANGABLE, | THANK YOU. | Reg | Qly"
+}

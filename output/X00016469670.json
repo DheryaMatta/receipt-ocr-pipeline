@@ -1,0 +1,29 @@
+{
+  "file": "X00016469670.jpg",
+  "overall_confidence": 0.7574,
+  "store_name": {
+    "value": "tan chay yee",
+    "confidence": 0.6816,
+    "flagged": true
+  },
+  "date": {
+    "value": "15/01/2019",
+    "confidence": 0.6778,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "193,00",
+    "confidence": 0.9127,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "SR",
+      "price": "193.00",
+      "confidence": 0.8449,
+      "flagged": false
+    }
+  ],
+  "raw_text": "tan chay yee | #4* | COPY | ##4 | OJC MARKETING SDN BHD | Roc Mo: 538358-H | NO 2 & 4, JALAN BAYU 4, | BANDAR SERI ALAM_ | 81750 MASAI, JOHOR | Tel:07-388 2218 Fax;07-388 8218 | Email: ng@ojcaroup com | TAX INVOICE | Invcice No | PEGIV-1030765 | Date | 15/01/2019 11;05416 AM | Cashier | NG CHUAN MIN | Sales Persor | FATIN | Bill To | The PeAK QUARRY Works | Addrcss | Pesctiption | Qty _ | Ptlce | Ampurt | OOOO0Q1li | 193,00 | 193.00 SR | KINGS SAFETY SHOES KWD BOS | Qty: | Toial Exclude &57 | 193.00 | Total GsT #69 | 0,00 | Total Inclusive GST= | 193.00 | Round_Amt: | 0.QQ | TOTAL: | 193,00 | VISA CARD | 19300 | XXXxAOn0o04318 | Appraval Code;ooo | '9J.c0) | Goods Sold | Not Returnable & Refundable | Thank You_ | Plcase Corne Agaln:+++# | Arc"
+}

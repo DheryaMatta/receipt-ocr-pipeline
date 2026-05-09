@@ -1,0 +1,21 @@
+{
+  "file": "4.jpg",
+  "overall_confidence": 0.6186,
+  "store_name": {
+    "value": "Walmart",
+    "confidence": 0.9997,
+    "flagged": false
+  },
+  "date": {
+    "value": "12/00/16",
+    "confidence": 0.856,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": [],
+  "raw_text": "Walmart | Savt monty: Ltve batter: | STt | 43 | 3 | K | # | 95145 | HRo\" | 05q60} | TaX | 7 | 0 | Je4moe' | ta1C | 1 | EFT DEAIT | PRIAARY | totaL | BgeA | mtt | Hiataherr | CQW;E087193 | 12/00/16 | 12459;24 | ITEHS SOLD | Mn | Oren | 572784 | J5h2s | Sovlntt Catcher | Scon with Ialart | ECcona"
+}

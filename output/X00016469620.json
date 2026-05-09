@@ -1,0 +1,29 @@
+{
+  "file": "X00016469620.jpg",
+  "overall_confidence": 0.714,
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 0.9202,
+    "flagged": false
+  },
+  "date": {
+    "value": "12-01-19",
+    "confidence": 0.4913,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "33,90",
+    "confidence": 0.7304,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "RH",
+      "price": "33,90",
+      "confidence": 0.7804,
+      "flagged": false
+    }
+  ],
+  "raw_text": "tan woon yann | MR 0.4, | (JOKUR ) | SDN BHO | (CO,REG | 933109-X | loT1851-4 | & 185 1-B_ | JaLAN KPB | Kahasan PERINDUSTRIAN BALAKONG | 43300 | SERI | KEMBANGAN , | SELANGOR | (MR OIY TeSCO | ERBAU) | INVOICE - | CHOPPING BoARD 35. 5x25 , 5Ch 803H# | EZ1OHDO5 | 24 | 8970669 | X 19.00 | 19.00 | AIR PRESSURE SPRAYER SX-575-1 | 1.5L | KCQ-7 | 15 | 9066468 | 8. 02 | 8 . 02 | maxcq | WINOSHILED CLEANER 12OHL | Wa14-34 | 48 | 955703 | 100236 | 3 ,02 | 3.02 | BOPP TaPE 48MM+100h CLEAR | FZ-04 | 36 | 69358 18350846 | 3 , 88 | 3 , 88 | Item(s | Qty(s) | TOrAl | RM 33, 92 | ROuND | nG  ADJUSTHEM | ~RM 0 .02 | TOTAL | ROUnOEO | 33.fv | RH 33,90 | CaSH | RH 50 .00 | CHANGE | RH | 16 , 10 | 12-01-19 21:13 SHOI ZKO9g | T4 Ru0u027830 | OPERATOR | TRAINEE | CASHIER | EXCHANGE | ARE | ALLOWED WIThIN | DAYS | WItk RECEIPT | STRICTLY | no CaSH REFUND ,"
+}

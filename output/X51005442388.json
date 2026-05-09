@@ -1,0 +1,35 @@
+{
+  "file": "X51005442388.jpg",
+  "overall_confidence": 0.4069,
+  "store_name": {
+    "value": "15, JALAH peRHAS   10/7 , PERHAS",
+    "confidence": 0.2222,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "21.60",
+    "confidence": 0.9986,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Zx (DanUf",
+      "price": "5.90",
+      "confidence": 0.2007,
+      "flagged": true
+    },
+    {
+      "name": "1H",
+      "price": "4.90",
+      "confidence": 0.3504,
+      "flagged": true
+    }
+  ],
+  "raw_text": "CONTENTO (J0761170 | 15, JALAH peRHAS   10/7 , PERHAS | 81750  MaSAI   JOHor | 20/03/1& 87:19 | 000000H001429 | Zx 5.90 (DanUf | 11.B0 | Rabh le H | Ix 490 | 1H   4.90 | Yam #i | Ix 100 GJixaick ) | DX | 1.bo | Anb OH | Ix } 90 | RH | 3.90 | #. Che) | ITFXS 50 | ###TOTHF | RM | 21.60 | CASH | RH | 30 . Q0 | chAHGE | RH | 8. 40 | THaNK YOu | FoRHARD  TO YOUR  NEXT   VISIT | A50304"
+}

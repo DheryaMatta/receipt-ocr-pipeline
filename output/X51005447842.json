@@ -1,0 +1,29 @@
+{
+  "file": "X51005447842.jpg",
+  "overall_confidence": 0.9235,
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "14/03/2018",
+    "confidence": 0.7724,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "5.00",
+    "confidence": 0.9982,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "14/03/2018 34PM",
+      "price": "4.06",
+      "confidence": 0.6724,
+      "flagged": true
+    }
+  ],
+  "raw_text": "PASARAYA BORONG PINTAR | SDN BHD | BR No. | (124525-H) | NO 19-6819-1819-2 JALAN TASIK UTAMA | MEDAN NIAGA TASIK DAMAI | 016-5498845, | GST No. | 14/03/2018 4.06 34PM | TAX INVOICE | TRN; CR0008955 | COUNTER 3 | CASHIER: 1 | QTY UOM | UNIT Amt | Exc | Amt | Inc. | GST | Price | Tax | Tax Code | GB CR-CORN | WALK | 0.90 | 0.90 | 0.90 | ZRL | \"Total | 1.00 | 0.90 | Total Includes @ST 0% | 0.90 | Customers Pavment | Cash | 5.00 | Change | 4.10 | GST Summary | Amount (RM) | Tax (RM) | ZRL = 0 % | 0.90 | 0.00 | \"Goods sold are not returnabla | Thank you for shopping at | PASARAYA | BORONG PINTAR SDN BHD | Qty:"
+}

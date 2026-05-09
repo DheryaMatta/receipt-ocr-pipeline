@@ -1,0 +1,35 @@
+{
+  "file": "X51005433543.jpg",
+  "overall_confidence": 0.4208,
+  "store_name": {
+    "value": "nozarz",
+    "confidence": 0.4889,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "8.20",
+    "confidence": 0.7736,
+    "has_keyword": true,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "13 Mar Z018",
+      "price": "18.35",
+      "confidence": 0.7654,
+      "flagged": false
+    },
+    {
+      "name": "Ampunt",
+      "price": "38,20",
+      "confidence": 0.4497,
+      "flagged": true
+    }
+  ],
+  "raw_text": "nozarz | UNIHAKKA INTERNATIONAL SDN BHD | 13 Mar Z018 18.35 | (867383-EJ) | 12, JJalan Tampoi 7{4,Kawasan Perindustrian | ampoi | 1200 Joho: Bahiu,Johor | TAXINVOICE | Invoice # | OR18031302170441 | Item | al | Total | 6R /d100000035 | Meaf + 3 Vege | 57.10 | S7.10 | SR F0D1DDOOOO;S- Vegeteble | 51.10 | #t.jQ | Total | Ampunt: 38,20 | AST @696; #D.46 | Nett Total; $8.20 | Payment Mode | Amourt | CASH | 58,20 | Change | So.00 | LST Sunmary | Ariruntrs} | Tax(s) | 34=8 | 026% | GST REG #000656t95584 | BAR WANG RICE@PERMAS JAYA | (Price Inclusive Ol GST) | Thank You- | Come Againl | Llke | ollaw Us an | cebcokl | Facebook com BaiWvangRice | and"
+}

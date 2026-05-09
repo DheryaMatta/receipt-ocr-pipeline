@@ -1,0 +1,41 @@
+{
+  "file": "X51005442382.jpg",
+  "overall_confidence": 0.4647,
+  "store_name": {
+    "value": "Ao31",
+    "confidence": 0.1703,
+    "flagged": true
+  },
+  "date": {
+    "value": "20 Mar 2018",
+    "confidence": 0.6993,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "0,80",
+    "confidence": 0.5246,
+    "has_keyword": true,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "20 Mar 2018",
+      "price": "17,55",
+      "confidence": 0.5993,
+      "flagged": true
+    },
+    {
+      "name": "Tolal Amount",
+      "price": "56,00",
+      "confidence": 0.4875,
+      "flagged": true
+    },
+    {
+      "name": "@8%",
+      "price": "50.37",
+      "confidence": 0.6771,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Ao31 | UNIHAKKA INTERNATIONAL SDN BHD | 20 Mar 2018 17,55 | {867382-U} | 12 Jalan Tampof 7/4,Kawasan Perndustlah | Tamppl,e 1200 Jahor Bahr,Johor | TAXINVOICE | Invoice # | OR18032002170471 | Item | Oty | Tata | 5R 100100oodo61 - 6 Vege | 56,60 | 56.60 | Tolal Amount: 56,00 | GST | @8%: 50.37 | Nett Total: %0,80 | Payment Mode | Amount | CASH | 51.60 | Change | S0,00 | 0St Summary | Aount(} | Takfs} | SR-GST@6% | 673 | GSt REG #000858195584 | BAR WANGRICE @FERMAS JAYA | {Piice Inclusive O1 @ST} | Thank You | Cpme Againi | Llke and | ollow Us an Facebaakl | Facabook com BarliangRlce"
+}

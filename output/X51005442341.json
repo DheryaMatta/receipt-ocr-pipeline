@@ -1,0 +1,21 @@
+{
+  "file": "X51005442341.jpg",
+  "overall_confidence": 0.4599,
+  "store_name": {
+    "value": "RESTAURHNT",
+    "confidence": 0.6824,
+    "flagged": true
+  },
+  "date": {
+    "value": "09/03/2018",
+    "confidence": 0.6974,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": [],
+  "raw_text": "RESTAURHNT | suu3'ts | k3-113, | IBPAHIH  SULTAH | 80300   JOHOR  BAHRU | JOHOR | HjP: 019-7521215 | Q18-7867868 | 09/03/2018 Z1:28 | 0001 | 000000F7259 CASHIEROT | DPT.05 | 149. | DPT.06 | RH | 21.6 | 88 | CKSH | RM | 170. 0o"
+}

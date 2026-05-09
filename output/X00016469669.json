@@ -1,0 +1,29 @@
+{
+  "file": "X00016469669.jpg",
+  "overall_confidence": 0.9142,
+  "store_name": {
+    "value": "tan",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "09/01/2019",
+    "confidence": 0.7561,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "70.00",
+    "confidence": 0.9864,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "09/01/2019;11 PM",
+      "price": "8.01",
+      "confidence": 0.6561,
+      "flagged": true
+    }
+  ],
+  "raw_text": "tan | yee | AIxc ` HO TRAIHNO : | No.284,JALAN HARMONt 3/2 | TAMAN DESA HARMONI , | 81100 Jt OR BAHRU KJt{(R | 07-355 2616 | Cash Bili | \"0i-143008 | Date | 09/01/2019 8.01;11 PM | Cashier | 01 | Desciiplion | Qty | Price | Amount | RM | RM | 1\"Iausik\" | 15.50 | 31.00 | otal | 37 0o\" | Tolal Amqunt; | Jio | Cash Recelved | 701 0 | Change | 70.00 | n6oods Sold | 0\u20ac | non-rxfundable | RI# | Thank You\"an | s*\"Please Come AqaintA+ | 3/-00 | chay"
+}

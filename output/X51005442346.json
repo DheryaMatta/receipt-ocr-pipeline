@@ -1,0 +1,29 @@
+{
+  "file": "X51005442346.jpg",
+  "overall_confidence": 0.6975,
+  "store_name": {
+    "value": "PERNIAGAAN ZHENG HUI",
+    "confidence": 0.7317,
+    "flagged": false
+  },
+  "date": {
+    "value": "16/03/2018",
+    "confidence": 0.8605,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "17.34",
+    "confidence": 0.5003,
+    "has_keyword": false,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "Tima;.00",
+      "price": "17.34",
+      "confidence": 0.5503,
+      "flagged": true
+    }
+  ],
+  "raw_text": "PERNIAGAAN ZHENG HUI | JMo325956-V | NO.5g JALAN PERMAS 9/6 | BANDAR BARU PERMA8 JAYA | 81750 JOHOR BAHRU | TEL | 07-385 7524 | FAX : 07-386 3793 | GST NO ; 000800589824 | GMPLIFIED TAX INVOICE | CASH | Racaipt# | CS00035288 | Salesperson; | Date; 16/03/2018 | Cashier; USER | Tima; 17.34.00 | (RM} | (RM' | Item | @ | Ameuni | 3934 | 7,66 | 7,68 | SR CAR PARKING COUPON | ToT | 'Excludad GST) Sub Total (RM) | piscount (RMI} | D.OQ | Tatal GST (RM} | 0.45 | Rounding (RM) | G.0Q | Totai (RM) | 8.00 | CABK | 8.00 | Change {RM) | O0 | @St SUMMARY | Tax Code | 4Meunt | ST | SR | 7.85 | Tptal | 7.86 | 045 | GOODS SOLD ARE NQT RETURNABLE, | THANK YOU,"
+}

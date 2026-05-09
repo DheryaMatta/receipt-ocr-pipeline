@@ -1,0 +1,47 @@
+{
+  "file": "X51005442375.jpg",
+  "overall_confidence": 0.3876,
+  "store_name": {
+    "value": "Anz !2",
+    "confidence": 0.1928,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "96,50",
+    "confidence": 0.9701,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "25 Ma; 2018",
+      "price": "18,26",
+      "confidence": 0.7067,
+      "flagged": false
+    },
+    {
+      "name": "Amaunt",
+      "price": "58,50",
+      "confidence": 0.8211,
+      "flagged": false
+    },
+    {
+      "name": "GsT @6%0",
+      "price": "0,48",
+      "confidence": 0.2615,
+      "flagged": true
+    },
+    {
+      "name": "Nett Tolal;",
+      "price": "8,50",
+      "confidence": 0.4878,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Anz !2 | UNIHAKKA INTERNATIONAL SDN BHD | 25 Ma; 2018 18,26 | (867388-L} | 2, Jalan Tampoi 7/4,Kawasah Perinduskian | 'ampoi,81200 Johor Bahru,Johor | TAXINVOICE | Invoice # | 0R18032502170433 | Item | Ql | Total | 5R |001o0ppo06o- | 95.50 | 96,50 | SR I0O1 QOD00O57-Frled Moodle (L} | 53,00 | S3.00 | Tatab | Amaunt: 58,50 | GsT @6%0: $0,48 | Nett Tolal; $8,50 | Payment Mode | Amount | CASH | 38.50 | Change | 90.DQ | Rstsummaly | AnuimIks} | Tavfs) | GST @69 | 9ST REQ #000658106584 | BAR WANG RICE@PERMAS JAYA | (Piice Incluslve 0l GST) | Thank Yqu | Come Agalnl | ad Follow Us on Farebooki | Facebook com Ba WangRlce | vege | Lke"
+}

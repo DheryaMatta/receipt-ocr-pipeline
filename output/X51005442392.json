@@ -1,0 +1,35 @@
+{
+  "file": "X51005442392.jpg",
+  "overall_confidence": 0.9159,
+  "store_name": {
+    "value": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "confidence": 0.9785,
+    "flagged": false
+  },
+  "date": {
+    "value": "29 Mar 2018",
+    "confidence": 0.9663,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "52.10",
+    "confidence": 0.8029,
+    "has_keyword": true,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "29 Mar 2018",
+      "price": "18.19",
+      "confidence": 0.8663,
+      "flagged": false
+    },
+    {
+      "name": "GST (636",
+      "price": "0.40",
+      "confidence": 0.7333,
+      "flagged": false
+    }
+  ],
+  "raw_text": "UNIHAKKA INTERNATIONAL SDN BHD | 29 Mar 2018 18.19 | (867383-U) | 12 Jalan | ampoi 7i4,Kawasan Perindustrian | Tamppi,81200 Johor Bahru,Johor | TAXINVOICE | Invoice | ORI8032802170347 | Qty | Total | SR IOD1QOOQou35- | Meat _ | 3 Vege | \"7.1C | 57,10 | Total Amoun:: 52.10 | GST (636: $0.40 | Nett Total; #7,10 | Paymert Mada | Amourt | CAsH | Change | 50.00 | GSTSummar | ATioLirills) | Faxft] | jsT03 | 6zu | 0.40 | GST REG #000358103584 | @ARWANG RICE@PERMAS JAYA | (Prica Inclusive Ot GST) | Tharkk You | Come Againl | Like and Follow Us on Facebooki | Facebookcom BarWangRice | 0jo3134 | Ten"
+}

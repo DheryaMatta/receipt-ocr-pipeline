@@ -1,0 +1,35 @@
+{
+  "file": "X00016469622.jpg",
+  "overall_confidence": 0.7469,
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 0.7545,
+    "flagged": false
+  },
+  "date": {
+    "value": "26/12/018",
+    "confidence": 0.5705,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "100.00",
+    "confidence": 0.9158,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "HM051;)",
+      "price": "7.26",
+      "confidence": 0.173,
+      "flagged": true
+    },
+    {
+      "name": "MO122 JALAN DEDAF' 13",
+      "price": "1.24",
+      "confidence": 0.1858,
+      "flagged": true
+    }
+  ],
+  "raw_text": "tan woon yann | YONGFATT ENTERPRISE | HM051;7.26) | MO122 1.24 JALAN DEDAF' 13 | 81100 JOHOR BAHRU | TLL | 07-3523888 | GST ID | 0008498 | 3504 | SIMPLIFIED TAX INVOICE | (.AtM | Kur: |lu | (S00031663 | Dale | 26/12/018 | 4Ste | USER | Time | 123100 | yal; . per suh | Ref | It. | SiP ice | Amolini | Taz | 8318 | 40 91 | BQ 91 | S1 | Flt{AN | olri IBA 15 | Total (ly\" | 80 91 | Toliul Sales (Excluding GST | 60 Q1 | Dscolint | Gjn) | Toldl GST | QO | Roliriding | -jj1 | Talal Salus Auelustwv &l GST} | 80.90 | CASH | 100.00 | Sv.9o' | Change | 15,10 | GST SUMMARY | [ax Code | Avl (RM} | Iar (RM} | SR | 80.91 | Qu | Tolal | 80 91 | 00 | J/-\"WJAKE No1 REFUMDAFI \u20ac (ril"
+}

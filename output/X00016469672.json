@@ -1,0 +1,35 @@
+{
+  "file": "X00016469672.jpg",
+  "overall_confidence": 0.7705,
+  "store_name": {
+    "value": "tan",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "11/01/2019",
+    "confidence": 0.3604,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "327.00",
+    "confidence": 0.951,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "07-360",
+      "price": "55,47",
+      "confidence": 0.8459,
+      "flagged": false
+    },
+    {
+      "name": "Time:.00",
+      "price": "09.44",
+      "confidence": 0.8035,
+      "flagged": false
+    }
+  ],
+  "raw_text": "tan | yee | SOON HUAT MACHINERY ENTERPRISE | (Jm0352019-K) | NO.53 JLAN PUTRA 1_ | TAMAN SRI PUTRA. | 81200 JOKOR BAHRU | JOHOR | TEL | 07-55,47360 | 016-7993391 | FAX | 07-5624059 | SOONHUATZOOOCHOTMAIL.COM | GST ID | 002116837376 | CASH SALES | Doc No_ | CSO00Q404O | Date: | 11/01/2019 | Cashier | USER | Time: 09.44.00 | Salesperson) | Ref , | Item | 8/Price | S/Price | Amount | Tax | 1072 | 00.00 | 80 Q0 | 80,00 | REPAIR ENGINE POWER SPRAYER (IUNIT) | workmanship & service | 70540 | 180.OQ | 160.OQ | 160.Q0 | GIANT 606 QVERFLOW ASSY | I07 | 1/ UU | 17 00 | 17.00 | ENGINE OIL | 70741 | fo.00 | 10 0d | 10,00 | GREASE FOR TOOLS 4OML (AKODA} | 70837 | 8,00 | EY2a PLUG CHAMPION | 1643 | 8.00 | 8,00 | 9,02 | STARTER | TALI | 70197 | 10.00 | 10.00 | 10.00 | EYz0 STARTER HANDLE | 70561 | 10,00 | 18,00 | 36,Q0 | HD40 IL COTIN | Tolal @ty | 327 OD | Total Sales | 327,0Q | Discount | 00 | 23.00 | Total | 0,00 | Rounding | 0.0Q | Total Salee | 327.00 | CASH | 327.00 | Change | 0.00 | GOODS SOLD ARE NOT RETURNABLE, THANK YOU. | chay"
+}

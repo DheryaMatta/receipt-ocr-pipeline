@@ -1,0 +1,29 @@
+{
+  "file": "X51005230659.jpg",
+  "overall_confidence": 0.8289,
+  "store_name": {
+    "value": "SWC ENTERPRISE SDN BAD",
+    "confidence": 0.6255,
+    "flagged": true
+  },
+  "date": {
+    "value": "08/01/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "10.00",
+    "confidence": 0.8612,
+    "has_keyword": false,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "11.",
+      "price": "07.06",
+      "confidence": 0.3024,
+      "flagged": true
+    }
+  ],
+  "raw_text": "SWC ENTERPRISE SDN BAD | ((112583J0-V) | Ma | 5-7, Jalan Mahagoni 7/1, | Gekysen 4, | Bandar Utana, 44J00 | Batang Kali, Selangor . | Tel | 03-6057 | 1377 | TAX IKNOICE | (GsT | ID No_ | 002017808384) | 08/01/2018 | Cashier: | 123 | 11.:07.06 | N:01OQO803JZ | Iter/Desc _ | Qty | Price | Amt_ | Zox30 BEG)1KG91XSO) | Zoxz0 | 1KG | 8.00 | 8.00 | Total | TOTAL AMOUNT | 8.00 | CASH | 10.00 | CHANGE | 2.00 | m rtt4n Ietl | 0.45 | Thank | You | Please Come Aqain | Eppde Bold Only Exchangable | Pi | Within | 3 Days | Oty"
+}
