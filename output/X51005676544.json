@@ -1,0 +1,28 @@
+{
+  "file": "X51005676544.jpg",
+  "overall_confidence": 0.6787,
+  "store_name": {
+    "value": "I8\" 0 / '0 /3",
+    "confidence": 0.3074,
+    "flagged": true
+  },
+  "date": {
+    "value": "02/01/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "09.29",
+    "confidence": 0.7288,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Time:.00",
+      "price": "09.29",
+      "confidence": 0.7788,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3 | I8\" 0 / '0 /3 | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290, JALAN AIR PANAS. | SETAPAK, | 53200, KUALA LUMPUR; | TEL | 03-40210276 | GST ID : 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No. | CSO0012494 | Date: | 02/01/2018 | Cashier | USER | Time: 09.29.00 | Salesperson | Ref , | Item | Qty | S/Price | Amount | Tax | 1432 | 2.12 | 2.12 | SR | GLOVE 1200 | PER PAIR) | Total Qty: | 2.12 | Total Sales (Excluding GST ) | 2.00 | Discount | 0.00 | Total GST | 0.12 | Rounding | 0.00 | Total Sales (Inclusive of GST) | 2.12 | CASH | 2.12 | Change | 0.00 | GST SUMMARY | Iex Code | Amt RM | Iax(RM) | SR | 2 00 | 0 12 | Total | 2.00 | 0.12 | GOODS SOLD ARE NOT RETURNABLE, THANK YOU."
+}

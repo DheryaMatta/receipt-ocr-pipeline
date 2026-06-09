@@ -1,0 +1,28 @@
+{
+  "file": "X51005705729.jpg",
+  "overall_confidence": 0.5249,
+  "store_name": {
+    "value": "ASO ELECTRICAL TRADING SDN BHD",
+    "confidence": 0.7194,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "100.00",
+    "confidence": 0.8553,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Tlme:*00",
+      "price": "11.37",
+      "confidence": 0.774,
+      "flagged": false
+    }
+  ],
+  "raw_text": "ASO ELECTRICAL TRADING SDN BHD | 1000131-K | NO 31G, JALAN SEPADU C 25/C, | SECTION 26,TAMAN INDUSTRIES, | AXIS 40400 GHAH ALAM, SELANGOR | TEL : 03-51221701, 61313091 | FAX: | 03-51215716 | GST NO : 000683900928 | TAX INVOICE | Bill To | Recelpt #;  Csodo88810 | Salesperson: | Date; 13/1012017 | Cashier: USER | Tlme: 11.37*00 | Item | (GST) | (GST) | RSP | RSP | Amount | 101861 | 10 | 1.43 | 1.51 | SR: CABLE LUG SOMM(MTO) | 15.12 | 107645 | 75.00 | 79,50 | 79.50 | SR: CRIMPING TOOL_Hs-38,5.5MM - | 38MM | TOT QTY: | 11 | 94.62 | Excluded | Sub Total | 89.26 | Discount | 0.00 | Total GST | 5.36 | -0.02 | Total | 94.60 | CASH | 100.00 | Change | 6.40 | @ST SUMMARY | Tax Code | SR | Amount | GST | 89.26 | 5,35 | Total | 09.26 | 5.36 | GOODS SOLD | NOT RETURNABLE; | THANK YOU, | GST) | Rounding | ARE"
+}

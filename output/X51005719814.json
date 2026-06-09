@@ -1,0 +1,28 @@
+{
+  "file": "X51005719814.jpg",
+  "overall_confidence": 0.7499,
+  "store_name": {
+    "value": "KIKU",
+    "confidence": 0.5609,
+    "flagged": true
+  },
+  "date": {
+    "value": "17/1/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "12.21",
+    "confidence": 0.6888,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "12",
+      "price": "12.21",
+      "confidence": 0.7388,
+      "flagged": false
+    }
+  ],
+  "raw_text": "KIKU | JAPANESE | RESTAURANT | TK Division | K |TCHEN | SDN | BHD | 1202152-P | 19-1,JALAN | MAL INJA | 2, TAMAN | BUNGA | RAYA | 53100 | SETAPAK, KUALA | LUMPUR | TEL _ | 03-4161 | 8936 | INVOICE | Invoico | .9722 | Cash i er : admin | POS No: | Tab |0 | D3 | Date | 17/1/2018 | 12:12.21 | Pax: 0 | iTEM | OTy | U, P (Rm) | disc (%) | Amnt (RM) | Chicken Katsu Bento | BENO? | 12, 90 | 0. 00 | 12. 90 | Omu Curry Fr ied Rice Set | Sct10 | 6. 90 | 0. 00 | 6. 90 | Katau Don | (F  sh) Set | TS02 | Kat | 9.90 | 0. 00 | 9.90 | Sub Tota | | Befor e Discount | RM 29. 70 | Sarv Ice Charg0 | RM | 0. 00 | Total | Sa l0s | RM 29. 70 | Round | ng | Ad justment | RM | 0. 00 | TOTAL | RM | 29 . 70 | CASH | RM | 30. 00 | CHANTE | RM | 0. 30"
+}

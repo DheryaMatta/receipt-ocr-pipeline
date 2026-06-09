@@ -1,0 +1,28 @@
+{
+  "file": "X51005711454.jpg",
+  "overall_confidence": 0.6605,
+  "store_name": {
+    "value": "PappaRi ch",
+    "confidence": 0.9956,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "73.00",
+    "confidence": 0.9858,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "E @",
+      "price": "17.83",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "PappaRi ch | BMC | NO . 19 | 8 21 | JALAN TEMENGGUNG 23/9 | BANDAR MAHKOTA CHERAS | 43200 SELANGOR  DARUL EHSAN | MALAYSIA | TAX INvOice | GST | ID:0 0 0 1 6 4 2 7 0 0 8 0 | 2 COUNTERI | 2003 sa i ful | Chk 263370 | Guest 1 | 24 Mar | 18 09: 12:41 PM | TBL35 | 028 MILO D*NO( I) | E | 7.45 S | RO3 N' | LEMAK+fc | E @17.83 | 35.66 S | N2z  SPRG NDL+sutcr | E | 9.34 S | B0z HALF BL EGG | E | 4,53 S | 019 CHaM (7 ) | E | 5.57 | S | CASH | 73, 00 | 62.55 | Subtotal | 62 . 55 | OX Srv Chg | 6.25 | bx GST | 4.13 | Tota | 72.93 | RND ADJ | 0.02 | TTL ATF | RNL) | 72 . 95 | Payment | 73.00 | Change Due | 0.05 | ~-2003 CLOSED 24 Mar | 18 09:58:26 PM _ | THANK   YOU! | PLEASE COME AGAIN! | PRICE IS GST | INCLUSIVE | GSTSummary | Amount (RM) | GST (RM) | S-GST G5x: | 68 . 82 | 4.13 | Z-GST C%: | 0.00 | 0 .00"
+}

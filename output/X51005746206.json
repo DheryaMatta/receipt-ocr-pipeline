@@ -1,0 +1,28 @@
+{
+  "file": "X51005746206.jpg",
+  "overall_confidence": 0.9556,
+  "store_name": {
+    "value": "PANA",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "21-03-2018",
+    "confidence": 0.8853,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "99.06",
+    "confidence": 0.9815,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "10",
+      "price": "37.49",
+      "confidence": 0.6459,
+      "flagged": true
+    }
+  ],
+  "raw_text": "PANA | JAYA ENERPAI SE | NO , 10-6, | GrOund FLooA , | JALAN | DINAR D_ | u3/0,TAMAN SUBANG PEAOANA | SEK | U3, | 40150 | SHAH ALAM . SELANGOR . | TEL:03-7847 2376 | FAX:03-7847 2378 | GST  Reg _ | No | 00z069438464) | Tax | Invoicb | INV | No _ | 539405 | Qlyls): 2 | Date | 21-03-2018 | 10:37.49 | Cashfe | CASHIERz | Descr ipt ion | Qty | U pr ice | Total | TAX | 9928 28 | In BASIN | 7 | X | 35 .00 | 35,00 | SR | tg WFD32 PP BOWL CTN | 1 | X | 701 . 00 | 70 , 00 | SR | Total | (Excluding | GST ) | 99.06 | GST payab |0 | (6k) | 5.94 | Total | (Inclusive | of | GST) | 105 . 00 | TOTAL: | 105 | 00 | CASH | 105 . 00 | GST   Summary | Amount(AM) | Tax( AM) | SR | (0 67) | 99.06 | 5,94 | Thank | You | Please | Cone Again | Goods | Sold Ara | Not | Aefundable | iokT"
+}

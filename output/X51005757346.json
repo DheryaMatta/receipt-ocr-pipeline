@@ -1,0 +1,28 @@
+{
+  "file": "X51005757346.jpg",
+  "overall_confidence": 0.7227,
+  "store_name": {
+    "value": "MR _",
+    "confidence": 0.5613,
+    "flagged": true
+  },
+  "date": {
+    "value": "23-03-18",
+    "confidence": 0.8474,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "25.90",
+    "confidence": 0.7593,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "RM",
+      "price": "1.48",
+      "confidence": 0.8243,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3180205 | MR _ | D,K.Y. | (M) | SDN  BHO | (CO.REG | 86067 | -D ) | LOT | 1851-A | & | 1851-B , | JalAN KPB | 6 _ | KawaSAn PERINDUSTRIAN BaLAKONG _ | 43300 SERI | KEMBANGAN | SELANGOR | (GST | ID | No | 000306020352 ) | (IOI | PUchonG _ | TaX | INVOICE - | DOUBLE | EXT | BOX | 10Y | 40/016 CBD4110 | #S | WA2I | 20 | 9553114461423 | 1 | X 25.90 | 25,90 | PLASTIC BaGS | #S | 99999 | 1 X | 0 ,20 | 0.20 | Item(s) | 2 | aty(s) | 2 | Tota| | Inc] | GSTe6y | RM | 26 , 10 | CASH | RM | 50 , 00 | CHANGE | RM 23 . 90 | GST @6* | included | in tota] | RM 1.48 | + | 23-03-18 | 18:09 SHO 1 | 2j86 | Ti | ROOO111754 | OPERA TOR | TRAINEE CASHIER | EXCHANGE | ARE ALLOHED | WITHIN | DAY | WITH RECEIPT | STRICTLY | NO CASH REFUND_"
+}

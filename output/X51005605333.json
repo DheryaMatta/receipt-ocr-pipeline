@@ -1,0 +1,28 @@
+{
+  "file": "X51005605333.jpg",
+  "overall_confidence": 0.6952,
+  "store_name": {
+    "value": "POFULAR BooK:",
+    "confidence": 0.2723,
+    "flagged": true
+  },
+  "date": {
+    "value": "07/01/18",
+    "confidence": 0.8183,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "41.07",
+    "confidence": 0.995,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "07/01/18",
+      "price": "14.41",
+      "confidence": 0.7183,
+      "flagged": false
+    }
+  ],
+  "raw_text": "POFULAR BooK: | CO | 8 | (M) | SDN | BHD | ( | No. 113325-W) | (GST | No. 001492992000) | No 8, Jalan 1/118B, Desa Tun Razd | S8000 Kuala Lumpur | malaysia | KL FESTIVAL CITY MALL | Tel | 03-41424540/20 | 07/01/18 14.41 | Slip @.: | 7010385084 | Norhasmida | Trans: 364810 | Leala | Description | Amcunt | 450\"5 | Jpc | 13,69 | 41.07 | T | Stat-Great Saving | ~.60 | Total Rm Incl, Of GST | 31.47 | Rounding Adj | ~0.02 | Total Rm | 31.45 | Cash | ~S0.@o | CHANGE | 18.55 | LLNaan | Item Count | 65T | mary | Anount (Rm) | Tax {Rm) | T @ 6 | 29.69 | 1.78 | Total Savings | ~,60 | Aa Jan | BE 4 POPULAR CARD MEMBER | AND Exjoy SPECIAL DISCoUNTS | THANK You, FLEASE CoME ACAIN: | Www-popular.com.MY | Chinese books Online | miWl | -popularonline.coi-#Y | Company | Reg | 709 | P Crpy | Muy"
+}

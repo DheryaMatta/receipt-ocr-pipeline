@@ -1,0 +1,100 @@
+{
+  "file": "X51005568894.jpg",
+  "overall_confidence": 0.9196,
+  "store_name": {
+    "value": "w.vivopac.com",
+    "confidence": 0.7937,
+    "flagged": false
+  },
+  "date": {
+    "value": "17/01/2017",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "51.65",
+    "confidence": 0.965,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "17/01/2017.27 PM",
+      "price": "01.31",
+      "confidence": 0.9053,
+      "flagged": false
+    },
+    {
+      "name": "14x20mm",
+      "price": "0.04",
+      "confidence": 0.9416,
+      "flagged": false
+    },
+    {
+      "name": "PKT",
+      "price": "1.00",
+      "confidence": 0.924,
+      "flagged": false
+    },
+    {
+      "name": "00",
+      "price": "14.60",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "16x26mm",
+      "price": "0.04",
+      "confidence": 0.9516,
+      "flagged": false
+    },
+    {
+      "name": "PKT",
+      "price": "1.00",
+      "confidence": 0.9358,
+      "flagged": false
+    },
+    {
+      "name": "00",
+      "price": "14.60",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "PKT",
+      "price": "1.00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "00",
+      "price": "6.00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "PKT",
+      "price": "1.00",
+      "confidence": 0.7498,
+      "flagged": false
+    },
+    {
+      "name": "00",
+      "price": "8.00",
+      "confidence": 0.7005,
+      "flagged": false
+    },
+    {
+      "name": "PCS",
+      "price": "1,00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "00",
+      "price": "0.80",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "VIOPAC MARKETING SDN BHD (1070687-M) | 14 JALAN MANIS 4 TAMAN SEGAR 56100 KL | TEL: 03-91334364 | FAX; 03-91310522 | w.vivopac.com | GST REG; 000565805056 | TAX INVOICE | Doc # | CS21532619 | Date | 17/01/2017 01.31.27 PM | Promoter | Terminal | To2 | Cashier | AI | DESCRIPTION | PRICE | Disc | AMOUNT TAX | QTY | RM | RM CODE | PP | 14x20 0.04mm | 1.00 PKT | 14.6000 | 14.60 | SR | PP | 16x26 0.04mm | 1.00 PKT | 14.6000 | 14.60 | SR | 24 x 20 (Z5HT) Rad | 1.00 PKT | 6.0000 | 6.00 | SR | 26 x 33 (B5HT) Red | 1.00 PKT | 8.0000 | 8.00 | SR | 1 OPP Tapes | 1,00 PCS | 0.8000 | 0.80 | SR | Item Count: | 5 | Item Qty: | 5.00 | Sub Total (Exclusive GST) | 44.00 | GST 6% | 2.64 | Rounding Adj: | 0.01 | Rounded Total (RM): | 46.65 | Cash | 51.65 | Cash Change | 5.00 | GST Summary | Amount(RM) | Ta(RM) | SR | 6 % | 44.00 | 2.64 | Terms | Conditions | Goods sold are not refundable with cash; | For exchande of goods sold the following apply: | 1, The original receipt must be presented | 2. Exchange Is done within | 7 | from date of receipt | 2. In good condition ad in it's origlal pakcing | days"
+}

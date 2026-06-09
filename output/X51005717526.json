@@ -1,0 +1,28 @@
+{
+  "file": "X51005717526.jpg",
+  "overall_confidence": 0.5433,
+  "store_name": {
+    "value": "Glaf Restaurants",
+    "confidence": 0.642,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "50.00",
+    "confidence": 0.9879,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Jalan SS21/400 Peta| ing Jaya",
+      "price": "39,47",
+      "confidence": 0.6008,
+      "flagged": true
+    }
+  ],
+  "raw_text": "g | Glaf Restaurants | Bhd | (65331-M) | forner Iy known as | 2Ide | Arches Restaurants Sdn Bhd | Licensee of KcDunaId's | Leve} | 6 | Bangunan TH, Daransara Uptowna | M.3, | Jalan SS21/39,47400 Peta| ing Jaya | Selangor | (GST  ID Noz | 000504664064) | IcDonaId's Rawang DT(#188) | Te] No _ | 03-6092-1968 | TaX INVOICE | MFY Side | Invt 00+8819045690/9 | ORD #15 -REG | 0570 /2018 12+59:16 | QTY ITEM | TOTAL | McChicken | 11.10 | Coke | Fries | 6Nuggets | 7.56 | Barbecue Sauce | AyanGoreng(TA) | 9.90 | Takelut Total (imc] GST) | 28. 50 | Tota) Rounded | 28.50 | Cash Tendered | 50.00 | Ch | 21,50 | Total LNCLUDES 6* GST | 1.61 | Thank   You an Flease Cowe Aga]"
+}

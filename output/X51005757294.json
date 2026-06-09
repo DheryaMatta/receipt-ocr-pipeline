@@ -1,0 +1,28 @@
+{
+  "file": "X51005757294.jpg",
+  "overall_confidence": 0.8008,
+  "store_name": {
+    "value": "MR_",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "18-03-18",
+    "confidence": 0.9106,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "9.40",
+    "confidence": 0.4919,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "RM",
+      "price": "9.40",
+      "confidence": 0.5419,
+      "flagged": true
+    }
+  ],
+  "raw_text": "3i803041 | MR_ | D.1.Y . | (M) | SDM | BHD | (CO,REG | 86067 1 -D ) | LOt | 185 1-4 | & | 1851-B | JaLAN KPB | 6_ | KahaSAN PERINDUSTRIAn BaLAKONG | 43300 SERI | KEHBANGAH , | SELANGOR | (GST | Id | No :000306020352 ) | IOI PUChonc ) | TaX | INVOICE | CARBON | FIBER | CARTRIOGE \u20ac10-980 |o | cc22-52-62 | 25 | 9063785 | 2 X | 5 .30 | 10 , \u20ac 0 | Item(s) | Qty(s) | 2 | Total | Inc] . | GST46* | RM | 1( .i | CaSH | RM 2('.Gu | CHANGE | RM 9.40 | GST | 06x | included | in tota) | RM 0.6( | +- | 18-03-18 | 15;12 | SHO | | 2J86 | 13 R00006C72 7 | OPERATOR | TRAINEE  CASHIER | EXCHANGE | ARE | ALLOWED | Within | 7 | DAY | WITH RECEIPT _ | STRICTLY | NO CaSH REFUND ,"
+}

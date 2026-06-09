@@ -1,0 +1,28 @@
+{
+  "file": "X51005724623.jpg",
+  "overall_confidence": 0.3684,
+  "store_name": {
+    "value": "UwYsc",
+    "confidence": 0.1054,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "350.00",
+    "confidence": 0.9999,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "CJ",
+      "price": "14.58",
+      "confidence": 0.6334,
+      "flagged": true
+    }
+  ],
+  "raw_text": "R | UwYsc | KeDi | IPAN YEW Ch JAN | 1558 | '85-K) | Lo= | 1i | 6 JAI AN BANTING | Wu UEN( | SELANGOR | TEL | 03-87686092 | FA | 03-87686092 | GST ID : 000781500416 | IAXINVOICE | S; | Lia | JAYA TRANSPORT | J1 JALAN ~MAN 2 | TAMAN DESA 438uu | DENGKII  SELANGOR | TS00O 10612 | Date: 02037 018 | USER | Time: | 14.58 CJ | (8t) | st) | Aom | SPrice | BPrice | Ainount | Ta | 101756 | 1c 50 | 17.40 | (4 90 | SR | SIME | 101070 | 2 | 85.00 | 68 90 | 13/ 80 | SR | PASIR ' IALUS (D) | Tolal | 12 | 312.70 | Total Sales (Excluding GST) | 295.00 | Discount | O.00 | Total GST | 17 70 | Rounding | O.00 | Total Salee (Incluelve of GsT) | 312.70 | CASH | 350.00 | Change | 37,30 | ~ST SUMMARY | Iex Code | AmLRM | Iax (RM | SR | 6 | 295.00 | 17.70 | Total | 205.00 | 17.70 | GOODS SOLD ARE NOT RETURNABLE | ^i | QY | Qty:"
+}

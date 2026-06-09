@@ -1,0 +1,28 @@
+{
+  "file": "X51005719899.jpg",
+  "overall_confidence": 0.8526,
+  "store_name": {
+    "value": "NYONYA",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "18-03-2018",
+    "confidence": 0.8349,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "34,47",
+    "confidence": 0.7228,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "7,JIn SS21/400 PJ",
+      "price": "34,47",
+      "confidence": 0.7728,
+      "flagged": false
+    }
+  ],
+  "raw_text": "NYONYA | COLORS | @ | 1 | UTAMA | LITTLE CRAVINGS SDN BHD   (562007-D) | HQ: | 7,JIn SS21/34,47400 PJ | TEL-03 77282288   (GST   ID 001382293504) | MC #01 | REG | CASHIER | 18-03-2018 11:23 | TaxInvNo. | 7 | #0000O1 | KUIH KETAYAP | RM2 . 70 | S | ONDEH  ONDEH | RM2 . 95 $ | YELLOW LAKSA | RMI1. 60 S | YELLOW LAKSA | RMI1. 60 | YELLOW LAKSA | RMI 1. 60 | S | AIR SEJUK | Rr _ | 65 S | CENDOL | RM5. 30 S | CHEE CHEONG FUN | (SOS) | RMZ . 20 S | 8 No | SUBTOTAL | RM53. | 60 | CASH | RMIOO . 00 | CHANGE | RM46. 40 | TAXABLE AMOUNT | RM5O. 57 | 6%  GST | RM3 . 03 | ===Z=_ | 3 | === | THANK   YOU | PLEASE COME AGAIN | F===="
+}

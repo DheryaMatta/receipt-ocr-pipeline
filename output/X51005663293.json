@@ -1,0 +1,21 @@
+{
+  "file": "X51005663293.jpg",
+  "overall_confidence": 0.7422,
+  "store_name": {
+    "value": "SHEET   FOREST CAFE",
+    "confidence": 0.6188,
+    "flagged": true
+  },
+  "date": {
+    "value": "14-02-2018",
+    "confidence": 0.7122,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "50,00",
+    "confidence": 0.8955,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "2, 180)012 | SHEET   FOREST CAFE | NO | JLN BUNGA KANTAN | TAMAN P RAMLEE SETAPAK | 53008 KUALA  LUMPUR _ | (GST | No | 009465809488) | Tax | Invoice | Table | 15 | INV No, = | 593101 | Pax(s) : 2 | Date | 14-02-2018  13:02:42 | Cashier | SIM | WAj | Descripl ion | Qty | U.price | Total | TaX | Smoked Duck Spaghetti | 1 X | 12.50 | 12.50 | SR | Hot Green Tea | 1 X | 3.00 | 3.06 | SR | Coffee(H) | 1 | X | 4.90 | 4 . 90 | SR | Rendang Chicken Rice | [ X | 9.90 | 9.90 | SR | Total QTY: | 4 | Total (Excluding GST): | 28 . 58 | GST payahle (6X) : | 1.72 | Total (lclusive of GST); | 30 , 30 | TOTAL: | 30.30 | Closed: 001 | 14-02-2018 | 13:50 : 58 | Server: SIM JIAN (IAI | CASH | 14/ /14 | 50,00 | CHANGE | 19.70 | 30.30 | GST  Summary | Amount (RM) | Tax(RM) | SR | (@ 6%) | 28 . 58 | 1.72 / | 21,5 | Reg ."
+}

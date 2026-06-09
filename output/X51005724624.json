@@ -1,0 +1,28 @@
+{
+  "file": "X51005724624.jpg",
+  "overall_confidence": 0.6666,
+  "store_name": {
+    "value": "KEDAI PAPAN YEW CHUAN",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "150.00",
+    "confidence": 0.9997,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "08",
+      "price": "45.06",
+      "confidence": 0.5473,
+      "flagged": true
+    }
+  ],
+  "raw_text": "R | KEDAI PAPAN YEW CHUAN | (0005583085-K) | LOT 276 JALAN BANTING | 43800 DENGKIL, SELANGOR. | TeL | 03-87686092 | FAX | 03-87686092 | GST ID | 000781500416 | TAX INVQICE | Bill To | SUCI ALAM JAYA TRANsPORT | NO | JALAN AMAN 2 | TAMAN DESA 43800 | DENGKIL SELANGOR | 017-6057770 | DocNo | CS00010855 | Date; | 16/0372018 | Cashler | USER | Time; | 08 45.06 | Salebperson | Ref:: | (G8T) | (G8T) | iem | MPtice | MPrice | Amount | Tax | 100140 | 24.00 | 25.44 | 101.76 | SR | @ESi | 12 (CQ) | 100135 | 0.00 | 0.48 | 33.92 | SR | BESI R 5.5 (CQ) | Total Qty: | 135.68 | Total Sales (Excluding GST) | 128.00 | Discount | 0.00 | Total GST | 7.68 | Rounding | 0.00 | Total Salee (Inclueive of GST) | 135.68 | CASH | 150.00 | Change | 14.32 | GST SUMMARY | Iax Code | Amt(RM | Iex(RM | SR | 128.00 | 7.68 | Total | 128.00 | 7.08 | GOODS SOLD ARE NOT RETURNABLE, THANK YOU."
+}

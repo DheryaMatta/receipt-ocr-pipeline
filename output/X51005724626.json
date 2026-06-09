@@ -1,0 +1,28 @@
+{
+  "file": "X51005724626.jpg",
+  "overall_confidence": 0.4433,
+  "store_name": {
+    "value": "KEDAI PAPAN YEW CHUAN",
+    "confidence": 0.8104,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "445.20",
+    "confidence": 0.5196,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "08.42",
+      "confidence": 0.6493,
+      "flagged": true
+    }
+  ],
+  "raw_text": "R | MB 24350} | KEDAI PAPAN YEW CHUAN | (0005583085-K) | LOT 276 JALAN BANTING | 43800 DENGKIL, SELANGOR | TEL | 03-87686092 | FAX | 03-87686092 | GST ID | 000781500416 | TAX INVOICE | Bill To | SUCI ALAM JAYA TRANsPORT | NO | JALAN AMAN 2 | 445.20 | TAMAN DESA 43800 | DENGKIL SELANGOR | 017-6057770 | Doc No, | CsO0O1184 | Date; 02704120T8 | Cashier | USER | Time: | 08.42.00 | Selesperson | Ref: | (C8t) | (Qot) | Kom | MPrico | @rce | Amount | Tex | 101705 | 10.00 | 19.00 | 240 04 | SR | PYE 021 PLASTER | 100180 | 3.00 | 3.10 | 15.80 | SR | KAPUR AIR (A1) | 101275 | 2.00 | 2,12 | 6.36 | SR | SPAN HANDLE | Total Qly: | 21 | 270,30 | Total Sales (Excluding GST) | 255 00 | Discount | 0.00 | Total GST | 15.30 | Rounding | O.00 | Total Salee (Inclueive of GST) | 270.30 | CASH | 270.30 | Change | 0.00 | GST SUMMARY | Iex Code | Amt(RM | Iax(RW | SR | 6 | 255.00 | 15.30 | Total | 255.00 | 15.30 | GOODS SOLD ARE NOT RETURNABLE, THANK YOU,"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "X51005719857.jpg",
+  "overall_confidence": 0.8502,
+  "store_name": {
+    "value": "Salon Du Chocolat",
+    "confidence": 0.8956,
+    "flagged": false
+  },
+  "date": {
+    "value": "19-02-2018",
+    "confidence": 0.6714,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "23,79",
+    "confidence": 0.9835,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "19-02-2018 14",
+      "price": "19.38",
+      "confidence": 0.5714,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Salon Du Chocolat | ALI BABA  INTERNATIONAL SDN BHD( 955950-H) | Publika Shopping Ga] lery | Lot 26-27 ,Level G2,JIn Dutamas | 1, | Solaris Dutamas ,50480 KL , | Te] : +803 6211 2300 | GST Reg_ | No | 000895864832 ) | GUEST | CHECK | Table | 11 | Check | 186242 | Pax(s) ; | 3 | Date | 19-02-2018 14:19.38 | Cashier : | CASHIER | Descr ipt ion | Qty | U.price | Total TAX | Minera| Water | X | 2,50 | 2.50 | SR | Chocolate Waffle-Half Moon | 1 | X | 17.90 | 17.90 | SR | Tota] (Excluding GST ) : | 20 . 40 | Serv | Charge | 1OX) | 2.04 | GST  Payable; | 1,35 | Tota) | Inclusive of GST) : | 23,79 | Rounding Adj | 0,01 | TOTAL: | 23 . 80 | Closed; | 19-02-2018 | Server | CASHIER | GST  Summary | Amount ( RM ) | Tax(RM) | #*= | Thank You ###* | Please Come Again"
+}

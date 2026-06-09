@@ -1,0 +1,34 @@
+{
+  "file": "X51005806695.jpg",
+  "overall_confidence": 0.4031,
+  "store_name": {
+    "value": "SAYANG YOU STATION SDN BHo",
+    "confidence": 0.478,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "37.04",
+    "confidence": 0.7314,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Receipt Date : 28-Feb-2018 16",
+      "price": "37.04",
+      "confidence": 0.7814,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "4,10",
+      "confidence": 0.7867,
+      "flagged": false
+    }
+  ],
+  "raw_text": "JUWITA WEDDINGS (366310-U) | SAYANG YOU STATION SDN BHo | LOTG18 & G19 JLN 8/274 | WANGSA MAJU (AEon Big SHOPPing CENTER) | 53300 KUALA LUMPUR | Tel | 0341434733 | Fax | 0341434722 | GST ID : 000889004544 | TAXINvICE | Invoice No. | RCP180228-0101-77106 | Receipt Date : 28-Feb-2018 16-37.04 | Cashier | Juwita Weddings | ItemDeecription | Qty | RM | 1840310083 | 1PCS | 2 | 4,10 SR | MEASUREMENTTAPE | 714WH | Sub Total | TOTAL | CASH | 4.10 | BALANCE | 0.00 | INC. GST 6.,00% | 23 | GST Summary | Amount (RM) | Tax (RM) | 3.87 | 0.23 | SR | Al Payments must be made onlyin the form | of a credit card or cash payable to Juwta | Weddings Sdn Bhd Exchange are allowed | wilhin 3 day with receipt Striclly no cash | rafund Thank you;"
+}

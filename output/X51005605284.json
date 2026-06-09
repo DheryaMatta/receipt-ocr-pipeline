@@ -1,0 +1,28 @@
+{
+  "file": "X51005605284.jpg",
+  "overall_confidence": 0.9037,
+  "store_name": {
+    "value": "ADVANCO COMPANY",
+    "confidence": 0.9463,
+    "flagged": false
+  },
+  "date": {
+    "value": "23/03/2018",
+    "confidence": 0.7669,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "85.00",
+    "confidence": 0.9979,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "23/03/2018.19",
+      "price": "3.13",
+      "confidence": 0.6669,
+      "flagged": true
+    }
+  ],
+  "raw_text": "ADVANCO COMPANY | Company | No: | 725186-V | NO 183, Jalan Wangsa Delima 12, | Wangsa Link, Wangsa Maju, | 53300 Kuala Lumpur | 03-41318972 | GST Reg : 001658445824 | TAXINVQICE | CB#: | 398313 | 23/03/2018 3.13.19 | M#: | M2 | 0 | Cashier | czooo _ | Qty | Descripton | Price | Total | FUJI XEROX EVERYDAY A4 7OGSM \u20ac | SR | 5 | 27499 | 11.00 | 55.00 | Item Discount | S0.20 | -1.00 | CANON PG 47BK E40o BLACK FINE | SR | 27736 | 29.00 | 29.00 | Type: | 2 | Total | 84.00 | Disc $.20 | X 5 | -1.00 | Rounding Adj | O.00 | Total Inclusive GST: | 83.00 | CASH | 85.00 | Change | 2.00 | GSI Summary | Code | % | Net Amt | GST | Total | SR | 6% | 78.30 | 4.70 | 83.00 | Total | 78.30 | 4.70 | 83.00 | Thank you | Please come again. | Goods sold are not returnable for refund or | exchange !! | Reg:"
+}

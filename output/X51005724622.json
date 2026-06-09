@@ -1,0 +1,28 @@
+{
+  "file": "X51005724622.jpg",
+  "overall_confidence": 0.484,
+  "store_name": {
+    "value": "tmb",
+    "confidence": 0.483,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "91,16",
+    "confidence": 0.969,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "08.31",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "Cu | R | tmb | Cs | cUuw t | KEDAI PAPAN YEW CHUAN | (0005583085-K) | LOT 276 JALAN BANTING | 43800 DENGKIL, SELANGOR | TEL : 03-87686092 | FAX . 03-87686092 | GST ID | 000781500416 | TAXINVOICE | Bill To | SUCI ALAM JAYA TRANSPORT | NO | JALAN AMAN 2 | TAMAN DESA 43800 | DENGKIL SELANGOR | 017-6057770 | Doc No. | CSOOQ 10562 | Date: 07/0 372018 | Cashier | USER | Time: | 08.31.00 | Salesperson | Ret_. | (G8T) | (o8t) | Item | 84Price | S/Price | Amouul | Tax | 101070 | 65.00 | 88 90 | 80 90 | SR | PASIR HALUS (D) | 100180 | 3 00 | 3.18 | 22 26 | SR | KAPUR AIR (A1) | Total | 91,16 | Total Sales (L | Excluding GST) | 86.00 | Discount | 0 00 | Total GST | 5.16 | Rounding | O.00 | Total Salee (Incluelve of GST) | 91.16 | CASH | 01.16 | Change | 0.00 | GST SUMMARY | Iax Code | Amt (RM) | Iax(RM) | SR | 86.00 | 5.16 | Total | 86.00 | 5.16 | GOODS SOLD ARE NOT RETURNABLE, THANK YOU; | Qty;"
+}

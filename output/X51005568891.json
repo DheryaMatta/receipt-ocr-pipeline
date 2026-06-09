@@ -1,0 +1,88 @@
+{
+  "file": "X51005568891.jpg",
+  "overall_confidence": 0.3797,
+  "store_name": {
+    "value": "KONNWA HARDWARE TRADING",
+    "confidence": 0.4594,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "277.90",
+    "confidence": 0.6796,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "0802220 17 3* PM",
+      "price": "43.01",
+      "confidence": 0.401,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "12.00",
+      "confidence": 0.9164,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "8.00",
+      "confidence": 0.9108,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "20.00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "22.00",
+      "confidence": 0.8071,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "3.50",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "4,50",
+      "confidence": 0.9175,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "7.00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "7.50",
+      "confidence": 0.5355,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "94,80",
+      "confidence": 0.5584,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "98.60",
+      "confidence": 0.9346,
+      "flagged": false
+    }
+  ],
+  "raw_text": "KONNWA HARDWARE TRADING | Company Rca; No, | 001065194X | NO 37 , JALAWN MAIS 7_ | TAMAN SEGAR, | 66100 CHERAAS KUALA LUMPUR; | +603-9130 2672 | GST | 001 125220352 | TAXNVOICE | Cb# | 09158 | 0802220 17 3*43.01 PM | M | C1-0 | Cashier | cashj _ | Cy | Descnplon | Prlce | Tole(RM; | 2 | 7TOWEL ROD | 0.00 | 12.00 SR | BRACKETCND) | 2 34' TOWEL ROD | .00 | 8.00 SR | BRACKET | 5 3TOWEL ROD | .00 | 20.00 SR | BRACKETCND) | 3\"TOWEL ROD | 5.50 | 22.00 SR | BRACKETQRQUND) | 26MMX 10 WALL Plla | 3.50 | 3.50 SR | SANDFLEX SAW | 4.50 | 4,50 SR | BLADE 18T | SCREW | 7.00 | 7.00 SR | 5 34\"V BRACKET | 1.50 | 7.50 SR | 0 | 1\" SRTEEL ROD | 15,80 | 94,80 SR | nemDacount | 000 | 34\" ALUMINUM ROD | 5.80 | 98.60 SR | Typ0: | 10 | Tolal | 277.90 | Jiscount; | 0.90 | Roundig Ad] | 0.00 | ToleI Inchsiva GST: | 277.00 | CASH | 277.00 | ASL Summeny | Cot | Net Amt | GST | Totel(RM) | SR | SR | 261.32 | 16.88 | 277.00 | Tolal | 201.32 | 15.68 | 277.00 | Thank yoU | 8 Please come again | Goooseo1d &0 IOI retunablelor reMund 0r exchange IIl | Rog -"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "X51005447850.jpg",
+  "overall_confidence": 0.9292,
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "confidence": 0.8755,
+    "flagged": false
+  },
+  "date": {
+    "value": "04/03/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "15.41",
+    "confidence": 0.9122,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "04/03/2018.52",
+      "price": "15.41",
+      "confidence": 0.9622,
+      "flagged": false
+    }
+  ],
+  "raw_text": "PASARAYA BORONG PINTAR | SDN BHD | BR No. : ( 124525-H) | NO 19-G819-1819-2 JALAN TASIK UTAMA 4_ | MECAN NIAGA TASIK DAMAI | 016-5498845, | GST No. | 04/03/2018 15.41.52 | TAX INVOICE | TRN: CRO007636 | COUNTER 4 | CASHIER; 11 | ATY UOM | UNIT Amt | Exc. | Amt Inc. | GST | Price | Tax | Tax Code | POKKA COFFEE VANILLA MiLK COFFEE | WALK | 3.20 | 3.20 | 3 20 | ZRL | \"Total | 1.00 | 3 20 | Total Includes @8T 0% | 3.20 | Customer's Pavment | Cash | 5.20 | Change | 2.00 | OST Summary | Amount (RM) | Tax (RM) | ZRL = 0 % | 3.20 | 0.00 | \"Goods sold are not returnable | Thank YOU for shopping at PASARAYA | BORONG PINTAR SDN BHD | Qty:"
+}

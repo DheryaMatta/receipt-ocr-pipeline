@@ -1,0 +1,28 @@
+{
+  "file": "X51005715455.jpg",
+  "overall_confidence": 0.8274,
+  "store_name": {
+    "value": "JALAN ANCSA,",
+    "confidence": 0.8163,
+    "flagged": false
+  },
+  "date": {
+    "value": "26-03-18",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "20.00",
+    "confidence": 0.6659,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "H0",
+      "price": "10.27",
+      "confidence": 0.1017,
+      "flagged": true
+    }
+  ],
+  "raw_text": "3-1708032 | 99 SPEED MAPT S/B (519537-Y) | Lot PeT. 2211 | JALAN ANCSA, | TawAN BERYELEY | 41150 KLANG, SEL ANGOR | 1330 JLN KENANGA | FST IC ND | 000i81747712 | INVWIZE No | 18348/102/T0058 | 10.27H0 | 567234 | 26-03-18 | 2146 TLC GLASS CLEANER (PIN | Rrio.&0 $ | 02 % Fyi 5J0 | Total Salez {Inclusive GST) RM | L0,&0 | CASH Rxi | 20.00 | CHANEE RH | 9.40 | GFT Summary | Anount(PH} | Tax(RH) | b1 | 10,Q0 | 60 | Thank You. Please | Come | Keed the invjice | for aplicable returnis | aqain"
+}

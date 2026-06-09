@@ -1,0 +1,21 @@
+{
+  "file": "X51005663323.jpg",
+  "overall_confidence": 0.5589,
+  "store_name": {
+    "value": "3 /8 / ?\u20ac12",
+    "confidence": 0.4427,
+    "flagged": true
+  },
+  "date": {
+    "value": "04/12/2017",
+    "confidence": 0.6012,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "4.00",
+    "confidence": 0.6328,
+    "flagged": true
+  },
+  "items": [],
+  "raw_text": "3 /8 / ?\u20ac12 | KOH | SENG | HARDWARE | 1502665-P | NO , 939_ | BATU LIHA, | jALAN | 51200 RKuaLA | IPQHapur . | TEL: 03-62504769 FaX: 03-62504769 | GST NO:  001117650944 | TaX INOICE | CASH | RECEIPT #: C500042153 DATE: 04/12/2017 | CASHIER | USER | ITEM | Qty | W/P | AHQUNT | 3751 | 2 | 424. 00 | 848 . Q0 | S | SR:EXTENSION LADDER  12' | X 12 | TOTAL QUANTITY | DISC | 0 | GST | totaL | ROUNDINB48 | 8 | cash | 848 | 88 | CHANGE | 0 | GST SUHHARY | codE | ANOUNT | Tax/AnT | SR | 800 . Q0 | 48 . D0 | TaX TotAL: | 48 . Q0 | 4.00 | goodS  SOLd_ARE NOT , RETURNABLE , | ThANK   YOU ."
+}

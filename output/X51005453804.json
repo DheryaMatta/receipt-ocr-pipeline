@@ -1,0 +1,34 @@
+{
+  "file": "X51005453804.jpg",
+  "overall_confidence": 0.5262,
+  "store_name": {
+    "value": "{JAN HING STATIONERY SDN BHD",
+    "confidence": 0.6866,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "187057.75",
+    "confidence": 0.8921,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "2018",
+      "price": "22.93",
+      "confidence": 0.9861,
+      "flagged": false
+    },
+    {
+      "name": "FCastell Tack-k",
+      "price": "187057.75",
+      "confidence": 0.9421,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3180303 | {JAN HING STATIONERY SDN BHD | 162761-M) | NO 32 & J} JALAN SR | '9, SEKSYEN 9, | TAMAN SERDANG RAYA , | 43300 SERI KEMBANGAN SELANGOR | OARUL EHSAN | GST ID | 002139201538 | Tax Invoice | 22.932018 | Ne | CS.20242 | Tex | RM | FCastell 187057.75 Tack-k | SR | 12.00 | Whito (riowa| (@ 5 6600 | Total Ank Ind. GST0 65 _ | 12 00 | Rounding Adjustmont | Tatal Art Payabk | 120 | Pald Amount | \"20 00 | Charas | 8 00 | Oty Tondu | \"GsT Summary | Amount | Tax | (RM} | (RM) | SR @4 | 32 | 68 | Total | 32 | TANK YOU | For anv enauinv bbasa contsct U6 | 759 | Totd"
+}

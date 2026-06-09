@@ -1,0 +1,28 @@
+{
+  "file": "X51005757353.jpg",
+  "overall_confidence": 0.8563,
+  "store_name": {
+    "value": "MR _",
+    "confidence": 0.6208,
+    "flagged": true
+  },
+  "date": {
+    "value": "24-03-18",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "37.70",
+    "confidence": 0.9482,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "RM",
+      "price": "37.70",
+      "confidence": 0.9982,
+      "flagged": false
+    }
+  ],
+  "raw_text": "MR _ | 0.I.Y. | (M) | SdN BHD | (CO,REG | '86067 1-0 ) | LoT | 185|-4 | & | 185 1-B | JaLAN KPB | 6 | Kawasan PERINDUSTRIAN BalAkONG_ | 43300   SERI KEMBANGAN | SELANGOR | (GST | Id | No ;000306020352) | (IOI | PUCHONG ) | Tax INVOIcE- | WHITE CABLE | TIE | 4+200MM(8' ) | #S | UB52 | 20/250 | 9072317 | 1X | 3.90 | 3 , 90 | white | CABLE | TIE 5*250 | #S | UH32 | 10/150 | 9072318 | 1X | 6 , 50 | 6 . 50 | HOSE PUMP C88351# | #S | KE23-33-53 | 12/120 | 9074333 | 1 X | 1.90 | 1,90 | Item(s ) | 3 | aty(s) | 3 | Tota) | Inc| . | GSTe6x | RM | 12,30 | CASH | RM 50 .00 | CHAnGE | RM 37.70 | GST | 26X | included | in total | RM | 0 .70 | +~ | # | 24-03-18 | 18 : 10 SHO1 | 2j86 | Ti | ROoo 1 12046 | OPERATOR | TRAINEE | CASHIER | EXCHANGE | ARE | ALLOWED | WITHIn | 7 | day WITH RECEIPT_ | STRICTLY | NO | CaSH REFUND _ | 3ig0z0ss"
+}

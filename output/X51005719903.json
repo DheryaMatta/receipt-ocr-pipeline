@@ -1,0 +1,28 @@
+{
+  "file": "X51005719903.jpg",
+  "overall_confidence": 0.818,
+  "store_name": {
+    "value": "Gerbang Alaf Restaurants Sdn Bhd",
+    "confidence": 0.9039,
+    "flagged": false
+  },
+  "date": {
+    "value": "11/03/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "39,47",
+    "confidence": 0.55,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "No..3 , Jalan SS21/40 Petaling Jaya",
+      "price": "39,47",
+      "confidence": 0.6,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Gerbang Alaf Restaurants Sdn Bhd | (65351-M) | formerly known as | Golden Arches Restaurants Sdn Bhd | Licensee of McDonald's | Level 6, Bangunan TH | Damansara Uptown3 | No..3 , Jalan SS21/39,4740 Petaling Jaya | Selangor | (GST | Id No: 000504664064) | McDona Id 's MRRZ Kepong DT (#251) | Tel | No_ | 03-625y-6498 | TAX INVOICE | Inv# 002511900 167877 | ORD #41 | ~REG #19- | 11/03/2018 | 14;31 | QTY ITEM | JTAL | 2 ChocTop | 1,00 | McF lurryOreos | 4 | J | Takelut Tota) | inc]  GST ) | 8 ,50 | Total Rounded | 8 ,50 | Cash Tendered | 10.00 | Change | 1.50 | TOTAL INCLUdES 6x GST | 0 ,48 | Thank You ad Please Come Again,"
+}

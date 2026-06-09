@@ -1,0 +1,28 @@
+{
+  "file": "X51005453802.jpg",
+  "overall_confidence": 0.3057,
+  "store_name": {
+    "value": "~ImJzH)",
+    "confidence": 0.0439,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "159.00",
+    "confidence": 0.8733,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Name Badge (H) @00",
+      "price": "0.55",
+      "confidence": 0.5875,
+      "flagged": true
+    }
+  ],
+  "raw_text": "3180303 | ~ImJzH) | LAN HING STATKONERY SDN BHD | 162761M) | NO 32 & 33 JALAN SR | 1 '99 SEKSYEN 9, | TAMAN SERDANG RAYA | 43300 SERI KEMBANGAN SELANGOR | DARUL EHSAN | GST ID | 002139201536 | Tex Invoice | 3002/2018 | N | CS20322 | Cty Tar | AM | Duratile M1J99 ( 110 * 95n1m) | 200 | SR | 116.60 | Name Badge (H) @ 0.5500 | 809 Metal Name Badgo Ciip | Sr | 42 40 | 100'$ @@ 20 Ood0 | Tatal Anx (nd GST@) 64 | 159 \u20ac0 | Raunding Adjustment | Total Amt Payabl | 159.00 | Paid Amourt | 200 0Q | Charzo | Qo | Totd Oty Tonde | 202 | GST Summary | Amount | Tax | IRM) | (RM) | Sr.@4 | 150 00 | 9.00 | Total | 150 00 | .00 | TNNK YOU | Far' | anv anaury | oleara cortact Vs"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "X51005711449.jpg",
+  "overall_confidence": 0.7247,
+  "store_name": {
+    "value": "RESTORAN WAN SHENG",
+    "confidence": 0.8655,
+    "flagged": false
+  },
+  "date": {
+    "value": "07-03-2018",
+    "confidence": 0.7293,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "15.34",
+    "confidence": 0.5793,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "07-03-2018:15",
+      "price": "15.34",
+      "confidence": 0.6293,
+      "flagged": true
+    }
+  ],
+  "raw_text": "RESTORAN WAN SHENG | 002043319-W | No,2 | Jalan Temenggung 19/9, | Seksyer 9 | Bandar Mahkota Cheras , | 43200 Cheras _ | Selangor | GST REG NO : 001335787520 | Tax | Invoice | Inv No, : 1032236 | Cashier ; Thandar | Date | 07-03-2018 15.34:15 | Descr ipton | Qty | U.price | Total | TAX | Teh (B) | 2 X | 2 ,20 | 4,40 | SR | Take Away | 2 X | 0.20 | 0,40 | SR | Tota] QTY: | Total (Excluding GST) : | 4.54 | GST payab le (6K) : | 0.26 | Tota] (Inclusive of GST ) ; | 4,80 | TOTAL : | 4 | 80 | CASH | 4.80 | GST   Summary | Amount (RM) | Tax(RM) | SR | (0 6X) | 4,54 | 0,26"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "X51005677328.jpg",
+  "overall_confidence": 0.6261,
+  "store_name": {
+    "value": "18 62 0 | ( .",
+    "confidence": 0.3111,
+    "flagged": true
+  },
+  "date": {
+    "value": "12/02/2018",
+    "confidence": 0.6197,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "15.29",
+    "confidence": 0.9476,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "00",
+      "price": "15.29",
+      "confidence": 0.9976,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3 | 18 62 0 | ( . | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290,JALAN AIR PANAS, | SETAPAK | 53200, KUALA LUMPUR, | TEL | 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc Nc | CSO0O13254 | Date: | 12/02/2018 | Cashe | USER | Time. | 15.2900 | SaleSperson | Ref. | Itam | SiPrice | Arount | Tax | 1921 | 5.30 | 5 30 | SR | NAIL (PERIPACK) | RMS | Total | 5.30 | Total Sales (Excluding GST) | 6.00 | Discount | O.00 | Total GST | 0.30 | Rounding | 0.00 | Total Sales (Inclusive of GST) | 5.30 | CASH | 5.30 | Change | 0.00 | GST SUMMARY | Iax Code | Amt (RW | Iex (RM) | SR | 5.00 | 0.30 | Total | 5.00 | 0.30 | GOODS SOLD ARE NOT RETURNABLE, THANK YOU | aty | Qty'"
+}

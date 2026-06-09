@@ -1,0 +1,76 @@
+{
+  "file": "X51005568895.jpg",
+  "overall_confidence": 0.7459,
+  "store_name": {
+    "value": "w.vivopac,com",
+    "confidence": 0.4525,
+    "flagged": true
+  },
+  "date": {
+    "value": "13/09/2017",
+    "confidence": 0.7855,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "53.00",
+    "confidence": 0.9997,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "13/09/2017.09 PM",
+      "price": "01.13",
+      "confidence": 0.6855,
+      "flagged": true
+    },
+    {
+      "name": "ROLL",
+      "price": "1.00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "00",
+      "price": "4.50",
+      "confidence": 0.7208,
+      "flagged": false
+    },
+    {
+      "name": "16x26mm",
+      "price": "0.04",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "PKT",
+      "price": "1,00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "00",
+      "price": "15.00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "14x20mm",
+      "price": "0.04",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "PKT",
+      "price": "2.00",
+      "confidence": 0.9837,
+      "flagged": false
+    },
+    {
+      "name": "00",
+      "price": "15.00",
+      "confidence": 0.969,
+      "flagged": false
+    }
+  ],
+  "raw_text": "VNOPAC MARKETING SDN BHD ( 1070687-M) | 14 JALAN MANIS 4 TAMAN SEGAR 56100 KL | TEL:; 03-91334364 | FAX: 03-91310522 | w.vivopac,com | GST REG: 000565805056 | TAX INVOICE | Doc # | CS11567459 | Date | 13/09/2017 01.13.09 PM | Promoter | Terminal | To1 | Cashier | UJI | DESCRIPTION | PRICE | Disc | AMOUNT TAX | QTY | RM | RM CODE | stretch Fllm (1OOmmx1zOm) | 1.00 ROLL | 4.5000 | 4,50 | SR | Pp | 16x26 0.04mm | 1,00 PKT | 15.0000 | 15.00 | SR | Pp | 14x20 0.04mm | 2.00 PKT | 15.0000 | 30.00 | SR | Item Count: | 3 | Item) Qty: | 4,00 | Sub Total (Exclusive GST) | 49.50 | GST 6% | 2.97 | Rounding Adj: | -0.02 | Rounded Total (RM): | 52.45 | Cash | 53.00 | Cash Change | 0.55 | GST Summary | Amount(RM) | Tax(RM) | SR | 6 % | 49.50 | 2.97 | Terms & Conditons | Goods sold are not refundable with cash: | For exchange of goods sold the following apply: | 1. The oralnal receipt must be presented | 2, Exchange Is done wthin 7 days from date of recelpt | In good conditon and In it's orialnal pakcing"
+}

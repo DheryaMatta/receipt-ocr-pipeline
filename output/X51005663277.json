@@ -1,0 +1,28 @@
+{
+  "file": "X51005663277.jpg",
+  "overall_confidence": 0.8984,
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.908,
+    "flagged": false
+  },
+  "date": {
+    "value": "02/12/2017",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "29,68",
+    "confidence": 0.7873,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "00",
+      "price": "08.44",
+      "confidence": 0.7063,
+      "flagged": false
+    }
+  ],
+  "raw_text": "SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290. JALAN AIR PANAS. | SETAPAK, | 53200, KUALA LUMPUR: | TEL : 03-40210276 | GST ID : 000750673920 | SimPLIFIED TAX INVOICE | CASH | Doc No. | CSOOO11926 | Date: | 02/12/2017 | Cashier | USER | Time\" | 08.44-00 | Ref. | Salesperson | SIPrice | Amount_ | Tax | Ilemn | 29,68 | 29.68 | SR | 3122 | 105MM/4' CUTTING DISC_ | 29.68 | Total | Tolal Sales (Excluding GST) | 28.00 | Discount | O.00 | Tolal GST | 1.68 | Rounding | 0,00 | Total Sales (Inclusive of GST) | 29.68 | CASH | 29.60 | Change | 0.00 | GST SUMMARY | Iax Code | Amt (rM | Tax(RM | SR | 6 | 28.00 | 1.68 | Total | 28.00 | 1.68 | (W33"
+}

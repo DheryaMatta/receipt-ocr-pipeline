@@ -1,0 +1,40 @@
+{
+  "file": "X51005568881.jpg",
+  "overall_confidence": 0.6499,
+  "store_name": {
+    "value": "HON HWA HARDWARE TRAADING",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "10.40",
+    "confidence": 0.9497,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "210922017.37 AM",
+      "price": "10.20",
+      "confidence": 0.6676,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "5.20",
+      "confidence": 0.4683,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "5.00",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "HON HWA HARDWARE TRAADING | Company Rez; No; | 001055194X | NO 37 , JALAN MANIS 7_ | TAMAN SECAR, | 561 00 CHERAS, KUALA LUMPUR | +803-9130 2672 | GST | 001 125220352 | IAXIVQICE | CB# | 97870 | 210922017 10.20.37 AM | N# | C2 -0 | Cashier | cash1 | Qty | Description | Price | Totel(RM; | 0.9 FR\" ALUMNIUM ROD | 6.00 | 5.20 SR | 5 PVC WALLPLUG | 1.00 | 5.00 SR | G0PCS) | 5.9 | 2 | Tolal | 10.40 | Jiscount: | 0.00 | Rounding Adj | 0.00 | Tolel Inchusive GST: | 10.40 | CASH | 10.40 | GST Summary | Code | Nel Aml | GST | Tole(RM | SR | SR | 9.81 | 0.59 | 10.40 | Tolal | 9.81 | 0.59 | 10.40 | Thank yOU | & Please come again II | Goods sok #e nOl relunable (ot (eind 01 exchango Il | Rog | TYpo:"
+}

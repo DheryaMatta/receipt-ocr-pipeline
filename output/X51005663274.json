@@ -1,0 +1,28 @@
+{
+  "file": "X51005663274.jpg",
+  "overall_confidence": 0.7761,
+  "store_name": {
+    "value": "3 T8 0)",
+    "confidence": 0.3907,
+    "flagged": true
+  },
+  "date": {
+    "value": "08/02/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "12.42",
+    "confidence": 0.9375,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "08/02/2018",
+      "price": "12.42",
+      "confidence": 0.9875,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3 T8 0) | 0 13 | LIM SENG THO HARDWARE TRADING | No 7, Simpang Off Batu Village. | Jalan Ipoh Batu 5, 51200 Kuala Lumpur. | MALAYSIA | Tel & Fax No | 03-6258 7191 | 03-6258 7191 | Company Reg No. .(002231061-T) | GST Reg No | 001269075968 | TAX INVOICE | involce No. | CS 24358 | Date | 08/02/2018 12.42 | Cashier # | LST | RM | Code | BEG GUNI | 15 00 NOS | X | 0 70 | 10 50 | SR | Subtotal | 10 50 | Total Inci of GST | 10 50 | Payment | 10.50 | Change Due | 00 | Total Item(s) | 15 | GST Summary | Amount(RM) | TaxiRM) | SR | 6% | 9.91 | 0 59 | 4*06m4 | THANK YOU | 46m60m* | 68#t | #0000 | PLEASE COME AGAIN | ~GOODS SOLD ARE NOT RETURNABLE="
+}

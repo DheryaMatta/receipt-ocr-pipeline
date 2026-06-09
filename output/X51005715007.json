@@ -1,0 +1,46 @@
+{
+  "file": "X51005715007.jpg",
+  "overall_confidence": 0.7037,
+  "store_name": {
+    "value": "KAISON   FURNiSHiNG  SDN BHD",
+    "confidence": 0.441,
+    "flagged": true
+  },
+  "date": {
+    "value": "25-03-18",
+    "confidence": 0.6836,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "18,70",
+    "confidence": 0.9864,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "25-03-18",
+      "price": "18.34",
+      "confidence": 0.5836,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "8.90",
+      "confidence": 0.9189,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "5,90",
+      "confidence": 0.6719,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "3.90",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3-1708032 | KAISON   FURNiSHiNG  SDN BHD | Lot No. L3-012, Level 3, | MyTOWN Shopping Centre, | No | 6 , Jalan Cochrane , | Seksyen 90 | 55100 Kua la Lumpur . | Co . Reg No . | (761834-D) | GST  Reg No_ | 001813975040 | Te] = | 03 | 92017701 | Slip | OOOoNTW-P2o00086706 | Staff: 1710 Athirah | Trans: 1502102697 | Date: | 25-03-18 18.34 | Description | Amount (RH) | Item\" No;= | 30000545 | PLASTIC TRAY-GLOSS R pcs | 8.90 SR | Item No. | 30001916 | KEYCHAIn | SCARF STA pCS | 5,90 SR | Item No, | 30001918 | KEYCHAIN | KniT SCAR pCS | 3.90 SR | Tota] RM | 18,70 | CASH (MYR) | 20 , 00 | Change | 1,30 | GSTX | Amt (RM) | GST (RM) | Tota1 (RM) | SR | 6 | 17.64 | 1,06 | 18,70 | GOODS   SOLD ARE   NON-CASH  REFUNDABLE . | EXCHANGE  OF GOODS  WITHIN 14 DAYS | ACCOMPANIED BY ORIGINAL RECEIPT ,"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "X51005568911.jpg",
+  "overall_confidence": 0.8176,
+  "store_name": {
+    "value": "MR _",
+    "confidence": 0.8685,
+    "flagged": false
+  },
+  "date": {
+    "value": "08-03-17",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "29.90",
+    "confidence": 0.5843,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "1 X",
+      "price": "29.90",
+      "confidence": 0.6343,
+      "flagged": true
+    }
+  ],
+  "raw_text": "MR _ | D.I.Y,., | (KUCHAI ) | SDN | BHD | CO-REG: 750441-W | LOT | 1851-A | & | 185 1-B , | JalAn KPB | 6 , | KawaSAN | PERINDUSTRIAN BaLAKONG | 43300 SERI | KEMBANGAN | SELANGOR | (GST | Id | No | :000473792512 ) | (TESCO | EXTRA | KajanG | -TaX | InVOICE - | BOOSTER CABLE XH-5Ooa | #S | CE72 | 10 | 900 1620 | 1 X 29.90 | 29 , 90 | MOth BALLS | 150G | #S | EC2I-41-71 | 10/100 | 9063977 | 1 X | 2.10 | 2.10 | DIY | GOLD | TWIST | DRILL 3mM | #8 | LB22 | 20/1500 | 9071246 | 1 X | 2,50 | 2 , 50 | HSS   TWIST | DRILL | 6+16OMM | #S | LG32-42 | 10/400 | 6909906163107 | 1 X | 3 , 30 | 3 ,30 | Item (s) | 4 | Aty(s) | 4 | TOTAL | InCL,GstQbX | RM 37 . 80 | CASH | RM 40 .00 | CHANGE | RM | 2.20 | GST  Summary | Amt (RM) | Tax (RM) | GST | Sq6X | 35 , 66 | 2.14 | *--_ | C G | ~} | 08-03-17 | 13:42 SHO 1 | Boze | T2 | ROOOO17473 | OPERATOR | TRAINEE | EXCHANGE ARE | ALLOWED WITHIN | Day NITH RECEIPT _ | STRICTLY | NO CaSH REFUNd _"
+}

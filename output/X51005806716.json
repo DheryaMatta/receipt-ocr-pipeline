@@ -1,0 +1,28 @@
+{
+  "file": "X51005806716.jpg",
+  "overall_confidence": 0.5299,
+  "store_name": {
+    "value": "ADVANCO COMPANY",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "61.20",
+    "confidence": 0.5898,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "17/18 4 2153",
+      "price": "61.20",
+      "confidence": 0.6398,
+      "flagged": true
+    }
+  ],
+  "raw_text": "ADVANCO COMPANY | Company | No. | 725186-V | NO 183, Jalan Wangsa Delima 12, | Wangsa Link; Wangsa Maju; | 53300 Kuala Lumpur | 03-41318972 | GST | 001658445824 | TAXINVQICE | CB# | 389720 | 17/61.2018 4 2153 | M# | M2 _ | 0 | Casher | cZCO?_ | Cescripton | Face | Tota} | UNICORN-ZOCM HALF WHt ' E RULEF | SR | A15961 | 690 | 0.20 | CBE-S217 CBE 7\" SCISSOIKS ;2.OMM | SR | A27269 | 20 | 6.20 | 2 | Type | 2 | Total | 7.00 | Rounding Adj | 0.0G | Tolal Inclusive GST: | 7.00 | CASH | 50.00 | Change | 43.00 | GSI Summary | Code | % | Net Amt | GSL | Telai | SR | 6% | 6.60 | 5.40 | 7.00 | Total | 6,60 | 7.00 | Thank you & Please come again. | Goods sold are not returable for reiund or | xchiange !! | Reg: | Reg - | Qty | DAQ"
+}

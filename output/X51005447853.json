@@ -1,0 +1,28 @@
+{
+  "file": "X51005447853.jpg",
+  "overall_confidence": 0.4234,
+  "store_name": {
+    "value": "TAKN BERKELEY",
+    "confidence": 0.5083,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "150,08",
+    "confidence": 0.762,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "65 X Rr I",
+      "price": "5.80",
+      "confidence": 0.4054,
+      "flagged": true
+    }
+  ],
+  "raw_text": "S9 STEED MART S/# (519537:X} | LCT F t. 2814, JALAN AngsA, | TAKN BERKELEY | #150 Klang; Sclancr | 13i7 TRILLEUH 36 BES] | GS1 ID. | Hq | 8 | 00C101747712 | InoXcc  NO | 18298/1t2/t0230 | 81:347K | 568345 | 15 02-8 | 3506YOxcCHK LOKAN NNORH $ | Ri6z.50 z | C5 X R J2,S0 | 7508 YcnscaHU# Lokah NNDRN | 6 | RN79 . d3 | 2 | 65 X Rr I5.80 | Tafa} Sales {Iiiclusive OST} Rlf | 141.58 | TASH Sh | 150,08 | CIange Rx | 8.50 | Be | 0S Surcaryj | Aajuti: (RN) | Fax(Rr}= | 2 | = | #% | }44,50 | 90 | Thanf;: Kvi. {lease Cotc agair | Keep tx iivoic? | {Gr applizable | Te turns"
+}

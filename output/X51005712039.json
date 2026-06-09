@@ -1,0 +1,28 @@
+{
+  "file": "X51005712039.jpg",
+  "overall_confidence": 0.8488,
+  "store_name": {
+    "value": "TwO FLORIST & HANDICRAFT",
+    "confidence": 0.7224,
+    "flagged": false
+  },
+  "date": {
+    "value": "21/03/2018",
+    "confidence": 0.8331,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "20.00",
+    "confidence": 0.9909,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "11.01",
+      "confidence": 0.6721,
+      "flagged": true
+    }
+  ],
+  "raw_text": "TwO FLORIST & HANDICRAFT | 002062543-P | NO 49, JALAN MAHAGONI 7/2, | SEKSYEN 4 BANDAR UTAMA, | 44300 BATANG KALI, SELANGOR: | TEL | 012-3216447 | CASH | RECEIPT # | CSO0007203 | DATE: | 21/03/2018 | BALESPERSON: | 001 | TIME: | 11.01.00 | GASHIER: | USER | IteM | Uip | AMOUNI | NE3555 | 1.00 | 200 | 1 1r\" SAFETY PIN | SBV01-3 | 7.00. | 7.00 | SATIN BIAS TAPE 12MMX3Y | TOTAL QTY: | SUB-TOTAL | 9.00 | DISC | 0.C0 | TAX | 0.00 | ROUNDING | O.00 | TOTAL | 9.00 | CASH | 20.00 | CHANGE | 11.00 | BARANG YANG DIUAL TIDAK BOLEH | CITUKAR | Dot"
+}

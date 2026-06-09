@@ -1,0 +1,70 @@
+{
+  "file": "X51005663307.jpg",
+  "overall_confidence": 0.9017,
+  "store_name": {
+    "value": "NO.8, JAIAN 46/26,",
+    "confidence": 0.761,
+    "flagged": false
+  },
+  "date": {
+    "value": "09/02/2018",
+    "confidence": 0.9492,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "100.00",
+    "confidence": 0.9949,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "09/02/2018.19AM",
+      "price": "09.21",
+      "confidence": 0.8492,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "14.30",
+      "confidence": 0.8995,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "14.30",
+      "confidence": 0.9893,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "5.72",
+      "confidence": 0.7104,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "7.42",
+      "confidence": 0.7713,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "7.42",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "2.33",
+      "confidence": 0.801,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "5.30",
+      "confidence": 0.9897,
+      "flagged": false
+    }
+  ],
+  "raw_text": "318 0) 0/ 2, | Tax Invoice | U | STATIONERY SDN BHD (640899-P) | NO.8, JAIAN 46/26, | TAMAN SRI RAMPAI, | 53300 KUALA LUMPUR. | Tel No: | 03 | 4023 0088 | GST Reg: | 001542721536 | Invoice No. | T01-006194 | Dale | 09/02/2018 09.21.19AM | II;'7 | TC1 | Ca: | CKIE | PRICE | Disc | AMOUNT | TAX | RM | RM CODE | ~FlPt v x | ILI ?iLOT 62 0.5 BLACK | 5 PCS | 2.86 | o.00 | 14.30 SR | 'SELPEN REFILL PILOT 62 0.5 BLUE | 5 PCS | 2.86 | 0.00 | 14.30 SR | GEL PEN REFILL PILOT 62 0.5 RED | 2 PCS | 2.86 | 0.00 | 5.72 SR | GLUE | CLEAR GLUE 1OO0Mt | 1 BTL | 7.42 | O.00 | 7.42 SR | LIQUID PAPER | PAPERMATE NP1O 7ml: | PCS | 3.71 | O.00 | 7.42 SR | PERMANENT MARKER SHARPIE FINE BLACK 30051 | ZCS | 2.33 | O.00 | 2.33 SR | BALLPElv FILOT FRIxION 0.5 BLACK | 1 | PCS | 5.30 | 0.00 | 5.30 SR | Sub Total(Inclusive GST) | 56.80 | Rounding Adjustment | 0.01 | Rounded Total (RM): | 56.80 | Cash | 100.00 | Cash | Change | 43.20 | GST Summary | Amount(RM) | Tax(RM) | R | 6 % | 53.58"
+}

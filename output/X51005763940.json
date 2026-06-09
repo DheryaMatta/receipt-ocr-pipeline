@@ -1,0 +1,34 @@
+{
+  "file": "X51005763940.jpg",
+  "overall_confidence": 0.3654,
+  "store_name": {
+    "value": "Hatvey Nqman",
+    "confidence": 0.2337,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "22.00",
+    "confidence": 0.8625,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "% of",
+      "price": "6.00",
+      "confidence": 0.673,
+      "flagged": true
+    },
+    {
+      "name": ".18 14:08",
+      "price": "11.02",
+      "confidence": 0.6478,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Hatvey Nqman | Harvey Norman M'sia Paradigm Mall | Elitetrax Marketing Sdn Bhd (616227-0) | Lot IF-01802 , Ist Flr,Paradigm Mal] , | No_ | Jalan SS | 7/284 , | Kelana Jaya, | 47301 Petal ing Jaya | TEL: | 1300-88-5200 | (HN Customer Service) | GST REG. | NO | 000551006208 | 44 | Original | *4 | You were served by Salesman: CHI CHERN | 6005283 | CANON CART PG-47BK | 2 | 22.00 | 60 . 00 S6 | Total | Inc] .Of GST | 60 , 00 | UOB   Terminal | RM | 80 . 00 | Card No | #******t****9014 | Auth Code | R13299 | GST   Inclusii 2: | Amount (RM) | Tax (RM) | S6 | 6.00 % of | 60 , 00 | 3.40 | Date | Time | Brach | POS | Transac | 11.02.18 14:08 | 2007 | 2 | 24406 | SalesmanID | Cashier [D | CashierName | 803216 | 801817 | NORSHAF IKA | Use This Code | WELCOHEZO To Enjoy | RM 20 Discount Online Now | Shop With Confidence at Harvey Norman. | Keep Receipt &s proof of Purchase_ | Visit | Www | harveynorman.COM. My for | more promtions a offers_ | IllIlHHIIL | Ih | IllHHHHHUHHH | 6860002007000020024409120180211140759"
+}

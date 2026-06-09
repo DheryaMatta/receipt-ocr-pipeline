@@ -1,0 +1,28 @@
+{
+  "file": "X51005568827.jpg",
+  "overall_confidence": 0.7704,
+  "store_name": {
+    "value": "Banh Mi CafE",
+    "confidence": 0.6763,
+    "flagged": true
+  },
+  "date": {
+    "value": "29-10-2017",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "23.26",
+    "confidence": 0.6349,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "29-Iu-201?;45",
+      "price": "18.31",
+      "confidence": 0.4986,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Banh Mi CafE | Dimi liki: banh mi cafe sdn bhd 1110644-W | No_ | Jalan Puteri 7/10 | Bandar Puteri_ | 47100 Puchong | Selangor _ | Ma laysia | (GST Reg. | No | 000306700288) | GUEST | CHECK | Table | A | In No, = | 153887 | Pax(s) : 2 | Date | 29-Iu-201? 18.31;45 | Cashier : Cashier | Dezcript ion | Total TAX | 205   SUONG  NON RAM CHUA | 9.90 | SR , | 205 Sweet | 6Suir Pork Rits | 217 Tau Hu {ici - | Fhit Chi | 9.90 | SR | 217 Stuff Mect | #l Fil | 605   TRA DA | 1.50 | SR | 605 Vietnamese Lced Ted | Total | (Excludirig GSI ) : | 21.30 | Serv | Charge (3K) | 0.65 | GST payable (6K) : | 1,31 | Tota] (Inclusive of GST): | 23.26 | Rounding Adj | -0.01 | TOTAl: | 23.25 | Closed: | 29-10-2017 | Server : Cashier | A | GST  Summary | Amcunt (RM) | Tax(RH) | Inqur ies: 012-3225548 | Like us | Facebock; banhatk) | Emaj ) | banticafele a4j |.COm | Oty"
+}

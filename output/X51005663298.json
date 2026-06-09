@@ -1,0 +1,28 @@
+{
+  "file": "X51005663298.jpg",
+  "overall_confidence": 0.8808,
+  "store_name": {
+    "value": "AL MENDIS-IHE MINES",
+    "confidence": 0.8814,
+    "flagged": false
+  },
+  "date": {
+    "value": "21-03-2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "48.15",
+    "confidence": 0.761,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "2116",
+      "price": "03.20",
+      "confidence": 0.5947,
+      "flagged": true
+    }
+  ],
+  "raw_text": "3 1 803014 | AL MENDIS-IHE MINES | LAWIAJAYA FOOD N BEVERAGE   SDN BHD | (1168272-U) | hog- H07 | LEVEL | 1 | THE MINES MALL SFRDANG | SRI KEMRANGAN _ | 43300 | SELANGOR   DARUL   EHSAN . | GST | No | 001685499904 ) | Tax | Invoice | Table 23 | Orde! #: 116455 | Bj #: VO01 - 515592 | Paxls ) : | 2 | Date | 21-03-2018 13:29:51 | Cashier : TAMEEM | EMS Ref | 180321142900_5156912_0Jch691918+365 | Descript ion | Qty | U,pr ice | Total TAX | Maghgout Lamb | w IS1 | 1X | '22 , 50 | 22 . 50 | SR | Garden Salad (S) | 1X | 5.90 | 5.90 | SR | TEA Pot BIG | 1 X | 12.90 | 12.90 | SR | Tota] | (Excluding GST ) : | 41.30 | Serv | Charge | 10X ) : | 4.13 | GST Payable: | 2.73 | Tota |  ( Inclusive of GST ) ; | 48 , 16 | Rounding Adj | ~0,61 | TOTAL: | 48.15 | Closed: 011 | 21 03.2016 | 14:29:00) | Server: TEMP STAFF | CASH | 50 . 00 | CHANGE | 1,85 | GST  Summary | Amount (RM) | Tax(RM; | SR | (@ BX ) | 45.43 | 2,73 | ##6 | Tki;lk  You | 4#* | #'ledse Come Aga1m | POWEREI Hy SISPOS . COM. MY | Reg ."
+}

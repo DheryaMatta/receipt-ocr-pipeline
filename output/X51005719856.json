@@ -1,0 +1,34 @@
+{
+  "file": "X51005719856.jpg",
+  "overall_confidence": 0.873,
+  "store_name": {
+    "value": "baskinBRrobbins",
+    "confidence": 0.7036,
+    "flagged": false
+  },
+  "date": {
+    "value": "13/02/2018",
+    "confidence": 0.9172,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "22.00",
+    "confidence": 0.9983,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".58",
+      "price": "12.04",
+      "confidence": 0.4689,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "1,50",
+      "confidence": 0.8183,
+      "flagged": false
+    }
+  ],
+  "raw_text": "baskinBRrobbins | Desa Park Clty | Golden Scoop Sdn Bhd (16960g-A) | A-16-1 | Tower A | Norhpoint Ofice: | Mid Valley | No1 | Medan Syed Putra Utara Kuala | Lumpur | Malaysia | GST ID: 001513148416 | Outlet Tel; (603) 6280 7131 | Tax Invoice | Invic;e Nn | DPC11 53409-00 :-OOO6 | PCS No | DPC11 | Cashier | DPC1PT1 | Dare & tin;e | 13/02/2018 | 12.04.58 | Description | U.Price | Total(RM) | Double Rg: | 20.0u | 20.0U Sk | Colour Rice | 1.50 | 1,50SR | Sub Tota| | 21.50 | Rounding adj | Total (Inci.GsT) | 21.50 | Cash (MYR) | 22.00 | Cash | Change: | 0,50 | GST | Tax Rate Salt (RM) | Tax (RM) | Suminary | SR | 6.0% | 20.28 | 1.22 | Thank Youl Please come again/ | w.baskinrolsbins.con..my | ding | City _ | Qty | Cup"
+}

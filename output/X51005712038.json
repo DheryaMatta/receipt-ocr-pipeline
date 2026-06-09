@@ -1,0 +1,28 @@
+{
+  "file": "X51005712038.jpg",
+  "overall_confidence": 0.5428,
+  "store_name": {
+    "value": "SWc",
+    "confidence": 0.7366,
+    "flagged": false
+  },
+  "date": {
+    "value": "28/03/2018",
+    "confidence": 0.3295,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "24.00",
+    "confidence": 0.5624,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "Saving",
+      "price": "3,80",
+      "confidence": 0.3481,
+      "flagged": true
+    }
+  ],
+  "raw_text": "SWc | ENTERPRISE | SDN | BHD | (1125830-V) | 5-7_ | Jalan NAHAGONI 7/1 | SEKSYEL | BANdaR UTAHA | 44300 | BaTAR CIL SELaNGOR\" | 03-60571377 | 8ST | 002017908384 | Tox | invoice No | 00510097100028 | 045002 (BATANBKALI-2) | 002 | 28/03/2018 1d*36:13 | OPEN Code-SA  ITEN | 862587 | 3xb. 00 | 24.00 $ | 00 | 7.00 $ | Pp | 9.20 | ~3.a0 | Adthor Iz0 | BATANGKAL I-$ | 8143 ,12813 (1X180) | 4920323 PKT | Ix| , 00 | 1.00 $ | sic? 45x16 AA ((x4?0) | 07220324 PKT | Ixl.80 | 1.80 $ | Ited | Sub Fota]   Inc] GST | 30. | Qtv 6 | Spac. Disc | Saving 3,80 | Aounding | Tota1 | Cash | 50. | Change | 20. 00 | GS1   Summarv | Anount (AK) | Tax (RD | S(6*) | 26. 30 | 70 | 28/03/2010 10;36:43 | AO0Ds S0L0 ONLY EXCHANGEABLE HITHIN 3 DAYS | @00ds SOLD ARE NOT  REFUNDABLE | THANk YOu FQR YOUR KIiND  SUPPORT | PLEASE COHE ABAIN | Ix7 ."
+}

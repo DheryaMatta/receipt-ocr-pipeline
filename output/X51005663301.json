@@ -1,0 +1,28 @@
+{
+  "file": "X51005663301.jpg",
+  "overall_confidence": 0.5186,
+  "store_name": {
+    "value": "2 | Y (' 2'",
+    "confidence": 0.3667,
+    "flagged": true
+  },
+  "date": {
+    "value": "03/02/2013",
+    "confidence": 0.764,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "269075,36",
+    "confidence": 0.4252,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "0013",
+      "price": "269075,36",
+      "confidence": 0.4752,
+      "flagged": true
+    }
+  ],
+  "raw_text": "2 | Y (' 2' | LIM SENG THO HARDWARE TRADING | No | Simpang Ofi Batu Village | Jalan Ipoh Batu 5. 51200 Kuala Lumipur | MALAYSIA | Ta:l & | Fax No | 03-6258 7191 | 03-6253 7191 | Company | No | 002231061-T: | GST Reg No | 001269075,363 | TAX INVOICE | In;vdice No | CS 24193 | Date | 03/02/2013 15 28 | Cashlsi # | LST | RM | Codle | ESEG GINi | 1; OUNOS | X | (76 | sh | Subtotal | Q)0 | Yolal Incl | cf GsT | 0Q | Payitient | Cnarge: Due | O0 | Total Item(s ) | 10 | GST Sumnrar} | Arnolinl | RM; | Taxi RPA_ | SR | 6 66 | 0 1%44\" 0 | T0 1 4 4 4 4 4 | THANK YOU | PLEASE COME AGAIN | GOODs SOLC ARE MoT RETURNAALE` | Reg"
+}

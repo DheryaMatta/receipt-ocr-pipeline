@@ -1,0 +1,28 @@
+{
+  "file": "X51005724552.jpg",
+  "overall_confidence": 0.5281,
+  "store_name": {
+    "value": "KEDAI PAPAN YEW CHUAN",
+    "confidence": 0.8904,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "88.90",
+    "confidence": 0.6938,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "09.31",
+      "confidence": 0.9971,
+      "flagged": false
+    }
+  ],
+  "raw_text": "R | KEDAI PAPAN YEW CHUAN | (0005583085-K) | LOT 276 JALAN BANTING | 43800 DENGKIL, SELANGOR, | TEL ; 03-876868092 | FAX | 03-87686092 | GST ID | 000781600416 | IAXINVOICE | Bill To | 8UCI ALAM JAYA TRANSPORT | NO | JALAN AMAN 2 | TAMAN DESA 43800 | DENGKIL SELANGOR | 017-6057770 | Doc No. | CSOOOTT014 | Date:  2 170312018 | Cashler | USER | Time: | 09.31.00 | Selesperson | Ref : | (8t) | (G8t) | Mom | 8/Price | 8/Prlco | Amount | Tax | 101070 | 85.00 | 68.90 | 88.90 | SR | PASIR HALUS (D) | Total Qty: | 68,390 | Total Sales (Excluding GST) | 65.00 | Discount | O.00 | Total GST | 3.90 | Rounding | 0.00 | Total Galee (Incluelve of G8T) | 88.80 | CASH | 60,90 | Shu^ | Chengo | 0.00 | TTSUMMARY | IexCode | Aot(BM | IaxRM | SR | 65.00 | 3.90 | Total | 65.00 | 3.00 | GOODS SOLD ARE NOT RETURNABLE, THANK YOU"
+}

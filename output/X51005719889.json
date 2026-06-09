@@ -1,0 +1,28 @@
+{
+  "file": "X51005719889.jpg",
+  "overall_confidence": 0.8623,
+  "store_name": {
+    "value": "HENG",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "04/01/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "17,00",
+    "confidence": 0.5868,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "% 4, 0(",
+      "price": "1.00",
+      "confidence": 0.1909,
+      "flagged": true
+    }
+  ],
+  "raw_text": "HENG | KEE | DEIIGHTS | BAK | KT | IEH _ | NO31 | JALAN | 3/62A _ | BANDAR | RINJALARA | KEPONG _ | 52100 | KUALA | IUMPUR | GST | No: 000403890176 | Alp | 016-6555553 | EEXTZXZIX- | EZEEE-SXEESDCSWS;F | TAX | INVOICE | T3011530 | TABLE | TAKE | AWAY | DATE | 04/01/2018 | 7 : 42 : 10 | AM | Tranbaotion | By : adjazn | MMS | Roforonao: | 180104074210 | TBOL L530_djE85 37854+23 | DEYCRIPTION | MOLNJ' | TAX | 2.00 | x 17,00 | 34 . 00 | 8R | Bak | Kut | Toh | 8oup | 2,00 | X 1.50 | 9.00 | SR | whito | Riae | (B) | 1.00 % 4, 0( | 4 . (0 | SR | Totu | (B) | 2.00 | X 0.50 | 1. (0 | SR | Chinado | Tea / | Wator | Subtotal | (GST | Irial) | 42 | 0( | Vouohor | Discount: | 0.00 | Redaem | Point | Discount | Deposit | Rounding | 00 | Total : | RM | 42 | 00 | ~~Payment | Sumazy-- | Cash | 42 _ | 00 | Change | 0_ | 00 | GST | Summary- | Anount (88) | 39 | 62 | Tex (13) | .9a | THANK | YOU' | PLEASE | (OMZ | ACAIN"
+}

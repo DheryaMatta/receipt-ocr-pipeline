@@ -1,0 +1,28 @@
+{
+  "file": "X51005806679.jpg",
+  "overall_confidence": 0.6635,
+  "store_name": {
+    "value": "LEE WAN FLoRIST SDN BHD",
+    "confidence": 0.6036,
+    "flagged": true
+  },
+  "date": {
+    "value": "32/02/2018",
+    "confidence": 0.4058,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "400.00",
+    "confidence": 0.9811,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "21.41",
+      "confidence": 0.9779,
+      "flagged": false
+    }
+  ],
+  "raw_text": "LEE WAN FLoRIST SDN BHD | (621273-() | 129, JALAN TUINH S LEE , | s0OC0 KUALA _UMPUR. | Teil | 03-20733322 | J12-5389466 | FaX : 03- | SALES@LEEWAHFLQRIST COM | GST ID | OCI0114990c8 | TAX INVOICE | Doc No. | (S(10183946 | Date:   32/02/2018 | Cashler | USEER | Tme | 21.41.00 | Salaspersori | Ret. | (GST) | (GsT) | Itedlt | Qty | S Price | S(Price | Arnaunt | Trtx' | 1015 | 12.00 | 74 | 8R | PEACOCK YELlOW | 1012 | 34.)0 | 3601 | 144.16 | SR | STATIcE FUlL IMP | 1/45 | 58.0if | 81 48 | C1.48 | SR | LilyY CONCORDO 2H | 1037 | 2 | 6.C | 6.36 | 1272 | 8R | SNCW Miite LEAF | 1050 | Su | 3,71 | 3.71 | 90 | FLORIDA BEAUTY | 1097 | 9.00 | 6.54 | 38.;6 | SR | PALM LEAF L | 1098 | 4.50 | 4,77 | 14,31 | SR | PALM LEAF M | 1006 | 22.0i | 23,32 | 34,32 | SR | ROSE INDIA SUPERICR | 2748 | 12,0J | 12.72 | 50.80 | SR | SUC CUJLENT L | TolalQly: | 22 | 374.18 | Total Sales  Excludiny GST) | 353.00 | Discount | 0.00 | Total GST | 21.18 | Rounding | 0,02 | Tolal Salea (Inclusive of GST) | 374.20 | CASH | 400.00 | Change | 25.80 | GST SUMMARY | Iax Code | Ani_(ri | TaxRM | SR | 363.0C | 21.18 | Total | 353.00 | 21.18 | GOODS SOLD ARE NOT RETURNABLE, THANK YOU:"
+}

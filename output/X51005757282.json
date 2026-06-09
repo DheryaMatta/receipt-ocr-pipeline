@@ -1,0 +1,46 @@
+{
+  "file": "X51005757282.jpg",
+  "overall_confidence": 0.7517,
+  "store_name": {
+    "value": "TSH ROWER HARDWARE",
+    "confidence": 0.6807,
+    "flagged": true
+  },
+  "date": {
+    "value": "12/09/2017",
+    "confidence": 0.5753,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "25.50",
+    "confidence": 0.9992,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "SR#",
+      "price": "6.00",
+      "confidence": 0.7023,
+      "flagged": false
+    },
+    {
+      "name": "SR*",
+      "price": "18.00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR+",
+      "price": "0.50",
+      "confidence": 0.6937,
+      "flagged": true
+    },
+    {
+      "name": "SR-96",
+      "price": "6.00",
+      "confidence": 0.8007,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3180303+ | 28822 | TSH ROWER HARDWARE | TRADING | 002458685-T | 13-1, Jalan PJU 5/10, | Dataran Sunway; Kota Damansara, | 47810,_Petallng Jaya, Selangor | Tel;012-373 2096 | TAX INVOICE | GST | No: 000460664832 | Olce No | 01147566 |  | 12/09/2017 4:42:33 PM | Description _ | Qt_ | Price | Amount | 308# DRAWER | 6.00 | 6.00 SR# | JOCK | 2 | HLsOO | IL502 | #AXON GARDEN | 18.00 | 18.00 SR* | TAP 1p2 X3/4 FX- | 'JO5B | OCAL SEAL WHITE | 0.50 | 0.50 SR+ | TAPE | Sub Total: | 0.50 | Round Ant: | QO0 | NET TOTAL : | 24.50 | 4444474a | Cash Received | S0.00 | Change | 25.50 | 3ST,Summan | Amount(RM)_ | Tax(RM) | SR-6.0096 | 23.11 | 1.39 | ####Thank You;##t* | Please Come Again; | Puctvoxx | Reg"
+}

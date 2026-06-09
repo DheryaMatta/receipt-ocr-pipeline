@@ -1,0 +1,28 @@
+{
+  "file": "X51005719893.jpg",
+  "overall_confidence": 0.6933,
+  "store_name": {
+    "value": "Ur Dakgalbi Slaris",
+    "confidence": 0.6211,
+    "flagged": true
+  },
+  "date": {
+    "value": "2018-01-05",
+    "confidence": 0.8063,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "71,00",
+    "confidence": 0.6526,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "(S)",
+      "price": "71,00",
+      "confidence": 0.7026,
+      "flagged": false
+    }
+  ],
+  "raw_text": "Ur Dakgalbi Slaris | ERN GST | No_ | 000417619968 President= | No,j-G-02 _ | Soho KI, Solaris Mont Kiera, 50 | 480 KL | GST No _ | TEL)O3 6206 5567 | [Sales]2018-01-05 22:55:25 | PosNo:86 | Descript ion | qty | Price | Fried Rice | 3 Pax | 71,00(S) | Item (Inclus ive of GST) | 71,00 | Round Amt | 0,00 | TOTAL | 71,00 | Cash | 71.00 | Cash Received | 101 , 00 | Change | 30 , 00 | GST @6X | 4 ,02 | GSTSummary | Amount(RM) | GST (RM) | S-GST | 6%: | 66 , 98 | 4.02 | Z-GST | @ 0% : | 0, C) | On | Receipt No: | 180105000247 | Person | S-Admin | Table b; [Hall]-9 | Kang"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "X51005447859.jpg",
+  "overall_confidence": 0.9495,
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "confidence": 0.9386,
+    "flagged": false
+  },
+  "date": {
+    "value": "14/02/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.91,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "44PM",
+      "price": "5.37",
+      "confidence": 0.7042,
+      "flagged": false
+    }
+  ],
+  "raw_text": "PASARAYA BORONG PINTAR | SDN BHD | BR No : ( 124525-H) | NO 19-G819-1819-2 JALAN TASIK UTAMA 4 | MEDAN NIAGA TASIK DAMAI | 016-5498845 , | GST No. | 14/02/2018 | 5.37  44PM | TAX INVOICE | TRN: CROO0514O | COUNTER 4 | CASHIER: 2 | QTY UOM | UNIT Amt Exc. | Amt Inc. | GST | Price | Tax | Tax Code | 1OOPLUS LIME 325ML | WALK | 1.45 | 1.45 | 1.45 | ZRL | \"Total Qty: 1.00 | 1..45 | Total Includes @8T 0% | 1.46 | Customers Payment | Cash | 10.00 | Change | 8.55 | OST Summary | Amount (RM) | Tax (RM) | ZRL \" | % | 1.46 | O0 | \"Goods sold are not returnable | Thank you for shopping at | PASARAYA | BORONG PINTAR SDN BHD"
+}

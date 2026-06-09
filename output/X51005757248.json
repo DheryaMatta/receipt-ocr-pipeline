@@ -1,0 +1,40 @@
+{
+  "file": "X51005757248.jpg",
+  "overall_confidence": 0.2877,
+  "store_name": {
+    "value": "3RD FLR, AEJM TAMAN MALURI SC",
+    "confidence": 0.617,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "50.00",
+    "confidence": 0.2462,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "26",
+      "price": "13,94",
+      "confidence": 0.4762,
+      "flagged": true
+    },
+    {
+      "name": "ZR",
+      "price": "14,81",
+      "confidence": 0.6341,
+      "flagged": true
+    },
+    {
+      "name": "ZR",
+      "price": "13.53",
+      "confidence": 0.6272,
+      "flagged": true
+    }
+  ],
+  "raw_text": "3(8030ll | AEJN ca . (M) BHD ' ( 126926-H) | 3RD FLR, AEJM TAMAN MALURI SC | Jln JE,AKA , | TAHAN HALURI | CHERAS , 55190 KUALA  Lumpur | GST   ID | 002017394683 | SHQPPiNG;  HOJURS | S4-THU; 1OQO XIRS | 2200 HKKS | FRi-S4T : 1Q1O HRS | 2300 HRS | (1GOO) 123885,4 | (, 2SR | FLAST [CS BAG | Ik (O0 05 H67 (5 | 13,9426 | #C WjO) HGF | Ix 0Q00076 16775 | 14,81ZR | WC Hju XKt | i4 | 0410(042516775 | 13.53ZR | Wc WO) Hef | Sub-fotal | 42. 48 | iata} Sales irc} GST | 42.48 | Rrinndirg id) | 0.02 | Iolal After Ad) lrc| GST | 42.5u | CASH | 50.00 | [tzl Cuuit | Chnarige Amt | 7,50 | Invoice Ko: 20130312100602910139 | GST  Sumary | 4jrt | Tax | 3 @ &* | 0.19 | (,v= | ZR @ Ox | 42 ..28 | 0.0u | Tolal | 42.47 | 0.01 | 1273/2ile 13:07 | 10K8  UJC {  (01f13y | 0304662  HEHADAS  A/L 94L00 | AEOW BANDAR FiICNG | YtL 1-300-80-AEON (2366 | THAmk   Y_u K)*  YOUR PA ?FUNAGE | pLfASc  COHE   AGAIN | lHIHHHHI"
+}

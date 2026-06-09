@@ -1,0 +1,34 @@
+{
+  "file": "X51005745249.jpg",
+  "overall_confidence": 0.7811,
+  "store_name": {
+    "value": "A-6-06 _",
+    "confidence": 0.8008,
+    "flagged": false
+  },
+  "date": {
+    "value": "27/02/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "1.90",
+    "confidence": 0.5425,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "RMI",
+      "price": "1.90",
+      "confidence": 0.5925,
+      "flagged": true
+    },
+    {
+      "name": "RM",
+      "price": "1.90",
+      "confidence": 0.4381,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Subway#4221o-0 Phone 03-78870693 | URBAN  1DEA SLN BHD (417940-M) | A-6-06 _ | DATARAN GLOMAC | JALAN SS6/54 , | PUSAT BANDAR KELANA  JAYA , | 4730 1 PETALING JAYA _ | SELANGUR _ | Ma laysia | Served by | rojan 27/02/2018 | 15;32:47 | Tax Invoice# 1/4-42210-140220 | GST | ID: 000220499968 | Size Itel | Price | Fee | RMO ,20 | (MY) | EDV Meal | RMI 1.90 | 6\" | ~Meatba] | Sub | 1b02 | Folintain Drink | -1 Cookies | (hY | EDV Mea ] | RM|1.90 | 6 | ~BBQ Chicken Strips Sub | 1602 Fountain Drink | 1 Cook ies | Cash Rouncling | {RMC) .01 | Tota| (Eat In) | Rm24, 00 | Cash | RM3O . \u20ac0 | Change | RM6 . Q0 | Tax Info: | GST 62 (68) | RM ,36 | Tota}-Exc]-GST | RM22 . 65 | Take | our | 1 Minute Survey at | Www.tel Isubway .mY ad get | a  FREE CoOkie | with next purchase.Redempt iun of | 1 | cook ie per transaction | ( | Qty | Bag"
+}

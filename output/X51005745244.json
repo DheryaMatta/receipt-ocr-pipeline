@@ -1,0 +1,40 @@
+{
+  "file": "X51005745244.jpg",
+  "overall_confidence": 0.7185,
+  "store_name": {
+    "value": "4-(-06 ,",
+    "confidence": 0.7703,
+    "flagged": false
+  },
+  "date": {
+    "value": "14/02/2018",
+    "confidence": 0.9589,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "1.90",
+    "confidence": 0.4263,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "RMT",
+      "price": "1.90",
+      "confidence": 0.4763,
+      "flagged": true
+    },
+    {
+      "name": "RMI",
+      "price": "1,90",
+      "confidence": 0.835,
+      "flagged": false
+    },
+    {
+      "name": "RMT",
+      "price": "1.23",
+      "confidence": 0.57,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Sulyway#42210)-0 Phone 03-78870693 | URBAN [DEA SDN PHD (417940-M) | 4-(-06 , | DATARAN GL OMAC _ | JAl AN SS6/54 _ | PUSAT | BANDAR KELANA JAYA, | 47301 PETALING JAYA, | SELANGUR , | Ma laysia | Served by: JOSEPH 14/02/2018 | 11:13;31 | Tax | Invoice# 1/4-42210-138075 | GST | ID: 000220499968 | Qty Size Itemi | Price | (MY ) ElV Mea| | RHI } ,90 | 6 | ~Meatba] | Sub | Ibo2 Fountain Drink | 1 | Cook ies | Total (Eat Jn) | RMT1.90 | Cash | RMI 1,90 | Change | -'2 | RMO . (O | Tax Info; | GST 6% (6X) | RMO . 67 | Total-Exc]-GST | RMT1.23 | Take our | Minute Survey at | Www.tel Isubway .my and get | a | FREE   cxokif | with next purchase .Rectempt ior of | 1 | coakie per transaclion"
+}

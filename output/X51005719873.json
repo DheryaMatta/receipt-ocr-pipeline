@@ -1,0 +1,34 @@
+{
+  "file": "X51005719873.jpg",
+  "overall_confidence": 0.6143,
+  "store_name": {
+    "value": "Your order number is",
+    "confidence": 0.7356,
+    "flagged": false
+  },
+  "date": {
+    "value": "21/01/2018",
+    "confidence": 0.8114,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "15.46",
+    "confidence": 0.296,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "RM",
+      "price": "8.60",
+      "confidence": 0.6579,
+      "flagged": true
+    },
+    {
+      "name": "Printedat 21/010018.09",
+      "price": "15.46",
+      "confidence": 0.346,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Your order number is | 7290 | tealive | CT281 | Tealive Shell Kepong | Ottogo Enterprise | 002570632-X | GSTID 001018802176 | SHELL STATION PT15944 , Mukim | Batu, | Jln Besar Kepong | TAX INVOICE | Counter | 7290 | Take | Bill No | 394024445 | COMPLETED | Date: | 21/01/2018 | 15 46 09 | Sales Remarks. | Item Name | Price(RM) | Hazelnut Coco -L | 7 50 | SR | 'Pearl | 1.10 | Sub Total | RM8 60 | Rounding | RMO. 00 | Total Sales Incl GST | 6%k | RM8.60 | Cash | 0.60 | Tendered | 9 00 | Change | 0.40 | Code | Amount | Tax | SR | 6% | 8.12 | 0.48 | You have just Inissed out 8 points | Sign up for a Tealive UniTea Card | today to enjoy exclusive member | promotions and collect BPoints to | redeem on future purchases | Thank You Please Come Again | Printedat 21/010018 15.46.09 | Away | aty"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "X51005676534.jpg",
+  "overall_confidence": 0.7283,
+  "store_name": {
+    "value": "12.0 / 0 7",
+    "confidence": 0.2042,
+    "flagged": true
+  },
+  "date": {
+    "value": "03/01/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "72.08",
+    "confidence": 0.9808,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "17.08",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "2 | 12.0 / 0 7 | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290, JALAN AIR PANAS, | SETAPAK, | 53200, KUALA LUMPUR; | TEL | 03-40210276 | GST ID : 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No. | CSO0012524 | Date' | 03/01/2018 | Cashier | USER | Time: | 17.08.00 | Salespersor | Ref , | Item | S/Price | Amount | Tax | 1512 | 10.60 | 10.60 | SR | 104 COTTON GLOVE (DOZEN) | 3032 | 23.32 | 23 32 | SR | FACE MASK | 3313 | 19.08 | 38.16 | SR | CS 2OOA CUTTING WHEEL | Total | 72.08 | Total Sales (Excluding GST) | 68 00 | Discount | 0.00 | Total GST | 4.08 | Rounding | 00 | Total Sales (Inclusive of GST) | 72.08 | CASH | 72.08 | Change | 0.00 | GST SUMMARY | Iax Code | Amt (RM) | Iex (RW | SR | 68.00 | 4.08 | Total | 68.00 | 4.08 | GOODS SOLD ARE NOT RETURNABLE , | THANK YOU, | Qly:"
+}

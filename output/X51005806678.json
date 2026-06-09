@@ -1,0 +1,46 @@
+{
+  "file": "X51005806678.jpg",
+  "overall_confidence": 0.9037,
+  "store_name": {
+    "value": "KAISON  FURNISHING SON BHD",
+    "confidence": 0.718,
+    "flagged": false
+  },
+  "date": {
+    "value": "29-01-18",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "443,71",
+    "confidence": 0.993,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "SR",
+      "price": "5,80",
+      "confidence": 0.5117,
+      "flagged": true
+    },
+    {
+      "name": "8 . 80",
+      "price": "7,83",
+      "confidence": 0.8142,
+      "flagged": false
+    },
+    {
+      "name": "5,0g",
+      "price": "7,39",
+      "confidence": 0.5761,
+      "flagged": true
+    },
+    {
+      "name": "8. 80",
+      "price": "7,83",
+      "confidence": 0.8516,
+      "flagged": false
+    }
+  ],
+  "raw_text": "KAISON  FURNISHING SON BHD | L4-17 (B) = | Level | 4 , | UP2-0I , Melawati MahI , | 355 , | Ja lan Bandar Melaati_ | Pusat Bandar Helawati , | 53100 Kua la Lumpur , | Ca , | No , | (761834-D ~ | GST | No . | 001813975040 | Tel ; 03 | 41019864 | Slip | OOOOHLH-P3000024348 | Staff: | 1799 Siti Izza | Trans: | 1603029175 | Date: | 29-01-18 20:38 | Descr ipt ion | Amount (RM) | Barcode: | 10132079 | FLOIER  BUNCH | ROSE | 122 pCS | 18, 90 | 2,305,80 SR | Item No_ | 30001640 | FLOHER   BUNCH | CRYST | 240 pcs | @ 13.90 | 3,,336 , Ut} SR | Item No. | 30001635 | FLOWER BUNCH | 7Hf | 130 pcS | 16,90 | 2,197.00 | Tota| RM | 7,838 . 80 | CASH (HYR) | {40 . 00 | Change | 1.20 | GSTR | Amt(RM) | GST (RM ) | Tota] (RM) | SR | 7,395,0g | 443,71 | 7,838. 80 | GOODS SOLD ARE NON-CASH REFUNDABLE. | EXCHANGE OF GOODS WITHIN 14 DAYS | ACCOMPANIED By ORIGINAL  RECEIPT , | Reg | Reg"
+}

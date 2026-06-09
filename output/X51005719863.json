@@ -1,0 +1,40 @@
+{
+  "file": "X51005719863.jpg",
+  "overall_confidence": 0.6908,
+  "store_name": {
+    "value": "SEN LEE   HECING",
+    "confidence": 0.7685,
+    "flagged": false
+  },
+  "date": {
+    "value": "12-01-208",
+    "confidence": 0.5207,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "77.40",
+    "confidence": 0.7831,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "FM",
+      "price": "7.00",
+      "confidence": 0.4117,
+      "flagged": true
+    },
+    {
+      "name": "RM",
+      "price": "73.00",
+      "confidence": 0.4377,
+      "flagged": true
+    },
+    {
+      "name": "RM",
+      "price": "0.02",
+      "confidence": 0.7149,
+      "flagged": false
+    }
+  ],
+  "raw_text": "SEN LEE   HECING | RESTAURANT | CO | ND . ( 002083ivq-T) | GST | ID | NO{oO1115316224 | G-O-] | M.AVENUE ND. 1 | 1/380, | SEGAMDUT | BAHAGIA,51200,k.LUMPUL | TCL:O12-2525903/ | 0J-6258 | 5987 | Cashier:Manager | MachNo:WQoQ | Qty | Pricz | Amount | Table | Number: | 4 | FOQD | SR | 37.W} | FM $7.00 | BIG RICE | SF' | 1 .f0 | Fb 3.OQ | TEA | POT | SR' | 3.QQ | RM 3.OQ | Subtotal | RM 73.00 | GST | TA; | AMT : | FM 73-00 | GSTi | 6. 0M ) | Amount: | RM | 4.38 | RUUND | ADJ | RM 0.02 | Itzm: | 4 | totAL | Rb] | 77 .40 | Cash | 77.40, | 12-01-208 21\"53 | TAY | Invoice: | #11372 | T H A N / | Y 0 U | F' L E A 5 E | 0 0 M E | A 0 A I N | 'JLN"
+}

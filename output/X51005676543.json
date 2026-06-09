@@ -1,0 +1,28 @@
+{
+  "file": "X51005676543.jpg",
+  "overall_confidence": 0.8479,
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "02/01/2018",
+    "confidence": 0.6605,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "73.25",
+    "confidence": 0.8831,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "09.28",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3 18 '0 | 013 | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290,JALAN AIR PANAS, | SETAPAK, | 53200, KUALA LUMPUR; | TEL | 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No: | CSO0O12493 | Date: | 02/01/2018 | Cashier | USER | Time: | 09.28.00 | Salesperson | Ref , | Item | SIPrice | Amount | Tax | 1720 | 3.18 | 3.18 | SR | SPONGE SCRUB W-PLASTIC HANDLE | 1604 | 10.07 | 10.07 | SR | 4 | 1n2\" PLASTERING TROWEL | Total | 73.25 | Total Sales (Excluding GST) | 12.50 | Discount | 00 | Total GST | 0.75 | Rounding | 0.00 | Total Saleg (Inclueive of GST) | 13.25 | CASH | 13.25 | Change | 0.00 | GST SUMMARY | Tex Code | Amt(RM | Iax(RM | SR | 12.50 | 0.75 | Total | 12.50 | 0.75 | GOODS SOLD ARE NOT RETURNABLE, THANK YOU | Aty | Qty:"
+}

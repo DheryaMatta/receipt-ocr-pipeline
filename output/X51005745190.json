@@ -1,0 +1,58 @@
+{
+  "file": "X51005745190.jpg",
+  "overall_confidence": 0.6611,
+  "store_name": {
+    "value": "SUFER SEVEN CASH",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "653,50",
+    "confidence": 0.9834,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "45 AM",
+      "price": "11.34",
+      "confidence": 0.601,
+      "flagged": true
+    },
+    {
+      "name": "ZR",
+      "price": "53.50",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "ZR",
+      "price": "17,00",
+      "confidence": 0.7017,
+      "flagged": false
+    },
+    {
+      "name": "ZR",
+      "price": "19.50",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "LR",
+      "price": "17.20",
+      "confidence": 0.8107,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "7.90",
+      "confidence": 0.9898,
+      "flagged": false
+    }
+  ],
+  "raw_text": "SUFER SEVEN CASH | & CARRY SDN 3HD | (590150-A) | FASARAYA BORUNG SUPER SEVEN: | #O _ | Ja Ian Furo | Qf f | Jalan) Batu Tiga | Suiiga i Buloh Seksyen U3 Shah 4lam,40150 | #ttp:/ ;Wlw.super7 . COm . my | 1EL | 03-78590861 | fax | (3-78590864 | {ST 1m} | 0C0639090688 | TaX INVOICE | Cus (tmmer | [77853745] | {s. OhG GUAT CHYE | Tax   iNVOICE | NO | 195147 | CJUNTER | :002 | DPL;A TuR | [SYUNADAH BT FAIZAL A-CASHIER] | i2-62 2018 | 11.34:45 AM | (RM) | Z53 | LaRx | FITTLET  300uP(3)6KG | @63,00 | FM4 | 420q055 | +4 | 252.C0 ZR | EER4S; GIRI-BIFI | 1OKG 52    ISTIMEHA | 653,50 | 9556206389892 | #1 | 53.50 ZR | EAWANG BESAR  [NQIAYCINA CUNI | 28. 50 | FMALIHOQOOG | *2 | 17,00 ZR | ZANA:' {ILI | Ikg; | 619.50 | 55 ,hijo u0(3 1: | 19.50 ZR | RApAS KARI | DACiNG IKG | 017.20 | 353 065000345 | #1 | 17.20 LR | (ILI | BUH 3kC KCK | @7,90 | 9554130157601 | #1 | 7.90 SR | LUkNF1TY | 10 Urits | 382-lv | iclal | Sales ( Inc] . GST 66X} | R14367 , 10 | Rwurirg Adjustment | RMO . 00 | Wel | Hi;ta: | R1367 , 10 | ienr Method | VISA CARD | {S | Sitary | Sales Amt | Tax Amt | (RM= | (RM= | 2F !o_ | 359,20 | 0, 00 | SK (6+ | 1.45 | 0.45 | FEASF VERIFY YOUR RFCEIPT | ZeriWRE LEAVING THE Coln] ER. | CGVS SulD ARe NOT RETURNABLE . | iNYANK   YOU | +ayi"
+}

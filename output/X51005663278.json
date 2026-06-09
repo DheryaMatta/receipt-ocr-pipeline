@@ -1,0 +1,34 @@
+{
+  "file": "X51005663278.jpg",
+  "overall_confidence": 0.6054,
+  "store_name": {
+    "value": "3 | 8 [) 0 (2",
+    "confidence": 0.2972,
+    "flagged": true
+  },
+  "date": {
+    "value": "23/12/17",
+    "confidence": 0.8223,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "73.30",
+    "confidence": 0.6967,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "SR",
+      "price": "22.50",
+      "confidence": 0.6179,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "1,00",
+      "confidence": 0.7129,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3 | 8 [) 0 (2 | IKANO  HANDEL  SDN BHD | (1074617K ) | IKEA | Cheras | No 24 Jalan Cochrane | Taman Maluri | 55100 KUALA LuMpuR | GST No _ | 000115154944 | THK IHICE | Slip: | 000OOOO1 1 1000394667 | Date: 23/12/17 | Time: | 7:13 | Trans: 4 1139u6 fi8 | Staff: | 95651 | Descript ion | Amount  TX | 910347623 | A Imond Cak | 22.50 SR | 939900245  IKEA Retai | 36 . 00 SR | 7270p0' Trra Drink | 1,00 SR | 9999( /11 /  ;Iark Chocolate 70X U | 2 jc | 6,90 | 13,80 | SR | Tota]  RM   Icluding GST 6K | 73.30 | Round ing | I1 _ | ,00 | Tota] RolzIuca} | 73 ,30 | Cash | 73.30 | GST | SR | un | 73.30 | 4,15 / | Amt _ | Exc| . GST | 69, 15 | No , | of Items | 72 30 | Thank you . Please come again. | 22/p/i"
+}

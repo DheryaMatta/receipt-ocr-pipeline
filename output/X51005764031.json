@@ -1,0 +1,40 @@
+{
+  "file": "X51005764031.jpg",
+  "overall_confidence": 0.6831,
+  "store_name": {
+    "value": "SUPER SEVEN CASH",
+    "confidence": 0.7679,
+    "flagged": false
+  },
+  "date": {
+    "value": "01-62-20",
+    "confidence": 0.7493,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "035.50",
+    "confidence": 0.5322,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "SR",
+      "price": "35.50",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "ZR",
+      "price": "2,00",
+      "confidence": 0.8479,
+      "flagged": false
+    },
+    {
+      "name": "ZR",
+      "price": "3.00",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "SUPER SEVEN CASH | & | CARRY SDN 3HD | (590150-A) | FASARAYA BJFGNG SUPER SEVEN | NO_ | Jalan Euro | 1 | Off Jalan Batu Tiga | Surigai Buioh Seksyen U3 Shah Alam,40150 | http:/ /wW. super/ , cOm.my | TEi | 03-78590861 | Fax | 03-78590364 | GST | ID | 000639090688 | Tax INVOICE | Custoiner | [77853745] | Mrs _ | ONG  CUAt CHYE | TAX | INVOICE NO | 192636 | CJUNTER | 002 | TPERATOR | (SYED AHMAD FALLAH 3I-CUSTOMER SERVICE | CLERK | 01-62-20)18 | 09;52:50 AM | (RM) | 772 - | LADY CHOTCE 3 TARTAR SAUC | 035.50 | 955602400 1383 | *1 | 35.50 SR | SAYUR RHI . OC) | @1.00 | FM4zOOoOOOO | +2 | 2,00 ZR | SAYUR RMT . Q0 | @1.00 | FM42OOOCuo@ | *3 | 3.00 ZR | KOBIS MERAH | 01.60 | 42129 | 60 ZR | CUAnT ity | 7 Units | Tota} Sales ( Inc| , GST @6X_ | RH42 , 10 | Rourdl: | Adjus tment | RMO . 00 | Net Total | R1442. 10 | Paylient Method | 4x-V | VISA CARD | GST  Sumqary | Sa les Amt | Tax Amt | (RM) | (RM) | SR (6\" - | 33. 49 | 2.01 | ZR ( Ox _ | 6.60 | 0,00 | PLEASE VERIFY YOUR RECEIPT | EEFORE   LEAviNG THE COUNTER , | TOODS  SOLD ARE NOT   RETURNABLE , | IHANK   VOU | ing"
+}

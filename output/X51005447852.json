@@ -1,0 +1,21 @@
+{
+  "file": "X51005447852.jpg",
+  "overall_confidence": 0.7166,
+  "store_name": {
+    "value": "Jalan Angsa;",
+    "confidence": 0.1601,
+    "flagged": true
+  },
+  "date": {
+    "value": "20-02-18",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "9.90",
+    "confidence": 0.9898,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "99 SPEED HaRT S/B (519537-X ) | LOT P,T, 2811, | Jalan Angsa; | Taman  BERKELEY | 4Iso KLAN6, SELANGOR | 1249-TMN Pandan cahaya | GST  ID. | NO | 8 | 000181747712 | INVOICE NQ | 8 | 18314/102/10422 | 06: 2OPM | 568008 | 20-02-18 | 8991  NUTRI PLUS TELUR SegaR | RNQ . 90 | 2 | Total Sales (Inclusive GST) Rm | 9.90 | CaSh RN | 10. O0 | CHANGE RM | 10 | G5T Seatry | Alount (RH) | Tax (RH) | 2 ? 07 | 9,90 | UQ | Thank You: Please cote | Keep the imvoice for aplicable | returns | aqain"
+}

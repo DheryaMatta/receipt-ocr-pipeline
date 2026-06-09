@@ -1,0 +1,34 @@
+{
+  "file": "X51005453729.jpg",
+  "overall_confidence": 0.5084,
+  "store_name": {
+    "value": "LAN HING STATKONERY SDN BHD",
+    "confidence": 0.5857,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "100.00",
+    "confidence": 0.9395,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "2718",
+      "price": "42.20",
+      "confidence": 0.3011,
+      "flagged": true
+    },
+    {
+      "name": "(H) (@00",
+      "price": "0.55",
+      "confidence": 0.5916,
+      "flagged": true
+    }
+  ],
+  "raw_text": "3180303 | LAN HING STATKONERY SDN BHD | 162761-M) | NO 32 & 33, JALAN SR | 9 SEK SYEN 9 | TAMAN SERDANG RAYA , | 4jjou Seri KEMBANGAN SELANGOR | DAAUL EHSAN | GST ID | 002130201536 | Tax Involce | 27 42.2018 | Ne_ | CS20242 | Tax | RM | Dur sfile H399 (110 | 95mm) | 100 | SR | 58 30 | Nama | (H) (@ 0.5500 | 809 Metal Nara Badgo Clip | SR | 21 20 | 100s @@ 20 Ooo0 | Totel Anr hd GST 0 6* | 79 50 | Rounding Adjueinient | Total AIlt Payeblo | 79. 50 | Paid Amounxt | 100.00 | Chana | 20 50 | Tatd Gry Tonder | 101 | GST | Summay | Amoynt | (RM) | (AM; | SR @4 | 46.00_ | 50 | Total | 75.00 | 50 | THANNNK YOU | For | AIV | anutirv nlase | nnttt(Ja | Badgo"
+}

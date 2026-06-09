@@ -1,0 +1,46 @@
+{
+  "file": "X51005806696.jpg",
+  "overall_confidence": 0.4535,
+  "store_name": {
+    "value": "IMAGE PRINTEC (M) SDN BHD",
+    "confidence": 0.8129,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "44.16",
+    "confidence": 0.5475,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "23/0222318 7*",
+      "price": "44.16",
+      "confidence": 0.5975,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "2.00",
+      "confidence": 0.8164,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "0.20",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "5.00",
+      "confidence": 0.9636,
+      "flagged": false
+    }
+  ],
+  "raw_text": "IMAGE PRINTEC (M) SDN BHD | Reg No: 416123-U | GST; 001241862144 | No 12A-G, Jalan Wangsa Delima 11, | Dwangsa Wargsa Maju; | 53300 Kuala Lumpur. | T.+(603) 4141 9822 F.+{603) 41419722 | TAXINVQICE | CB# | 61967 | 23/0222318 7*44.16 | Salesperson | Qty | Desc | Price | Total | 2 COLOR COPY A4 | 1.00 | 2.00 SR | 2 PHOTOCOPY A4 | 0.10 | 0.20 SR | 2 LAMINATE A4 | 2.50 | 5.00 SR | Type: | 3 | SubTolal: | GST 6% | Rounding Adj | 0.02 | NET TOTAL: | 7.65 | CASH | 10.00 | Change: | 2.35 | Thank you; | Please come | again."
+}

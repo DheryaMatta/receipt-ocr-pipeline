@@ -1,0 +1,28 @@
+{
+  "file": "X51005676548.jpg",
+  "overall_confidence": 0.5693,
+  "store_name": {
+    "value": "1'?",
+    "confidence": 0.4165,
+    "flagged": true
+  },
+  "date": {
+    "value": "15/01/2018",
+    "confidence": 0.8329,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "14.24",
+    "confidence": 0.4584,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "00",
+      "price": "14.24",
+      "confidence": 0.5084,
+      "flagged": true
+    }
+  ],
+  "raw_text": "3 | 1'? | 01 0 (9 | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290, JALAN AIR PANAS | SETAPAK, | 53200,KUALA LUMPUR. | TEL | 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No. | CS00O12751 | Date. | 15/01/2018 | Cashier | USER | Time: | 14.24 00 | Salesperson | Ref. : | Item | SPrice | Amount | Tax | 2876 | 1.06 | 3 18 | SR | HOES PIN | 1937 | 7.95 | 7 95 | SR | 4' HOES HANDLE | Tolal Qty | 11 13 | Totai Sales | Excluding GST) | 10 50 | Discount | 0.00 | Total GST | 63 | Rounding | 00 | Total Sales (Inclusive of GST) | 11.13 | CASH | 11.13 | Change | 0.00 | GST SUMMARY | Iax Code | Amt (RM | Iax ARME\" | SR | 10.50 | 0.63 | Total | 10.50 | 01.63 | GOODS SOLD ARE NOT RETURNABLE , THANK YOU"
+}

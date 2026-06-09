@@ -1,0 +1,28 @@
+{
+  "file": "X51005676535.jpg",
+  "overall_confidence": 0.7766,
+  "store_name": {
+    "value": "3 | & 01 0/7",
+    "confidence": 0.36,
+    "flagged": true
+  },
+  "date": {
+    "value": "30/12/2017",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "89.04",
+    "confidence": 0.9697,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Time:.00",
+      "price": "14.52",
+      "confidence": 0.6736,
+      "flagged": true
+    }
+  ],
+  "raw_text": "3 | & 01 0/7 | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290,JALAN AIR PANAS | SETAPAK | 53200, KUALA LUMPUR: | TEL | 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No | CSOOO12487 | Date: | 30/12/2017 | Cashier | USER | Time:   14.52.00 | Salesperson | Ref, - | Item | S/Price | Amount | Tax | 2430 | 18 02 | 36.04 | SR | CEMENT (50KG) | 1699 | 10 | 5.30 | 53.00 | SR | PASIR KASAR (BAG) | Total Qty: | 72 | 89.04 | Total Sales (Excluding GST) | 84.00 | Discount | 0.00 | Total GST | 5.04 | Rounding | 0.00 | Tatal Sales (Inclusive of GST) | 89.04 | CASH | 89.04 | Change | 0.00 | GST SUMMARY | Tax Code | Amt (RW | Iax (RW | SR | 84.00 | 5 04 | Total | 84.00 | 5.04 | GOODS SOLD ARE NOT RETURNABLE , THANK YOU | Aty"
+}

@@ -14,7 +14,6 @@
   "total_amount": {
     "value": "22.60",
     "confidence": 0.5807,
-    "has_keyword": false,
     "flagged": true
   },
   "items": [

@@ -1,0 +1,28 @@
+{
+  "file": "X51005745214.jpg",
+  "overall_confidence": 0.6753,
+  "store_name": {
+    "value": "Lot P.T;",
+    "confidence": 0.3552,
+    "flagged": true
+  },
+  "date": {
+    "value": "07-02-18",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "45,35",
+    "confidence": 0.6707,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "03 X Rh",
+      "price": "3,38",
+      "confidence": 0.2772,
+      "flagged": true
+    }
+  ],
+  "raw_text": "99 SPEED harT S/8 (519537-X) | Lot P.T; | JALAN ANGSA, | Tahan  BERKELEY | 41150 KLANG,  SELANGOR | 1132-PJ 5S6 | 65T  Id. NO | 000181747712 | INVOICE NO | 18301/102/T0305 | Q3: L6PM | 569337 | 07-02-18 | 2471 888 LYCHEES IN SYRUP 5 | RHIo.14 $ | 03 X Rh 3,38 | 270 CSR GULA 12+1KGA | RMZS. 20 | 2 | Total Sales | (Inclusive GST) RH | 45,34 | Rounding Adjustuent RH | ,01 | Rounding Rm | 45,35 | CREDIT RH | 45.35 | CHANGE | RH | 00 | 6ST Suopary | Anount(rh) | Tax(RH) | $ | 67 | 9.57 | '57 | 2 | 07 | 35.20 | .00 | 4s-2. | Thank You. Please core again | Keep the invoice for applicable returns | 2811,"
+}

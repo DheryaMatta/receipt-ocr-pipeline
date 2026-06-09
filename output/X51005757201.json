@@ -1,0 +1,58 @@
+{
+  "file": "X51005757201.jpg",
+  "overall_confidence": 0.5706,
+  "store_name": {
+    "value": "AEDN CO_",
+    "confidence": 0.4169,
+    "flagged": true
+  },
+  "date": {
+    "value": "28/02/2018",
+    "confidence": 0.7867,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "88,97",
+    "confidence": 0.5082,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "SR",
+      "price": "10.45",
+      "confidence": 0.9589,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "4,90",
+      "confidence": 0.9021,
+      "flagged": false
+    },
+    {
+      "name": "DISC   40%)1",
+      "price": "28.00",
+      "confidence": 0.0981,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "2.50",
+      "confidence": 0.7419,
+      "flagged": false
+    },
+    {
+      "name": "OIS' H0%",
+      "price": "42.25",
+      "confidence": 0.1624,
+      "flagged": true
+    },
+    {
+      "name": "DISC 41% @",
+      "price": "11.16",
+      "confidence": 0.5509,
+      "flagged": true
+    }
+  ],
+  "raw_text": "21803003 | AEDN CO_ | (M) BHD,  ( 126926-H) | 3RU FLR , AON  TAMAN MALuri  Sc; | JLn JEJAKA, | TAMAN  MAL?IRI | CHERAS _ | 55100  KUALA LUHPUR | GST | [D | 002017394688 | SHOPPIWG IHQURS | SUN- THiU; 1003  HRS | 2200 HRS | FRT-SAI : I3c) HRS | 2300 HRS | VALueD  custOmER:  13700101392 | Ix OOQOOO1 18927 | 16. 90SR | V-CHOR FRA | Ix 000005270385 | 10.45SR | CE   13312 LONG H | Ix 000007940774 | 7 ,90SR | EL HARUMI   WASHI | Ixx 000007940781 | 7. 9OSR | BL HARUMI  WASHI | Ix 000007940781 | 7 ,90SR | BL  HARUMI   WAZHI | Ix 000001397686 | 4 | IOSR | LIdi BROOM  W/p | Ix Q00006697655 | 4,90SR | E-Z1/MP WATER D | Ix 000002926759 | 8 . 9SR | UNICORN  24MMX | DISC   40% 28.00)1 | -0.89 | Ix 000003766 (16 | 7,.JOSR | Sh CE39148 NYL | Ix 000001561083 | 2.50SR | I8HMX )   WHiTe D | OIS' H0% 42.25 | ~0,25 | Ix (00004 146858 | 18 , 90SR | CABLE &OX | DISC 41% @11.16 | -1,74 | Ix (J1001288854 | 0 ,2OSR | PLASTICS BAG | Sub-total | 88,97 | Iota} Sales Inc] GST | a3, 97 | Rcaurding Ad) | ~0.8z | Ioral Atler Adj (nc] GST | 88 , 95 | CAJH | 100 , 00 | Item Count #2 | Char 'je A#l | 11.05 | Invvice No: 2013422310082100090 | GST  Sumiary | Amount | Tax | SR @ &X | 83,93 | 5,04 | Tota] | 83,93 | 5,04 | 28/02/2018 20:1 | | 1008 210 2100090 | 0235138 SARYANI | AEON BANDAR PUCHONG | TEL 1--300-80-AEON   (2366) | ThAPK  YOU FOR  YOUR PATRONAGE | PLEASE CuMe AGAIN"
+}

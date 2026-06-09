@@ -1,0 +1,28 @@
+{
+  "file": "X51005712021.jpg",
+  "overall_confidence": 0.4234,
+  "store_name": {
+    "value": "HAPPY SKLaCKs ENtERPRISE",
+    "confidence": 0.1843,
+    "flagged": true
+  },
+  "date": {
+    "value": "20/03/2018",
+    "confidence": 0.8453,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "74.37",
+    "confidence": 0.2406,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "20/03/2018 1: PM",
+      "price": "11.38",
+      "confidence": 0.7453,
+      "flagged": false
+    }
+  ],
+  "raw_text": "HAPPY SKLaCKs ENtERPRISE | (002022599 | U) | 19 & 19A | JALAN MERANTI 2A | SEKSYEI | BANDAR BARU BATANG KALI, 44300 | 03-60570314 | Ipysnacks69@hotmailcom | 5T | No: 009429863680_ | BIT6 | MPi-183357 | Date | 20/03/2018 1:11.38 PM | Cashier | 123 | Ix Involca | Deecription | Qty | Ptice | Nnmount | SR | 9556175380836 | 74.37 | 74.31 | \"3bOPCS FRuit PLUS- APPLE | 2 | SR | 9550298307411 | 12.51 | 12.51 | 30OPCS LOT10O CANDY | ASCORTED | Tatat | 28.82 | 0.00 | Total Sales Incktsive GST | 26.62 | Rounding Adustment: | -0.02 | Amount To Bo Pald | 28.10 | Cash Received | 50.00 | Change | 23.20 | GSL Summzry | Tax Code | % | Taxable Amount | GST | SR | 6.0D | 25.30 | 1.52 | GST | 1.52 | GST Include Item | Thank You Please Come Apain: | Reg"
+}

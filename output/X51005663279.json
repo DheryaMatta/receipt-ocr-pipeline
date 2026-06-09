@@ -1,0 +1,28 @@
+{
+  "file": "X51005663279.jpg",
+  "overall_confidence": 0.805,
+  "store_name": {
+    "value": "3 |",
+    "confidence": 0.8808,
+    "flagged": false
+  },
+  "date": {
+    "value": "28/12/2017",
+    "confidence": 0.8821,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "148.40",
+    "confidence": 0.652,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "11",
+      "price": "58.00",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3 | | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290,JALAN AIR PANAS, | SETAPAK, | 53200, KUALA LUMPUR, | TEL | 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No | CS00012441 | Date. | 28/12/2017 | Cashler | USER | Time | 11 58.00 | Salesperson | Ref. - | Item | SIPrice | Amount | Tax | 1971 | 148.40 | 148 40 | SR | PASIR HALUS | LOAD (SMALL) | Total | 148.40 | Total Sales (Excluding GST) | 140.00 | Discount | 00 | Total GST | 8.40 | Rounding | 0.00 | Total Sales (Incluive of GST) | 148.40 | CASH | 148.40 | Change | 0.00 | GST SUMMARY | Iax Code | Amt (RM) | Tax (RM) | SR | 140 00 | 8 40 | Total | 140.00 | 8.40 | To | GOODS SOLD ARE NOT RETURNABLE | THANK YQU | Oty | Qly"
+}

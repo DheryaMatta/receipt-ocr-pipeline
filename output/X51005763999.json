@@ -1,0 +1,28 @@
+{
+  "file": "X51005763999.jpg",
+  "overall_confidence": 0.5804,
+  "store_name": {
+    "value": "Cw2",
+    "confidence": 0.1323,
+    "flagged": true
+  },
+  "date": {
+    "value": "06 Jan 2018",
+    "confidence": 0.8024,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "673,99",
+    "confidence": 0.8066,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "x (Disc:)",
+      "price": "1.60",
+      "confidence": 0.7079,
+      "flagged": false
+    }
+  ],
+  "raw_text": "Cw2 | Segi Cash | 8 | Carry Sdn. Bhd/317041-W) | Pt17920 Sek U?_ | Shah Alam | GST   Reg No | : | 001951845696 | Invoice No | 62513 | pate | 06 Jan 2018 05:21pm | Counter | 02 | MIGHTY MARK DISHWASH | IIL | 2 | % 9.90 | 19.80 $ | CRQWN'$ PQWER PWD DETERGENT  SKG | 1 | x 11.50 (Disc: 1.60) | 9.90 $ | UdaNG XL | 3,18 | X | 39, 90 | 126.88 | 2 | UdANG XL | 3.15 | X | 39 , 90 | 125.69 | 2 | WIN CENDOL  (GROSS 1.SKG, | NET IKG) | 2 % | 4,51 | 9,02 $ | IkAn BILIS | C | TIMBANG | 1.36 | x | 55,00 | 74,80 | 2 | AJ INOMOTO 20xikg | 1 | x 210.d0 | 210,00 $ | SEGI/LEMBU Emas QIL 17KG+- | 1 * | 69 . 90 | 69 .90 2 | ABC TEPUNG UBI | 1OxiKG | 1 | x 28. @O | 28. QQ | 2 | Np 0f items: | 11 | Subtotal | Incl. GST:Rn | 673,99 | Rounding:RM | 0,01 | Total | Incl, | GST | RH | 674, Q0 | VISA XxXxxxXXXrXX7118: | 674 . Q0 | Change;RM | 0 . @@ | Savings:RH | 1.60 | missed Foint Today: | 659 | Served by | KALAVATHI | AlP | 0y4vog7211 | Xxxxr* GST Summary | Xutx | GST | Code | Amount(RC) | Tax(RM) | S | 06.07 | 234.63 | 14 . 09 | 2 @0,0X | 425,27 | 0,00 | Xkerrk*= | #*xr | Ref No: 00600666580062513 | Goods Sold Are | Not Returnable | Tp"
+}

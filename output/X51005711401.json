@@ -1,0 +1,21 @@
+{
+  "file": "X51005711401.jpg",
+  "overall_confidence": 0.8527,
+  "store_name": {
+    "value": "RESTORAN WAN SHENG",
+    "confidence": 0.5846,
+    "flagged": true
+  },
+  "date": {
+    "value": "19-03-2018",
+    "confidence": 0.9741,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "5,60",
+    "confidence": 0.9993,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "RESTORAN WAN SHENG | 002043319-W | No. 2, | Jalan Temenggung 19/9, | Seksyen 9, | Bandar Mahkota Cheras, | 43200 Cheras, | Selangor | GST  REG NO: 001335787520 | Tax | Invoice | [NV Na. | 1053110 | Cash er : | Thandar | Date | 19-03-2018 18:08:38 | Descr Ipt ion | Qty | U.pr Ice | Total | TAX | Mi lo (8) | 2 X | 2.80 | 5,60 | SR | Take Away | 2 X | 0.20 | 0,40 | SR | Total | QTY: | 4 | Total | (Excluding GST) | 5. 66 | GST  payable (68) | 0.34 | Total | (InclusIve of GST) | 6, 00 | TOTAL : | 6_ | 00 | CASH | 6, 00 | GST  Summary | Amount (RM) | Tax (RM) | SR | (@ 69) | 5. 66 | 0.34"
+}

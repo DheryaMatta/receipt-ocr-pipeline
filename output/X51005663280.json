@@ -1,0 +1,34 @@
+{
+  "file": "X51005663280.jpg",
+  "overall_confidence": 0.6381,
+  "store_name": {
+    "value": "Chili",
+    "confidence": 0.9993,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "102.40",
+    "confidence": 0.9151,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "17 18",
+      "price": "40,57",
+      "confidence": 0.6585,
+      "flagged": true
+    },
+    {
+      "name": "5-GsT @67+",
+      "price": "96,58",
+      "confidence": 0.2889,
+      "flagged": true
+    }
+  ],
+  "raw_text": "2 (312012 | Chili | 5 | Chili | 5 Grill | & | Bar KLCC | T.A,s | Leisure | Sdn | Bhd   (256864-P) | Tel:03-2164 1400 | GST ID:001042104320 | Tax Receipt | GsT | ID:001042104320 | 4 | CHILISS | 23 | Anis | Chk | 1080323 | Gst4 | 3Q | Dec | 17 18:40,57 | TBL64 | 30 | [n/7 | Ar J4 B | EAT | IN | 1 | PINEAPPLE JUICE | 12.95 $ | 1 | tostada CHIPS | 16.95 5 | 1 | CHP_BWL | CK | 29,95 5 | 1 | MARG | CK | 27.95 | 5 | Subtotal | 87.80 | 101 | Srv Chg | 8.78 | G5T | @6% | 5.81 | Total: | 102.39 | Q.01 | Total | 102.40 | YOUr OPINION MATTERS | loJ ` 40 | We | invite | You | to | complete | Our | GueST EXPERIENCE SURVEY | YOU | Could | WIN RMSOO | Cash | 0R | CHILI'S VOVCHER | FOR | RMI ,QQQ | A WINNER EVERY MONTH | Visit | www-go-chilis | cOM | YOuR SURVEY CODE | 5013 | Pls | enter | within | the | next | 4 | days | Must | be | 18 | Or | above. | Void | where | prohibited, | See | web | for | complete | rules ad | sweepstakes details. | Amount | RM)GST (RM) | 5-GsT @67+96,58 | 5.81 / | Z-GST @Om:o.0Q | Q.0Q"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "X51005719905.jpg",
+  "overall_confidence": 0.5922,
+  "store_name": {
+    "value": "SAINT HEART PASTRY",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "10.56",
+    "confidence": 0.7765,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "10.56",
+      "confidence": 0.8265,
+      "flagged": false
+    }
+  ],
+  "raw_text": "SAINT HEART PASTRY | (001980264-H) | 29,JLN SJ 17, | TMN SELAYANG JAYA, | 88100 BATU CAVES, | SELANGOR | TEL | 03-61372830 | GST ID : 001661329408 | SIMPLIFIED TAX INVOICE | CASH | Recelpt #: | CS00254837 | Table: | 45 | Staft; | AISHAH | Date; | 26003/2018 | Cashler; | AISHAH | Tlme: | 10.56.00 | tico | Doocretlon | (rm | (am | Tax | Jumbo SAUSATE CREESE | 3.10 | 3.10 | SR | Jumbo SAUSAGE CHEESE | 3.10 | 3,10 | SR | GARLIC CHEESE | 2,00 | 2.00 | SR | Total; | Total Sales (Excluding GST) | 7.74 | Dlscount | 0.00 | Servlce Charge | 0.00 | Total GST | 0.46 | Rounding | 0.00 | Total Saleo (Incluelve of GST) | 20 | CA8H | 20 | CHANGE | 0.00 | TTSMMARY | Iex Code | % | Amt(rM | Iex(RM | SR | 6 | 7.74 | 0.46 | Total | 7,74 | 0.46 | GOODS SOLD ARE NOT RETURNABLE; THANK YOU. | RE-PRINT"
+}

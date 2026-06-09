@@ -1,0 +1,21 @@
+{
+  "file": "X51005719886.jpg",
+  "overall_confidence": 0.8119,
+  "store_name": {
+    "value": "SUNFISH",
+    "confidence": 0.8935,
+    "flagged": false
+  },
+  "date": {
+    "value": "05/01/2018",
+    "confidence": 0.565,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "28,70",
+    "confidence": 0.9771,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "SUNFISH | (484297-M> | 22 LRG PERUSAHAAN | 4 | KIMPAL INDS .PARK | B,CAVES | TEL | 03-61855688 | NO | 10256 | TABLE | 12 | SALTED | F.RICE | 50 | EFRIED EGG | 1 | 80 | NASI LEMAK DFUVN;:;,'! | 9.80 | SoyA CINCAU | 4.30 | LARGE | ICE TEA | 4,30) | SUBTOTAL | 28,70 | RM CASH | |Og . OOC | CHANGE | 71,,30 | InC 6% GST | 1.62 | TAX INOICE | #001-001-0934-0001  05/01/2018 ;3:30-R | GST | 002008047616 | THANK | YOU"
+}

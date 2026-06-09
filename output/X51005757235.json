@@ -1,0 +1,40 @@
+{
+  "file": "X51005757235.jpg",
+  "overall_confidence": 0.3979,
+  "store_name": {
+    "value": "3F0 FLR , AEON TANAN MALURI SC",
+    "confidence": 0.6078,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "299.24",
+    "confidence": 0.586,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "3R",
+      "price": "15,50",
+      "confidence": 0.2992,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "15.50",
+      "confidence": 0.7216,
+      "flagged": false
+    },
+    {
+      "name": "09/03/8 18:54",
+      "price": "2,91",
+      "confidence": 0.542,
+      "flagged": true
+    }
+  ],
+  "raw_text": "3180301+ | AEON CO . (M}  :HD  ( 126926-H) | 3F0 FLR , AEON TANAN MALURI SC | JLN JEJAkA , | TAHAN MALURT | CHERAS _ | 55100  KUALLA   LUF UjR | GST [V | 002017394688 | SHOPPING  HOURS | MUN-ThU: 1QOO HRS | 2200 HRS | FRI-SAT : 10OO HRS | 2300 HRS | VAL UCD CUSTOMER: 1370001392 | Ix  i00c02784709 | 15,503R | BIO ZIp  PUNDfr | Ix 640002781709 | 15.50SR | BIO ZIP POHDER | Sul: tutal | 31 , (Iu | Iota / Sa les  Inc| GST | 31 .iu | Tola| After Auj | Itc 1 GST | 31 .(0 | CASH | 50 . Q0 | Item Cuunt 2 | Chanje Amt | 19.00 | Inwice No: 201803094008QO 10555 | GST  Sumiary | Aqount | Tax | SR & 6x | 29,24 | 1.76 | Tota] | 299.24 | 1.76 | 09/03/2,918 18:54 | 10u8 061 0010555 | 0305101  HAL INA | AEOM BAKIJAR PUCHONG | TEL 1-*00-80-AEON  (2366 = | IHANK   YOU FaUR  VOUR  PATRONAGE | PLEASE COHE AGAIN"
+}

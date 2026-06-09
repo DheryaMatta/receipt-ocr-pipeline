@@ -1,0 +1,21 @@
+{
+  "file": "X51005711451.jpg",
+  "overall_confidence": 0.538,
+  "store_name": {
+    "value": "RESTURAN NAN SHENG",
+    "confidence": 0.729,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "5,66",
+    "confidence": 0.885,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "RESTURAN NAN SHENG | 02043319-W | 1,2, Jalan Tener | 19/9 , | Sekayen 9 | Dandar | Cheras _ | 420.0 Charqe | S | EST REG Ma; 001235787620 | Tax | 7120 | Cash) er | Nicole | 0b-03-2018 19;02:50 | Descr ipt 1on | Qty | U.pr icF | Tota l | Ta^ | Milo (B) | K | 2 .BO | 5. 60 | SR | Take Away | 2 X | (,'20 | 1',J0 | SR | Tota| QTY; | 4 | Tota| (Excluding CST ) ; | 5 | GST payab le (BY) : | 8a | Tota| (Inclusive of GST ) : | .00 | TOTAL | 6 . | JC) | CASH | 6 . 00 | GST   Summary | Amount (RM) | Tax(RM) | SR | (0 6X) | 5,66 | 0,34"
+}

@@ -93,19 +93,6 @@ Aggregates across all receipts:
 
 ---
 
-## How to Run
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run on a folder of receipt images
-python ocr_pipeline.py /path/to/receipts/
-
-# Output files appear in ./output/
-
-
----
-
 ## Possible Improvements
 - Fine-tune a CRNN/TrOCR model on receipt-specific data for higher accuracy
 - Use a layout-aware model (LayoutLM) for better field detection

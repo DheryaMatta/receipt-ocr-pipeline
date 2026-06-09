@@ -1,0 +1,28 @@
+{
+  "file": "X51005676542.jpg",
+  "overall_confidence": 0.7604,
+  "store_name": {
+    "value": "3 | 8'01 01,3",
+    "confidence": 0.4323,
+    "flagged": true
+  },
+  "date": {
+    "value": "29/12/2017",
+    "confidence": 0.8604,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "15.32",
+    "confidence": 0.9886,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "*00",
+      "price": "15.32",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3 | 8'01 01,3 | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290, JALAN AIR PANAS, | SETAPAK | 53200, KUALA LUMPUR; | TEL | 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No. | CSOO012465 | Date: | 29/12/2017 | Cashier | USER | Time: | 15.32*00 | Salesperson | Ref . | Item | SIPrice | Amount | Tax | 3015 | 10.60 | 10 60 | SR | G.IWIRE Rm1O | Total | T0.60 | Total Sales (Excluding GST) | 10.00 | Discount | O.00 | Total GST | 0.60 | Rounding | 0 00 | Total Salee (Inclusive of GST) | 10.60 | CASH | 10.60 | Change | 0.00 | GST SUMMARY | Tax Code | AmtLRM) | Iax(RW | SR | 10.00 | 0.60 | Total | 10.00 | 0.60 | GOODS SOLD ARE NOT RETURNABLE, THANK YOU | Qty:"
+}

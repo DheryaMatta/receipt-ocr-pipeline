@@ -1,0 +1,40 @@
+{
+  "file": "X51005568889.jpg",
+  "overall_confidence": 0.4146,
+  "store_name": {
+    "value": "#ON HWA HARDWARE TRADING",
+    "confidence": 0.6617,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "19,80",
+    "confidence": 0.5821,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "1100222017.48 AM",
+      "price": "9.35",
+      "confidence": 0.5678,
+      "flagged": true
+    },
+    {
+      "name": "TFALUMNNIUM ROD",
+      "price": "1,38",
+      "confidence": 0.3044,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "19.60",
+      "confidence": 0.9577,
+      "flagged": false
+    }
+  ],
+  "raw_text": "#ON HWA HARDWARE TRADING | Company Rog; No. | 001056194X | NO 37 , JALAN MANIS 7_ | TAMAN SEGAR, | 66100 CHERAS, KUALA LUmpur. | +603-9130 2672 | GST | 001 125220352 | TAXINVQICE | CB#: | 09379 | 1100222017 9.35.48 AM | M | C1 - 0 | Cashier | cash3 | Descnplon | Price | ToleQM; | 1,38 TFALUMNNIUM ROD | 5.80 | 19.60 SR | Ko:*cum | 002 | .38 | TYP0: | Tolal | 19.00 | Jiscount; | 0.00 | Roundng Ad) | 0.00 | Tolal IncUsivo GST: | 19,80 | CASH | 19.60 | SSI Summany | Code | Net Amt | GST | ToteRM) | SR | SR | 18.49 | 1.11 | 19.00 | Tolel | 18.49 | 1.11 | 19.80 | Thank yoU | & Please come again II | Goosse01 ae MOI [etuabte /or [etund C exchange |I | Rag | 0"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "X51005806718.jpg",
+  "overall_confidence": 0.6862,
+  "store_name": {
+    "value": "HUGO TRADING SDN BHD",
+    "confidence": 0.9096,
+    "flagged": false
+  },
+  "date": {
+    "value": "13/01/2018",
+    "confidence": 0.6966,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "51.00",
+    "confidence": 0.4525,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "13/01/2018 11PM",
+      "price": "44.30",
+      "confidence": 0.5966,
+      "flagged": true
+    }
+  ],
+  "raw_text": "HUGO TRADING SDN BHD | Tota | BR No | 1160956-H | LOT 889,KOMPLEKS PASAR BORONG | ARE | SELANGOR, | 43300 SERI KEMBANGAN, SEL | 03-89442249, | (ST No: | 001552822272 | TAX INVOICE | 13/01/2018 11 44.30PM | TRN: C2050063 | 2 | CASHIER | 2 | QTY UOM | UNITAmt Exc. | Aml | Inc GSTC | Price | Tax | Taxode | HD32 X40 1kg | 2 | PKT | 10.38 | 20.75 | 22.00 | SR | @6% | 1.25 | BAG 36x48 1X15 | 8 87 | 17.74 | 18.80 | SR | @6% | 1.06 | 00 | 40 80 | GST 69 | 40.80 | 51.00 | 10.20 | Amount (RM) | Tax (RM) | 38,49 | 2.31 | SOld | not returnable | yQu for_ | 'shopping at HU' | SDN BHD | Counter | GST | GB3648-GARBAGE | PKT | GST\" | 'Talal | Qty: | Total | Includes | Customers_ | Pavment | Cash | Change | GST | Summary | SR= | 6 % | \"Goods | are | Thank - | TRADING"
+}

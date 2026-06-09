@@ -1,0 +1,28 @@
+{
+  "file": "X51005806703.jpg",
+  "overall_confidence": 0.8003,
+  "store_name": {
+    "value": "Cash Sale",
+    "confidence": 0.6144,
+    "flagged": true
+  },
+  "date": {
+    "value": "06/02/2018",
+    "confidence": 0.8076,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "109.70",
+    "confidence": 0.9789,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "06/02/2018 07; PM",
+      "price": "09.46",
+      "confidence": 0.7076,
+      "flagged": false
+    }
+  ],
+  "raw_text": "Cash Sale | SINNA | HAMBY I0IOINGS SDl. ; i0. (2 14336-T) | NO.17, 18 & 41, JALAN BESAR, | 39100 BRINCHANG < | CAMERON HIGHLANDS, | PAHANG | GST | 002120876032 | Document No. | T04-18/084227 | Date | 06/02/2018 07;09.46 PM | DESC | PRICE | Disc | AMOUNT | Tax | QTY | RM | RM | DE | POLY CHOPPING BOARD | 013 | 3 UNIT | 4.80 | @,OO | 14.40 | SR | PLASTI: BOWL | 2.80 | IN}T | 2.80 | O.0jO | 22.40 | SR | PLASTIC < ONTAINER W COVLR MS-SQ-1 | 6 UNIT | 1 %i | 0.(C | 9,00 | SR | BENXON PPHYGIENIC CUP- AC-700 22 (z-SOPCS | L | UNIT | 10.00 | 0.O0 | 10.00 | SR | STAEDTLER LUNA COLCJUR | Y NCIL | 11 UNIT | 4,90 | 0.00 | 53.90 | SR | Total Qty: | 29 | Total Inclusive GST &% | 109.70 | Rounding Adjustment: | Rounded Total (RM): | 109. | 0 | Cash | 109.70 | GST Summary | Amount(RM) | Tax(RM) | SR @ 6 % | 103,49 | 6.21 | NNN | Thanks You | NIN | Reg :"
+}

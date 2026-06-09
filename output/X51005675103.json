@@ -1,0 +1,28 @@
+{
+  "file": "X51005675103.jpg",
+  "overall_confidence": 0.7878,
+  "store_name": {
+    "value": "2 | 8 0/ ( '",
+    "confidence": 0.3635,
+    "flagged": true
+  },
+  "date": {
+    "value": "04/01/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "100.17",
+    "confidence": 0.9999,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "15.46",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "2 | 8 0/ ( ' | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290, JALAN AIR PANAS | SETAPAK, | 53200, KUALA LUMPUR: | TEL | 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No. | CSO0012544 | Date: | 04/01/2018 | Cashier | USER | Time: | 15.46.00 | Salesperson | Ret . | Iter | S/Price | Amount | Tax | 1840 | 40.28 | 40.28 | SR | K10' | 1 X8 | 1664 | 26.50 | 53.00 | SR | ILT BIG TREE HIGH GLOSS PAINT | 1909 | 6.89 | 6.89 | SR | 7\" ROLLER REFILL | Total | T0017 | Total Sales (Excluding GST) | 94 50 | Discount | 00 | Total GST | 5.67 | Rounding | 0.00 | Total Sales (Inclusive of GST) | 100.17 | CASH | 100.17 | Change | 0.00 | GST SUMMARY | Iar Code | Amt (RM | IaxlRW | SR | 94.50 | 5 67 | Total | 94.50 | 5.67 | 56t | GOODS SOLD ARE NOT RETURNABLE , | TMIANK YOU. | @ty"
+}

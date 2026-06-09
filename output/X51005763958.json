@@ -1,0 +1,28 @@
+{
+  "file": "X51005763958.jpg",
+  "overall_confidence": 0.786,
+  "store_name": {
+    "value": "SUPER SEVEN C4SH",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "27-01-201",
+    "confidence": 0.908,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "59.00",
+    "confidence": 0.45,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "SR",
+      "price": "59.00",
+      "confidence": 0.5,
+      "flagged": true
+    }
+  ],
+  "raw_text": "SUPER SEVEN C4SH | & | CARRY SON BHD | (590150-A | PASARAYA EORONG SUPER SEVEN | NO , | Jalen Euro | Off | Jalan Batu Tiga | Sunga i | Buloh Seksyen U3 Shah Alam,40150 | http:/ /vww.suzer/ .com , my | teL | 03-78593861 | FAX | 03- 78592864 | GST  ID | (100639090688 | Tax INVOICE | Customer | (77853745] | Mrs , | ONG   ChUAT  CHYE | TaX INVOICE NJ | 152164 | COUNTER | 006 | OFERATOR | [NURUL FATEHA 8T  MOHD-ASST   SUPERVISOR] | 27-01-201& | 04;32: 13 PM | (RM) | CES | KK   KACANGCORENG 300G | @5. 90 | 95566240(1140) | *10 | 59.00 SR | QuANTity | 10 Units | Total Sales (Inc] , GST @68) | RM5g . 00 | Rounding fdjustment | RMO . 00 | Nel | Total | RMS9. 00 | Payient Method | VISA CARD | GST  Sumzry | Sa les Amt | Tax Amt | (RM= | (RM) | SR (6X) | 55.66 | 3,34 | ZR (OX) | 0,00 | 0 .00 | PLEASE VEFIFY YOUR RECEIPT | 5 | BEFORE LEFVIN; THE  COUNTER , | GCODS  SOLio ARE   NOT  RETURNABLE , | THANK   YOU"
+}

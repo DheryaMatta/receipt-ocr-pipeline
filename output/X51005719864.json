@@ -1,0 +1,28 @@
+{
+  "file": "X51005719864.jpg",
+  "overall_confidence": 0.869,
+  "store_name": {
+    "value": "FUN N CHEER (MALURD)",
+    "confidence": 0.8423,
+    "flagged": false
+  },
+  "date": {
+    "value": "05/01/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "50.00",
+    "confidence": 0.7646,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".44",
+      "price": "11.44",
+      "confidence": 0.6848,
+      "flagged": true
+    }
+  ],
+  "raw_text": "FUN N CHEER (MALURD) | Lot 37636,JALAN 6/374, | TAMAN | BUKIT MALURI | 52100 KUALA LUMPUR | Tel | 03-62612536 | TAX INNVOICE | (GsT | ID | No . | 001439154176) | 05/01/2018 | Cashier: | CSO1 | 11.44.44 | s/P:MAL | No:0200419363 | Item/Desc , | Qty | Price | Amt | RAIN BEBOLa(S)shA | BU | SR | 0412638 | 2 | 14,90 | 29, 80 | Total Qty | 2 | TOTAL EXCL GST | 28.11 | ADD : GST | 6e+ On | 1.69 | 29.80 | CASH | 50.00 | CHANGE | 20.20 | Gst | summary | Amount | RM | Tax | RM | sr | S | 6* | 28,14 | 1.69 | .0Q | 0.00 | goods soLd ARE | NQt  RETURNABLE | THANK | YOU | PLEASE | COME | AGAIN"
+}

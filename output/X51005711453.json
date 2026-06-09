@@ -1,0 +1,28 @@
+{
+  "file": "X51005711453.jpg",
+  "overall_confidence": 0.8442,
+  "store_name": {
+    "value": "Gerbang",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "10/03/2018",
+    "confidence": 0.5331,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "41,50",
+    "confidence": 0.9996,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "No,3, Jalan SS21/400 Peta} 1I1g Jaya",
+      "price": "39,47",
+      "confidence": 0.437,
+      "flagged": true
+    }
+  ],
+  "raw_text": "107 | Gerbang | Alaf Restaurants Sn Bhd | (65351-M) | formerly known as | Golden Arches Restaurants Sdn Bhd | Licensee of McDonald's | Leve] | 6 , Bangunan TH_ | Damansara | ( | ktown3 | No,3, Jalan SS21/39,47400 Peta} 1I1g Jaya | Se-tangor | (GST  Id No: 000504664064 | McDonaId's She] | Mahkota Charas CT | #36 | Tel No _ | 03-9010-9849 | Tax INVOIcE | MFY Side | 1 | JWVt 003621900059183 | ORD *07  -REG #19- 10/03/2018 17:24;07 | Qty ITEM | TOTAL | M Coke | 3, 50 | McChicken | 5,00 | Takelut Total | (inc] GST ) | 8 . 50 | Tota/ Rounded | 8. 50 | Cash Tendered | 50 . 00 | Change | 41,50 | TOTAL INCLUDES 6X GST | 0,48 | Thank You and Please Come Again."
+}

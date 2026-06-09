@@ -1,0 +1,21 @@
+{
+  "file": "X51005711441.jpg",
+  "overall_confidence": 0.7446,
+  "store_name": {
+    "value": "RESTORAN WAN SHENG",
+    "confidence": 0.6743,
+    "flagged": true
+  },
+  "date": {
+    "value": "21-03-2018",
+    "confidence": 0.5596,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "6,70",
+    "confidence": 0.9998,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "RESTORAN WAN SHENG | 002043319-W | No.2 , Jalan  Tenenggung 19/9 _ | Seksyen 9 | Bandar Mahkota Cheras _ | 43200 Charas _ | Selangor | GST REG NQ: 001335787520 | Tax | Invoice | Inv | 1054850 | Cashiar : Nicole | Date | 21-03-2018 16;08;24 | Descr ipt ion | Qty | U.price | Total TAX | Teh (B) | 2 X | 2,20 | 4,40 | SR | Bunga Kekwa | 1X | 1,70 | 1,70 | SR | Take Away | 3 X | 0,20 | ,80 | SR | Tota| QTY: | Tota)  (Excluding GST) | 6 ,33 | GST  payab le (6X) ; | 0,37 | Tota| (Inclusive of GST ) ; | 6,70 | TOTAL : | 6 | 70 | CASH | 6,70 | GST  Summary | Amount (RM) | Tax(RM) | SR | (0 6X) | 6.33 | 0,37 | No , \""
+}

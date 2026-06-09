@@ -1,0 +1,28 @@
+{
+  "file": "X51005806698.jpg",
+  "overall_confidence": 0.6605,
+  "store_name": {
+    "value": "ADVANCO COMPANY",
+    "confidence": 0.9839,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "11.60",
+    "confidence": 0.9977,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "28/0222018.25",
+      "price": "6.02",
+      "confidence": 0.5641,
+      "flagged": true
+    }
+  ],
+  "raw_text": "ADVANCO COMPANY | Company Reg; No. | 725186-V | NO 183, | Jalan Wangsa Delima 12, | Wangsa Link, Wangsa Maju, | 53300 Kuala Lumpur | 03-41318972 | GST Reg : 001658445824 | IAX INVQICE | CB# | 395164 | 28/0222018 6.02.25 | M# | M1-0 | Cashier | C1OO0 _ | Descripton | Price | Total | UNICORN GLUE STICK USG-21G 2'S | SR | 2 | 27755 | 5.80 | 1 | 1.60 | Item Discount | 10% | .1.16 | 2 | Type: | Total | 11.60 | Rounding Adj | Total Inclusive GST: | 410y45 | CASH | Zu.0O | Change | 9.55 | GST Summary | Code | % | Net Amt | GST | Total | SR | 6% | 9.85 | 0.59 | 10.44 | Total | 9.85 | 0.59 | 10.44 | NAS GREAT IDEA | Thank you & Please come again. | Goods sold are not returnable for refund or | exchange I! | Qty"
+}

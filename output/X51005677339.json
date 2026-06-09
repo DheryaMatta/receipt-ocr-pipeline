@@ -1,0 +1,28 @@
+{
+  "file": "X51005677339.jpg",
+  "overall_confidence": 0.2821,
+  "store_name": {
+    "value": "3 1?o2,0/6",
+    "confidence": 0.1916,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "11.14",
+    "confidence": 0.6547,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "11.14",
+      "confidence": 0.7047,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3 1?o2,0/6 | BEYOND BROTHERS HIARDWARE | {872981-V) | LOT 1-0-2, JLN 1/50, | DIAMOND SQUARE, | OFF JLN GOMBAK | 53000 KUALA LUMPUR | TEL | 03-40211233 | FAX | 03-40223233 | IVAN_KCNG12@HOTMAIL COM | GST ID | 001921';7: | TAXINVQICE | Doc No. | (sQ0065374 | Date | 05/0262018 | Castiier | USER | Time. | 11.14.00 | Salesperson | Ref . | (GsT) | (GsT) | (tem | Qty | SPrice | S/Prite | Amouni | Tax | 4432 | : !Ji | 31 6} | GAL WHITE CONTAINER | Total | 501 | Total Sales (Ex | '9 GST) | 2( | Discourit | JC) | Total GST | 60) | Rourding | 0.J) | Total Sales (Inclusive of GST) | 63.5(1 | CASH | 63.&0 | Change | 0.o01 | GST SUMMARY | Iax Code | Amt (RM) | Tan ARN) | SR | E() :}( | 3 60 | Total | 60.(0 | 3 60 | GOODS <l[ ARF N,, | KF | Fi | 'NAGLE | Tri | ary:"
+}

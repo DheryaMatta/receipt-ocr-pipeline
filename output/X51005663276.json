@@ -1,0 +1,28 @@
+{
+  "file": "X51005663276.jpg",
+  "overall_confidence": 0.5233,
+  "store_name": {
+    "value": "2 Fmvonl'",
+    "confidence": 0.1221,
+    "flagged": true
+  },
+  "date": {
+    "value": "02/12/2017",
+    "confidence": 0.5453,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "21.00",
+    "confidence": 0.9026,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "17",
+      "price": "21.00",
+      "confidence": 0.9526,
+      "flagged": false
+    }
+  ],
+  "raw_text": "2 Fmvonl' | 'l | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290, JALAN AIR PANAS, | SETAPAK, | 53200, KUALA LUMPUR; | TEL : 03-40210276 | CST ID : 000750673920 | SIMPLIFIED TAX INVOICE | CASK | Doc No | CSO0011955 | Date;  02/12/2017 | Cashier | USER | Time: | 17 21.00 | Ref. | Salesperson | SPrice | Amount | Itom | 742 | SR | 7442 | 1587 | SPRAY PAINT | 742 | Toial | Tclal Sales (Excluding GST) | 7.Qu | Discount | 0.00 | Total GST | 0.42 | 0.00 | Rounding | Total Salea | (Inclusive of GST) | 7.42 | CASH | 7.42 | 0.00 | Change | GST SUMMARY | Amt_(RM | Iax(RM) | Iax Code | 7 00 | 0 42 | SR | Tot | 7.00 | 0.42 | JONARI E THANK YOU | Aunau | Tal"
+}

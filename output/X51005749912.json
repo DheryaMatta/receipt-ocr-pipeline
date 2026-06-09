@@ -1,0 +1,28 @@
+{
+  "file": "X51005749912.jpg",
+  "overall_confidence": 0.7462,
+  "store_name": {
+    "value": "MR ,",
+    "confidence": 0.6489,
+    "flagged": true
+  },
+  "date": {
+    "value": "28-03-18",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "29.90",
+    "confidence": 0.5896,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "1 X",
+      "price": "29.90",
+      "confidence": 0.6396,
+      "flagged": true
+    }
+  ],
+  "raw_text": "MR , | D,.Y _ | (M) | SDN  BHD | Co-REG:86067 1-D | LoT | 1851-4 | & | 185 1~B = | JaLAN KPB | 6 , | Kawasan PERINDUSTRIAN | BALAKONG | 43300   SERI | KEMBANGAN_ | SELANGOR | (GST | Id | No | :000306020352 | (TESCO | EXTRA | ARA | DAMANSARA ) | -TaX | 1NVOICE - | COPPER BASIn PILLAR | TAP | B | #S | Jao1-04 | 2/66 | 9072363 | 1 X 29.90 | 29 . 90 | PADLOCK ST-P6140 | 4umM | #S | LE51/2 | 12/48 | 6942131561408 | 1 X | 8 , 90 | 8 . 90 | Item(s) | 2 | Qty(s) | 2 | TOTAL | IncL , | GST@6x | RM 38 , 80 | CASH | RM | 50 , 00 | CHANGE | RM | 11.20 | GST  Summary | Amt (RM) | Tax( RM ) | GST  Se6X | 36 , 60 | 2.20 | #-- | 28-03-18 | 18 | SHO 1 | 2J42 | T2 | R000246362 | OPERATOR | TRAINEE CASHIER | EXCHANGE | ARE | ALLOHED WITHIN | 7 | day WITH RECEIPT . | STRICTLY | NO Cash REFUND_ | :05"
+}

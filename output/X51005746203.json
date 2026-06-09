@@ -1,0 +1,76 @@
+{
+  "file": "X51005746203.jpg",
+  "overall_confidence": 0.7847,
+  "store_name": {
+    "value": "SLPER SEVEN CASH",
+    "confidence": 0.9786,
+    "flagged": false
+  },
+  "date": {
+    "value": "01-03-2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "649.66",
+    "confidence": 0.3755,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "ZR",
+      "price": "43,37",
+      "confidence": 0.8384,
+      "flagged": false
+    },
+    {
+      "name": "ZR",
+      "price": "49.42",
+      "confidence": 0.8213,
+      "flagged": false
+    },
+    {
+      "name": "ZR",
+      "price": "43.90",
+      "confidence": 0.6944,
+      "flagged": true
+    },
+    {
+      "name": "ZR",
+      "price": "49.66",
+      "confidence": 0.7348,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "34.40",
+      "confidence": 0.7658,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "9,90",
+      "confidence": 0.9686,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "9.90",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "3.90",
+      "confidence": 0.7471,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "164.00",
+      "confidence": 0.6883,
+      "flagged": true
+    }
+  ],
+  "raw_text": "SLPER SEVEN CASH | 8 | CARRX SON  BHD | (590150-4) | PASARAYA BORONG  SUPER SEVEN: | NC _ | Ja lan Euro | Off Jalan Batu Tiga | Surigai Buloh Seksyen U3 Shah Alam,40150 | http / /Www super7 .com.my | TEL | 03-78590861 | FAx | 03-78590864 | GST ID | 000639090688 | TaX INVOICE | Customer | [77853745] | Mrs _ | ONG GUAT CHYE | IAx. INVOICE NO | 179509 | COUNTER | 004 | (FERATOR | [NUR ATIQAH BInTi MUH-CASHIER] | 01-03-2018 | 09:23:06 AM | (RM) | 350 | TENDERLION | 643,37 | 4C212 | # | 43,37 ZR | 031 TENDERLOIN | 049. 42 | 40240 | *1 | 49.42 ZR | D: | ENDERLOIN | 043. 90 | 40240 | * | 43.90 ZR | Dz1 | TENDFRLOIN | 649.66 | 40240 | #1 | 49.66 ZR | AYAMAS CHICKEN FRANKFURTER 340G | @4.30 | 9556276020392 | +8 | 34.40 SR | BUTTERCUF  Luxury  SPREAD 5OOG | @9. 90 | 8888010995552 | *1 | 9,90 SR | BLTTERCUP LUXURY SPREAD SOOG | @9. 90 | 6888010995552 | *1 | 9.90 SR | Qy CINCAL ZkG | @3. 90 | 9554100149455 | #1 | 3.90 SR | CRAB  NUGGET  5O0G  MUSHROOM | C8.20 | 9557240160502 | #20 | 164.00 SR | QUANTity | 35 Units | Tcta] Sales (Inc] . GST @67) | RM4OS . 45 | Rounding Adjustment | RMO , Q0 | Net | Total | RM4OB . 45 | Payment Method | MASTER CARD | GST  Summary | Sa les Ant | Tax Ant | (RM) | (RM) | ZR  (OX) | 186 ,35 | 0,00 | SR (6x_ | 209.53 | 12.57 | PLEASE VERIFY YOUR RECEIPT | Lpk _ | BEFORE LEAVING THE COUNTER , | GCoDS  SOLD ARE NOT RETURNABLE . | THANK   YOU"
+}

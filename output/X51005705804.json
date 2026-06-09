@@ -1,0 +1,28 @@
+{
+  "file": "X51005705804.jpg",
+  "overall_confidence": 0.4774,
+  "store_name": {
+    "value": "ELECTRICAL TRADING SDN BHD",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "799.00",
+    "confidence": 0.4321,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "Time:.00",
+      "price": "11.29",
+      "confidence": 0.6415,
+      "flagged": true
+    }
+  ],
+  "raw_text": "ELECTRICAL TRADING SDN BHD | ASO | 1000131-K | NO31G, JALAN SEPADU C25/C | SECTION26, TAMAN INDUSTRGGF | ASES 40400 SHAH ALAM; SELANGOR | 51313091 | FAX - | 03-61215716 | TEL: 03-51221701, | GST NQ | 000683900928 | TAX INVOICE | BIll To : | Date: 04/1212017 | Recelpi #; CSo00930g | Time: 11.29.00 | Salesperson: | Cashler: | (GST) | (CsT) | RSP | AMounE | RSP | Itemi | 44.40 | 47.06 | 47.06 | 102749 | SC-03, 24OVAC | SR: FUJI | CONTACTOR; | 51.94 | 51.94 | 49.00 | RELAY 240V AFS-1 | SR: ANLY FLOATLESS | 799.00) | TOTQTY: | 2 | 93.40 | (Excluded GST) Sub Total | 0.00 | Discount | 5.60 | Total GST | Rounding | Total | 99.00 | CASH | 1.00) | Change | GST SUMMARY | GST | Arount | 5,6) | Tax Code | 93.40 | SR | 6.60 | Total | GOODS SOLD ARE | RETURNABLE, | THANK | USER | 106766 | O.00 | 100.Or) | 93.40 | NOT | YOU."
+}

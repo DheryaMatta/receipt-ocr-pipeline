@@ -1,0 +1,34 @@
+{
+  "file": "X51005745296.jpg",
+  "overall_confidence": 0.7953,
+  "store_name": {
+    "value": "SUSHI  MENTAI",
+    "confidence": 0.6975,
+    "flagged": true
+  },
+  "date": {
+    "value": "09-04-2018",
+    "confidence": 0.6961,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "31.00",
+    "confidence": 0.9924,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Sushj",
+      "price": "1,80",
+      "confidence": 0.8912,
+      "flagged": false
+    },
+    {
+      "name": "Sushi",
+      "price": "2.80",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "SUSHI  MENTAI | PANDAN INDAH | KMF   FOODICIOUS  SDN BHD (1132106-H) | NO_ | 9-G, JALAN PERUBATAN 2 | PANDAN Indah, | 55100 KUALA LUMPUR , | Tel | +803 2856 0385 | GST Reg. | No | 000897208320 | Tax | Invoice | Table T13 | Order # : 275705 | Bi)#: V015- 673381 | Pax(s) : | 0 | Date | 09-04-2018 19;22:25 | Cashier : Cashjer | Descr ipt ion | Qty | U,price | Tota) | TAX | Tori Teriyakj Don | X | 12.80 | 12.80 | SR | Tako Bal 1 | 1 | X | 0. 00 | OQ | Sushj 1,80 | 4 X | 1.80 | 7,20 | SR | Sushi 2.80 | 2 X | 2 .80 | 5,80 | SR | Green Tea | 1 X | 1,00 | 1,00 | SR | Tota/ (Excluding GST): | 26 , {30 | Serv . Charge (10X) | 2,66 | GST Payab le; | 1.76 | Total | (Inc usive of GST) : | 31 ,02 | Rounding Adj | -0.02 | TOTAL: | 31.00 | Closed: | 0 | 09-04-2018 | 20:01;23 | Server = | Cashier | CASH | 31 ,00 | GST  Summary | Amount (RM) | Tax(RM) | SR | (0 6X) | 29.26 | 1.76 | Thank Youl ! ! | Please Come Anain! ! !"
+}

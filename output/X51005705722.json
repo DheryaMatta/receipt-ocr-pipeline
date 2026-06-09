@@ -1,0 +1,28 @@
+{
+  "file": "X51005705722.jpg",
+  "overall_confidence": 0.407,
+  "store_name": {
+    "value": "Aso ELECTRICAL TRADING SDN BHD",
+    "confidence": 0.5478,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "248.04",
+    "confidence": 0.6731,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "Time:.00",
+      "price": "10.51",
+      "confidence": 0.7414,
+      "flagged": false
+    }
+  ],
+  "raw_text": "Aso ELECTRICAL TRADING SDN BHD | 1000131-K | NO 31@,JALAN SEPADU C 25/C, | SECTION 25, TAMAN INDUSTRIES, | AXIS 40400 SHAH ALAM, SELANGOR; | TEL | 03-51221701, 51313091 | FAX : 03-51215716 | GST NO ; 000683900928 | TAX INVOICE | Bill To | Recoipt #:; | Cs00087400 | Date: 27,/09/2017 | Salesperson: | Time: 10.51.00 | Cashler: | USER | (GST) | (GST) | Item | RSP | RSP | Amount | 107636 | 78.00 | 82.68 | 248.04 | SR; HAGER TIMER, 24HRS POWER RESERVE | TOT QTY: | 248.04 | Excluded GST) Sub Total | 234.00 | Discount | 0.00 | Total GST | 14.04 | Rounding | 0.01 | Total | 248.015 | CASH | 248.015 | Change | 0.00 | GST SUMMARY | Tax Code | Amount | OST | SR | 234.00 | 14.04 | Tota} | 234.00 | 14.04 | COODS SOLD ARE NOT RETURNABLE, | THANK YOU."
+}

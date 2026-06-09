@@ -1,0 +1,28 @@
+{
+  "file": "X51005676549.jpg",
+  "overall_confidence": 0.7056,
+  "store_name": {
+    "value": "(& 6 / 0 '/3",
+    "confidence": 0.1185,
+    "flagged": true
+  },
+  "date": {
+    "value": "02/01/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "39.75",
+    "confidence": 0.9982,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "14.49",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3 | (& 6 / 0 '/3 | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290.JALAN AIR PANAS, | SETAPAK, | 53200, KUALA LUMPUR | TEL | 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASI - | Doc No | CSOO012504 | Date' | 02/01/2018 | Cashiei | USER | Time: | 14.49.00 | Salesperson | Ref, | Item | SIPrice | Amount | Tax | 1762 | 7.95 | 7.95 | SR | !ZMM COMB SPANNER | 1041 | 15 90 | 31 80 | SR | X 35# CORRUGATED ROOFING SHEET | Total | 39.75 | Total Sales (Excluding GST) | 37 50 | Discount | 0.00 | Total GST | 2.25 | Rounding | 0.00 | Total Sales (Inclusive of GST) | 39.75 | CASH | 30.75 | Change | 0.00 | GST SUMMARY | Iex Code | Aot LRM | Iax(RM | SR | 37.50 | 2 25 | Total | 37.50 | 2.25 | GOCDS SOLD ARE NG | RETURNABLE , | THANK YOU | Otx | Qty"
+}

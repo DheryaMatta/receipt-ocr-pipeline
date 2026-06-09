@@ -1,0 +1,28 @@
+{
+  "file": "X51005745187.jpg",
+  "overall_confidence": 0.6261,
+  "store_name": {
+    "value": "G()JDS S(h [) ARE Ivu] ReTlkNABLE",
+    "confidence": 0.129,
+    "flagged": true
+  },
+  "date": {
+    "value": "03/03/2018",
+    "confidence": 0.7638,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "100.00",
+    "confidence": 0.9854,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "{.00",
+      "price": "8.37",
+      "confidence": 0.2615,
+      "flagged": true
+    }
+  ],
+  "raw_text": "G()JDS S(h [) ARE Ivu] ReTlkNABLE | (#Arln YOU | SLF CASH & CARRY | (002107265 V) | No 15 JIN TSJ?,TMN SUMANIG ,Jish, | OFF JIN AT 3 SIJBANG | 4Guw)o SHAl+ Ai AM,SEL. | TFL | 03-77343662 | FAX | TAX Ilv  Ji BE | GST ID | 001460362944 | SIMPLIFIED TAX INVOICE | CASH | Doc No | CS(i) 24 1999 | Date | 03/03/2018 | Cashier | WOON | Tirne | {8.37.00 | Salespersun | Ref | Itern | Qx | SiPrice | AitooUnt | Tax | 95573/6 1 ((.O8 | 21 20 | 21 2 | SR | CRISPO MINiYAK SA1'| 800& | Toral | '21 | Tclal Gales (Excluucling (GST) | 20 00 | Discouni | UO | Total GST | 20 | Rounding | O | 21 | Sales | 21,20 | (Inclusive of GST) | CASH | 100.00 | Change | 78.80 | GST SUMMARY | Lux Cgrle | % | Avut (RM) | Iel {RMI | SR | 20 00 | 20 | Total | 20.00 | 1.20 | Qiy | Jootal"
+}

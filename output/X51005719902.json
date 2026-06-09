@@ -1,0 +1,28 @@
+{
+  "file": "X51005719902.jpg",
+  "overall_confidence": 0.7347,
+  "store_name": {
+    "value": "No.41, Jalan SERI  BINTANG",
+    "confidence": 0.4069,
+    "flagged": true
+  },
+  "date": {
+    "value": "1/03/18",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "25.15",
+    "confidence": 0.7973,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "30",
+      "price": "3,50",
+      "confidence": 0.4995,
+      "flagged": true
+    }
+  ],
+  "raw_text": "KING'$ CONFECTIONERY  S/B 273500-U (KSB) | No.41, Jalan SERI  BINTANG | 2 | TAHAN SRI  BINTANG , | 52100 KUALA LUMPUR | TEL MO: - 012 | 602 8832 | (GST  Id | 000294060032) | Tax | Invoice | Inv No :KSB8QO51978 | Date:[1/03/18 21:30 | Cashier :FT8ZQJ | Ctr #02 | Code | Desc | Qty | RH | DX | Amt | 201019 KAYA PUFF | 1.60 | 0 | 6. 40 $ | 231027 Slice Cak | 8.70 | 0 | 8.70 5 | J01110 Cheese Le | 3,50  30 | 2.45 $ | 251030 Cheese Ta | 3.40 | 0 | 3.40 $ | 171153 D/R BUTTE | 4.20 | 0 | 4.20 $ | Qty | 25.15 | Rounding Adj | 0,00 | Que | 25,15 | 25, 15 | Change | 0.00 | =ZZZ=SF=F3ESFFZ===Z==1 | (Tatal Included GST | 6x | 1.42) | COODS  SOLD NIT RETURNABLE /EXCHANGEABLE! | THANK YOu PLEASE COME AGAIN! | Tasty BAKING HEALTHY NATION! | s-Visit | 4s online at | Hww | com.HY== | Fay | kings."
+}

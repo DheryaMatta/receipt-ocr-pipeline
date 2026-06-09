@@ -1,0 +1,28 @@
+{
+  "file": "X51005715456.jpg",
+  "overall_confidence": 0.5252,
+  "store_name": {
+    "value": "KHE ELECTRICAL TRADING",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "701.76",
+    "confidence": 0.5755,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "10",
+      "price": "18.00",
+      "confidence": 0.8609,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3-1708032 | KHE ELECTRICAL TRADING | (001465242-V) | 33-G JALAN MAJU 3/1 | TAMAN LEMBAH MAJU | CHERAS, 56100 KL | TEL ; 03-4295 0133 | FAX | 03-4296 8869 | KHE33G@HOTMAIL.COM | GST ID | OQ0143474688 | TAXINVOICE | Biil To | CasH | TocNo | C500058953 | Dale: 22/0312018 | Cashier | USER | Time | 10:18.00 | Balesperson | 002 | Ref:: | FU | (GST} | (GST) | Iterw | SIPrice | SiPrice | Amount | Iax | 1113 | 48.00 | 50,88 | 101.76 | SR | 105W E27 PLCE TUBE | otal | 701.76 | Total Sales (Excluding GST) | 96.00 | Discount | 0.00 | Totai GST\" | 6.76 | Rounding | ~0.0I | Total Sales (Inclusive of GST) | 101.75 | CASH | 101.75 | Chango | O.00 | TST SUMMARY | TaxCode | Amt (RM) | Iax/RM | SR | 96,00 | 6.76 | Total | 96.00 | 5.76 | GOODs SOLD ARE NOT RETURNABLE, | THANK YOU, | Qty:"
+}

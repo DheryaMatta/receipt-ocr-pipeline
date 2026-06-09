@@ -1,0 +1,34 @@
+{
+  "file": "X51005757286.jpg",
+  "overall_confidence": 0.9047,
+  "store_name": {
+    "value": "sh POWER HARDWARE",
+    "confidence": 0.8369,
+    "flagged": false
+  },
+  "date": {
+    "value": "10/40/2017",
+    "confidence": 0.9166,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "8.00",
+    "confidence": 0.9606,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "10/40/2017:12 PM",
+      "price": "4.22",
+      "confidence": 0.8166,
+      "flagged": false
+    },
+    {
+      "name": "SR-%",
+      "price": "6.00",
+      "confidence": 0.6424,
+      "flagged": true
+    }
+  ],
+  "raw_text": "31803039 | sh POWER HARDWARE | TRADING | 002458685-T | 13-1, Jalan PJU 5/10, | Dataran Sunway, Kota Damansara, | 47810, Petaling Jaya, Selangor | Tel:012-373 2096 | TAX INVOICE | GST | No: 000460664832 | Invoice No | o1-145995 | Date | 10/40/2017 4.22:12 PM | Descuption | Qty | Price | Amount | MAJESTA HSS | 4.00 | 8.uo SR+ | JOBBER DRILLS | 3,5MM | Sub Total: | 8.00 | Round Amt: | U.0Q | NET TOTAL | 8.00 | Cash Received | 8.,00 | GST Summary | Amount(RM; | Tax(RM) | SR-6.00% | 7.55 | 0.45 | 444 | Thank You; | Please Comxe Again: | Reg"
+}

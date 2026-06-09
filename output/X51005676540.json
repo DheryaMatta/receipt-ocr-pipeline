@@ -1,0 +1,28 @@
+{
+  "file": "X51005676540.jpg",
+  "overall_confidence": 0.7842,
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.89,
+    "flagged": false
+  },
+  "date": {
+    "value": "11/01/2018",
+    "confidence": 0.6627,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "116,28",
+    "confidence": 0.8,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "00",
+      "price": "11.42",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3 I8 01 017 | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290,JALAN AIR PANAS, | SETAPAK, | 53200, KUALA LUMPUR; | TEL | 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No | CSOOO12664 | Date: | 11/01/2018 | Cashier | USER | Time: | 11.4200 | Salesperson | Ref , | ttom | Qty | SiPrice | Amount | Tax | 1627 | 4.45 | 4.45 | SR | WALL SCRAPER 3\" | 2167 | 2 | 50.88 | 101 76 | SR | 4.5KG RENDEROC PLUG | 1735 | 10.07 | 10 07 | SR | 5\" SCRAPER (ADAMARK) | Total Qty' | 1 | 16.28 | Total Sales (Excluding GST) | 109.70 | Discount | O.00 | Total GST | 6.58 | Rounding | O0 | Total Sales (Inclusive of GST) | 116,28 | CASH | 116.28 | Change | 0.00 | GST SUMMARY | Iax Coge | Amt_(RM | Tax (RM | SR | 109.70 | 6.58 | Total | 109.70 | 6.58 | GOODS SOLD ARE NOT RETURNABLE, | THANK YOU"
+}

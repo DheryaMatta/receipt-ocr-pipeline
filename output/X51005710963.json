@@ -1,0 +1,28 @@
+{
+  "file": "X51005710963.jpg",
+  "overall_confidence": 0.4102,
+  "store_name": {
+    "value": "TS Tools BAJINANE",
+    "confidence": 0.0844,
+    "flagged": true
+  },
+  "date": {
+    "value": "21/03/2018",
+    "confidence": 0.583,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "13.40",
+    "confidence": 0.5633,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "Q0",
+      "price": "13.40",
+      "confidence": 0.6133,
+      "flagged": true
+    }
+  ],
+  "raw_text": "TS Tools BAJINANE | ICHFuT 5 EW | 1151414-P | 59 | JaLAN BANDAR SATV, | 'PUsat | BANDAR PUCHONG | 47160_ | PUCHONG | SELANGOR | TEL; 03-58790352 | GST No:  000761802752 | TaX INVOICE | RECEIPT # c5o0032256 DATE: 21/03/2018 | SALESPERSON | TIME: | 13.40:Q0 | CASHIER | 3 | USER | ITEH | QTy | U/P | AmQunt | (RH) | (RH) | 2017 | 7 . 00 | 7. 00 | SR: (UNIT) 2QHSAMURAI SPRAY PAINT | TOTAL    QUANTity | SUR-TOTAL | DISC | TAX | TOTAL | RoundiNG | 8 | CASH | CHANGE | gST SUMMARY | CODE | AQUNT | TaX/AMT | SR | 7 . QQ | 0.42 | TaX | TOTAL: | 0,42 | goodS SQLD ARE NQT RETURNABLE _ | THANK   YQW"
+}

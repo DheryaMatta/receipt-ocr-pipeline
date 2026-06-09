@@ -1,0 +1,34 @@
+{
+  "file": "X51005741929.jpg",
+  "overall_confidence": 0.41,
+  "store_name": {
+    "value": "Ho 13_",
+    "confidence": 0.4209,
+    "flagged": true
+  },
+  "date": {
+    "value": "15/01/2018",
+    "confidence": 0.596,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "950090.36",
+    "confidence": 0.213,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "535',668",
+      "price": "950090.36",
+      "confidence": 0.263,
+      "flagged": true
+    },
+    {
+      "name": "0)",
+      "price": "5,45",
+      "confidence": 0.6715,
+      "flagged": true
+    }
+  ],
+  "raw_text": "MyMydin Stbang Bestari 2300 _ | MY MYDIN SUN  BHD (257229-K) | Ho 13_ | 15_ | 17 & | 19 JJalan Nova | Q U5/0 , | Seksyen 'U5, Subang Bestari 40/0 Shah | Ia | Se Targor Darul | Ehsan | Tel; | 03-78322935 | GST  ID | 001400971264 | RECEIPT | FERMINAL | 1670 | INVOICE | Nu _ | 1670327566 | DHA fE | 15/01/2018 40:59: 13 | CASHIFR | Azhal | 9208374 | EVEREADY BA | S/H/0   Ie ! EFs; AVEA | 535',6950090.3668 | 7 | # 6,50 | 5,450) | [tem CQcint | Tata | 5,950 | Rourcling Adjus tient | 0 .00 | Tota) Afier Rounding | 5,,50 | CASFi | 1co . O0 | Shange CASH | 94.450 | 3S[ | Rate | Amt | Exc| GST (RM) | Tax(RI; ) | S = 6x | 5,19 | 0,31 | Pouits earned in this [raris. | Ret.eipt | No: 1670327556 | ?fmnt iate'. | 15201/2018 | I0:59:23 | Tlairk: | YCilt | Pleasa Cile Aya in"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "X51005568880.jpg",
+  "overall_confidence": 0.7128,
+  "store_name": {
+    "value": "MR . D.I.Y(m)sdN BHD",
+    "confidence": 0.2052,
+    "flagged": true
+  },
+  "date": {
+    "value": "5/40/160",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "34,10",
+    "confidence": 0.9331,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "RM",
+      "price": "34,10",
+      "confidence": 0.9831,
+      "flagged": false
+    }
+  ],
+  "raw_text": "MR . D.I.Y(m)sdN BHD | Co-REG:88067 1-0 | LoT | 1851-A | & | 1851-8 | JaLAN KPb | 6 | KAWASAn PERINDUSTRIAN BaLAKONG | 43300 | SERI | KEMBANGAN | SELANGOR | (GST | Id | No | :000306020352) | ENDAH PARADE) | \"TaX | INVOICE - | toiLeT  BRUSH 47-2311 | #S | Hdob-04-06 | 5/40/160 | 9067860 | 1 X | 2.70 | 2.70 | CEMENT | Kn BLK-2 | #8 | KF12 | 12/240 | 907 1872 | 1 X | 1.80 | 1.60 | HSS | TWIST DRILL 5,5+ | #S | Kh22 | 10/500 | 8909906163102 | 1 X | 3 ,30 | 3 ,30 | HSS | TWIST | DRILL | 6+ 1 | #S | KH12 | 10/500 | 6909906 163103 | 1 X | 3 , 30 | 3 ,30 | CURTAIN STRAPS | #S | Ck1I-22-31 | 10/400 | 8720019 | 2 X | 2.50 | 5,00 | Item(s) | 5 | Qty(s) | 6 | TOTAL | INCL , GSTe6x | RM | 15, 90 | CASH | RM | 50 , 00 | CHANGE | RM 34,10 | GST  Summary | Amt | RM ) | Tax( RM ) | GST SqbX | 15.00 | 0, 90 | 0-_= | 9-09-17 | 15 :39 SHO 1 | 2403 | T3 | Rooo 100808 | OPERATOR TSGC | KARKI | DAMMAR | BAHADUR | ExcHANGE ARE | ALLOWED WITHIN | day WITH RECEIPT | STRICTLY | No CASH REFUND _"
+}

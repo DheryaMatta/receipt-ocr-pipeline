@@ -1,0 +1,34 @@
+{
+  "file": "X51005568900.jpg",
+  "overall_confidence": 0.8271,
+  "store_name": {
+    "value": "MR .",
+    "confidence": 0.5287,
+    "flagged": true
+  },
+  "date": {
+    "value": "28-12-17",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "9,90",
+    "confidence": 0.9527,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "RM",
+      "price": "9,90",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "RM",
+      "price": "0.10",
+      "confidence": 0.7563,
+      "flagged": false
+    }
+  ],
+  "raw_text": "MR . | 0.I.Y _ | Son BHD | (CO,REG | :704427-T | LOT | 185 1-A | & | 185 1-8 _ | Jalan KPB | 6 | Kawasan PERINDUSTRIAN BaLaKONG | 43300 SERI | KEMBANGAN_ | SELANGOR | (GST | ID | No | :001092886528 ) | (CHERAS | LEISURE MALL) | ~TaX | INVOICE - | PADLOCK ST-P6150 5OMM | #S | 0z02 | 12/48 | 6942131561507 | 1 X | 9 , 90 | 9, 90 | Item(s) | Qty(s) | 1 | Tota) | Inc | | GST@6x | RM 9,90 | CASH | RM | 10 , 00 | CHANGE | RM 0.10 | GST  Summary | Amt ( RM) | Tax( RM ) | GST | S@6X | 9,34 | 0.56 | #- | T | 28-12-17 | 18:52 | SHO 1 | Zto9 | T1 | Ro00020832 | OPERATOR | TRAINEE | CASHIER | EXCHANGE | ARE | ALLOWED WITHIn | DaYS | WITH RECEIPT | STRICTLY | NO Cash REFUND"
+}

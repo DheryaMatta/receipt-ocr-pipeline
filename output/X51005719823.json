@@ -1,0 +1,21 @@
+{
+  "file": "X51005719823.jpg",
+  "overall_confidence": 0.7354,
+  "store_name": {
+    "value": "PHARMACY",
+    "confidence": 0.8471,
+    "flagged": false
+  },
+  "date": {
+    "value": "29/01/2018",
+    "confidence": 0.5461,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "44,94",
+    "confidence": 0.8129,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "SIMPLIFIED TAX INVOICE | AA | PHARMACY | 1188096-W | GSt NO: | 001930047488 | Nd, 47_ | Jalan | BUKIT' SRI BINTANG | KEFONG 52100 , KuaLa LUMPUR | TEL: 03-6263' 8480 FAX: 03-6263 8480 | Mna_ | CaSH | RECEIPT #: c5o0423688  DATE : 29/01/2018 | SALESPERSON | Cz | TIME: | 12:09:Q0 | CASHIER | C2 | ITEM | QTY | WP | AhounT | 930602 | 3 . Q0 | 12.00 2 | IBUPROFEN FILH COATED TAB | 9556492002837 | 3.00 | 12.00 2 | FEBRICOL | RX 10XI0'5 | 940152 | 3.49 | 20,94 5 | NOFLUX TABLET | TOTAL QUANTIty | 14 | Sub-ToTAL | 44,94 | DISC | 0 | GST | ToTAL | ROundiNG 46 . | 8 | MASTER | 48 | CHANGE | goodS SoLD_ARE  NOT  RETURNABLE , | ThAnK  YOU | S-STANdard RATED, Z-ZERO RATED | GST   SUNMARY | CQDE | ARQunt | Tax/AMT | SR | 20. 94 | 4.26 | ZRL | 24.00 | 0 ,00 | Tax ToTAL: | 1,26 | 3/36,"
+}

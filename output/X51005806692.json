@@ -1,0 +1,94 @@
+{
+  "file": "X51005806692.jpg",
+  "overall_confidence": 0.901,
+  "store_name": {
+    "value": "GREATZONE HOUSEHOLD CENTRE SDN BHD",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "18/02/2018",
+    "confidence": 0.9102,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "367.30",
+    "confidence": 0.7928,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "18/02/2018.59 PM",
+      "price": "06.08",
+      "confidence": 0.8102,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "3.30",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "3.60",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "2.50",
+      "confidence": 0.965,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "1.60",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "8.60",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "49.90",
+      "confidence": 0.7061,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "218.00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "1,00",
+      "confidence": 1.0,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "22.90",
+      "confidence": 0.9122,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "36,00",
+      "confidence": 0.9963,
+      "flagged": false
+    },
+    {
+      "name": "SR",
+      "price": "19.90",
+      "confidence": 0.7528,
+      "flagged": false
+    }
+  ],
+  "raw_text": "Tax Invoice | GREATZONE HOUSEHOLD CENTRE SDN BHD | (801049-U) | 60 & 62. Jalan Ciku; | 86000,KLUANG | GST | 001833082880 | Document No: | KLGO201130227 | Date | 18/02/2018 06.08.59 PM | Debtor | Member | Terminal | KLGO2O1 | Cashier | KLG2 | DESC | U, PRICE | Disc | AMOUNT TAX | QTY | RM | RM CODE | ZOOSHEET COMPACT SERVIETTES (NTE) | 1 PC | 3,30 | O.00 | 3.30 SR | 1.5\" RUBBER BAND | 1 Z00G | 3,60 | 0.00 | 3.60 SR | PP 3X5 04 | ZOOG | 2.50 | O.00 | 2.50 SR | 18MMX9OY OPP TAPE | 1 PC | 1,60 | 0.00 | 1.60 SR | 911 TAPE DISPENSER | 1PC | 8.60 | O.00 | 8.60 SR | PSI-890 PENSONIC DRY IRON WITH SPRAY | 1 PC | 49.90 | O.00 | 49.90 SR | AP-17 APRON PLAIN CLOTH | 20 PC | 10.90 | 0.00 | 218.00 SR | TALI UKURAN | 1 PC | 1.00 | 0,00 | 1,00 SR | CC-1OO 1OOPC CITE CANDLE | 1 PC | 22.90 | 0.00 | 22.90 SR | F1502 SCISSOR 08C (CH) (TLC) | 6 PC | 6.00 | 0.00 | 36,00 SR | 2KG HC KITCHEN SCALE | 1 PC | 19.90 | 0.00 | 19.90 SR | Sub Total (Exclusive | GST 6% | Service | 0,00 | Roundlng Adjustment | Rounded Total (RM); | 367.30 | Credlt Card | 367.30 | GST Summary | Amount(RM) | Tax(RM_ | SR | 6% | 346.51 | 20.79 | Reg: : | GST) | Charge"
+}

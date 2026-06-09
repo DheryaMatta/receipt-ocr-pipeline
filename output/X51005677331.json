@@ -1,0 +1,28 @@
+{
+  "file": "X51005677331.jpg",
+  "overall_confidence": 0.6874,
+  "store_name": {
+    "value": "2 | ? 0? 0(6",
+    "confidence": 0.2819,
+    "flagged": true
+  },
+  "date": {
+    "value": "03/02/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "60.95",
+    "confidence": 0.7804,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "1.49",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "2 | ? 0? 0(6 | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290,JALAN AIR PANAS, | SETAPAK, | 53200, KUALA LUMPUR; | TeL | 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No | CSOOO13118 | Date: | 03/02/2018 | Cashier | USER | Time. | 1 | 1.49.00 | Salesperson | Ref. | Item | Qty | SiPrice | Amount | 2786 | 4.77 | 9.54 | SR | 12m WIRE ROPE CLIP | 1471 | 4.77 | 4 77 | SR | 4\" X KINKI BRD 2 WAY SCREWDRIVER | 1943 | 23.32 | 46 64 | SR | HOES SET | Total | 60.95 | Total Sales (Excluding GST) | 57 50 | Discount | 0 00 | Total GST | 3 45 | Rounding | 00 | Total Sales (Inclusive of GST) | 60.95 | CASH | 60.95 | Change | 0.00 | GST SUMMARY | Iax Code | Amt (RN | IaxLRM | SR | 57 50 | 3.45 | Total | 57.50 | 3.45 | GOODS SOLD ARE NOT RETURNABLE, | THANK YOU | Tax | Qty:"
+}

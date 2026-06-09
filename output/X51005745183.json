@@ -1,0 +1,40 @@
+{
+  "file": "X51005745183.jpg",
+  "overall_confidence": 0.6936,
+  "store_name": {
+    "value": "BILLION SIX ENTERPRISE",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "22/02/2018",
+    "confidence": 0.967,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "664051,17",
+    "confidence": 0.1137,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "22/02/2018.46 AM",
+      "price": "7.41",
+      "confidence": 0.867,
+      "flagged": false
+    },
+    {
+      "name": "SR\"\"05206",
+      "price": "664051,17",
+      "confidence": 0.1637,
+      "flagged": true
+    },
+    {
+      "name": "GST @%.",
+      "price": "8,00",
+      "confidence": 0.4147,
+      "flagged": true
+    }
+  ],
+  "raw_text": "BILLION SIX ENTERPRISE | P) | NO 3 | JALAN TAMAN JASA 2; | SECTION U6, | 40150 SHAH ALAM; | Tel | 603-58856749 | GST | No: 000944312320 | Tax Involce | Invoice No | (- 170891 | Date | 22/02/2018 7.41.46 AM | Cashier | 123 | Deacription | Qty | Price | Amount | SR\"\"05664051,17206 | 11 | 5.80 | 63.80 | TG7 7\" HIPS PLATE (6OPCS) JP | Total | 63_ | Olscount: | 0d | Tabsfosa | GST @8,00%. | 03,00 | Mastor Card | 63.80 | 5148826201779121 | iST Summary | % | Amount(RM) | Tax(RM) | S.t | 6.00 | 80.10 | 3,0 1 | 62 | Barang yang sudah di beli, wang tidak dapat di | kembalikan | Pertukaran barang hanya boleh | dibual dalam 3 hari sahaja dengan resit: | Reg"
+}

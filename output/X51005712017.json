@@ -1,0 +1,28 @@
+{
+  "file": "X51005712017.jpg",
+  "overall_confidence": 0.7749,
+  "store_name": {
+    "value": "Gerbang Alaf Restaurants Sdn Bhd",
+    "confidence": 0.9812,
+    "flagged": false
+  },
+  "date": {
+    "value": "18/03/2018",
+    "confidence": 0.5587,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "39,47",
+    "confidence": 0.7848,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "Jalan SS21/400 Petal ing Jaya",
+      "price": "39,47",
+      "confidence": 0.8348,
+      "flagged": false
+    }
+  ],
+  "raw_text": "Gerbang Alaf Restaurants Sdn Bhd | (65351-M) | Llcensee of,McDonaId's | Leve] *6 _ | Bangunan' fH, Damansara Uptown3 | No,3 , | Jalan SS21/39,47400 Petal ing Jaya | Selangor | (GST  Id No: 000504664064) | McDonaId 's Rawang DT(#188) | Tel No_ | 03-6092-1968 | TAX INVOICE | MFY Side | Inv# 001881904580783 | ORD #70 ~REG #19-   18/03/2018 23:02: 16 | GTY ITEM | tOTAl | McChicken | 11.10 | Coke | L | Fries | 2 Sma] 1 Cone | 2.00 | Takelut Total | inc] GST) | 13 . 10 | Tota] Rounded | 13.10 | Cash Tendered | 20 , 00 | Change | 6.90 | TOTAL  INCLUDES 6x GST | 0.74 | Ink Ycu and PIease Come Again. | Guest Relat Ions Center | 1300-13-1300"
+}

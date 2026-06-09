@@ -1,0 +1,28 @@
+{
+  "file": "X51005676546.jpg",
+  "overall_confidence": 0.5257,
+  "store_name": {
+    "value": "01+",
+    "confidence": 0.5926,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "51.00",
+    "confidence": 0.9845,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "10",
+      "price": "51.00",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "31801 | 01+ | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290, JALAN AIR PANAS, | SETAPAK | 53200, KUALA LUMPUR; | TEL : 03-40210276 | GST ID : 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No. | CSO0012659 | Date; | 11001/2018 | Cashier | USER | Time: | 10 51.00 | Salesperson | Ref , | Item | Qty | SIPrice | Amount | Tax | 1512 | 2 | 10.60 | 21.20 | SR | 104 COTTON GLOVE (DOZEN) | Total Qly: | 2120 | Total Sales (Excluding GST) | 20.00 | Discount | 0.00 | Total GST | 1,20 | Rounding | 00 | Total Sales (Inclueive of GST) | 21.20 | CASH | 21.20 | Change | 0.00 | GST SUMMARY | Iax Code | Amt (RM | Iax(RM | SR | 20 | 1.20 | Total | 20.00 | .20_ | GOODS SOLD ARE NOT RETURNABLE, THANK YQU"
+}

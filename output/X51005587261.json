@@ -1,0 +1,34 @@
+{
+  "file": "X51005587261.jpg",
+  "overall_confidence": 0.6776,
+  "store_name": {
+    "value": "CHOP YEW LIAN",
+    "confidence": 0.9113,
+    "flagged": false
+  },
+  "date": {
+    "value": "23/03/17",
+    "confidence": 0.6358,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "14.08",
+    "confidence": 0.4858,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "% GST",
+      "price": "6,00",
+      "confidence": 0.8378,
+      "flagged": false
+    },
+    {
+      "name": "23/03/17 17542 01  8994",
+      "price": "14.08",
+      "confidence": 0.5358,
+      "flagged": true
+    }
+  ],
+  "raw_text": "CHOP YEW LIAN | Company_No | 000200101-A | LOT'PT 5121 | Per _ | Klang_ | Sek . | 27 | 40000 Shah-ATam, | Sel angor | Site | 1164 | Telephone | 03-51911239 | GST No | \"000840968144 | 773>77> | Pre-AuthorIsat/on | 8484< | Pre auth code A0141490249339 | 11.54 | Itre | # 01 | V-Power 97 | RM | 30 . 00 | A | 2,600 | RM | itre | Total | 30 . 00 | Cash | RM | 30 . Q0 | 6,00% GST | Total | Gross | RM | 3, | 88 | Shel | Loyalty Card | 6018840117325593 | Polnts Wi1I | be | awarded for ay eligible | purchases _ | your fuel | with pointsl | Cashler | Jamaluddin | This Is not | the fInal | flscal | recelpt | Date | Tlme | Num | POS CNo Shi ft | 23/03/17 14.08 17542 01  8994 | 160 | Diese] | 8 | Petro]_RON95 glven rel Ief | under  Sect Ion 56(3) (b) | GST | Act 2014 | Thank You and Please Come Agaln | Pump | Pay"
+}

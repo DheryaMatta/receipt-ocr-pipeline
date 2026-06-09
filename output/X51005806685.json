@@ -1,0 +1,28 @@
+{
+  "file": "X51005806685.jpg",
+  "overall_confidence": 0.7478,
+  "store_name": {
+    "value": "ADVANCO COMPANY",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "17/01/2018",
+    "confidence": 0.6677,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "50,00",
+    "confidence": 0.5758,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "17/01/2018.53",
+      "price": "8.08",
+      "confidence": 0.5677,
+      "flagged": true
+    }
+  ],
+  "raw_text": "ADVANCO COMPANY | Company | No. | 725186-V | NO 183, Jalan Wangsa Delima 12, | Wangsa Link, Wangsa Maju, | 53300 Kuala Lumpur | 03-41318972 | GST Reg : 001658445824 | TAXINVQICE | CB# | 389772 | 17/01/2018 8.08.53 | M# | M1 | 0 | Cashier | CIOQO - | Descripion | Price | Totai | CANON PG-47BK E4O0 BLACK FINE ( | SR | 27736 | 29.0C | 29.00 | Type_ | Total | 29.00 | RoundirgAdj | Total Inclusive GST: | 29.00 | CASH | 50,00 | Change | 21,00 | Gglsummary | Coue | Net Amt | GST | Total | SR' | 69 | 27.36 | 1.64 | 29.00 | Total | 27.36 | 1.64 | 29.00 | Thank you & Please come again. | Goods soid are not retumable for reflnd or | exchange | Reg: | Qty"
+}

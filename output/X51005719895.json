@@ -1,0 +1,52 @@
+{
+  "file": "X51005719895.jpg",
+  "overall_confidence": 0.3769,
+  "store_name": {
+    "value": "EwzN LaNE pHARMACY SIN BHD",
+    "confidence": 0.1184,
+    "flagged": true
+  },
+  "date": {
+    "value": "1/8/2018",
+    "confidence": 0.5812,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "42.41",
+    "confidence": 0.4312,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "1/8/2018 9: AM",
+      "price": "42.41",
+      "confidence": 0.4812,
+      "flagged": true
+    },
+    {
+      "name": "1.0 X",
+      "price": "6.00",
+      "confidence": 0.6047,
+      "flagged": true
+    },
+    {
+      "name": "2.0 X",
+      "price": "4,51",
+      "confidence": 0.3504,
+      "flagged": true
+    },
+    {
+      "name": "3+0 X",
+      "price": "3.00",
+      "confidence": 0.3774,
+      "flagged": true
+    },
+    {
+      "name": "4.0 X",
+      "price": "2.70",
+      "confidence": 0.8499,
+      "flagged": false
+    }
+  ],
+  "raw_text": "EwzN LaNE pHARMACY SIN BHD | 33 JLN BANCAU 1,KEFONG | 52100 NEFONG,KL | 12 | 8 | 62760693 | FAX | 62760693 | Rn | 8 | 631002-U | 6 * } 01888309248 | TaX INVDICE | Inv @ | X | 18-001641 | MTE | 1/8/2018 9:42.41 AM | J)laMK AHOXICAP sonhg CAFSU | 1.0 X 6.00 | 6.00 z | 210784K  MOFLuX TAb M1MG 10 | 2.0 X 4,51 | 9.01 * | 3)7557872102639 IFUFROFEN 40OHG 10 | 3+0 X 3.00 | 9.00 z | 419384472002837K  FEERICOL | ~RX 10 | 4.0 X 2.70 | 10.80 z | Rounding | -.01 | TOTAL | 34,80 | GST | 0.51 | PAYMENT | 4 | totaL FAYMENT | 34.8 | CHANGE | 0.d0 | MASTER | 34.00 | Rate % | TOTAL | GST | 0: 67 | 8.50 | 0.51 | 2 : @X | 25.80 | @oO | V MEI YEIN | Prev Ralance | { | 1955 | Points Earn | 8 | 34 (Complete) | FARIASI ALFHA.CoM | clods sold ARE NOT RETURNAELE | HIATSARP NO: 0103768122 | 1 Total Sales Inclusive GST @ 67 * | RARU,"
+}

@@ -1,0 +1,28 @@
+{
+  "file": "X51005568914.jpg",
+  "overall_confidence": 0.7458,
+  "store_name": {
+    "value": "IKANO HANDEL SDN BHD",
+    "confidence": 0.7773,
+    "flagged": false
+  },
+  "date": {
+    "value": "09/03/17",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "99.80",
+    "confidence": 0.46,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "SR 8",
+      "price": "90.00",
+      "confidence": 0.4785,
+      "flagged": true
+    }
+  ],
+  "raw_text": "IKANO HANDEL SDN BHD | (10746T7k) | IKEA | Cheras | No 24 Jalan Cochrane | Taman Maluri | 55100 KUALA L4MPUR | CST No_ | 0001151154944 | TKK IHUIUE | Slip: | OXOXYI 10140428 | Date: 09/03/17 | Ticez | 1;66 | Trans: 311140123 | Staff: | 96728 | Description | Asont TX | 30169728 BAGIS COAT-HANGER CH | 2 pC | 4,90 | 9,80 | SRM | 70350938  TEODORES CH | 90.00 SR 8 | Total,RM Including GST 6x | 99.8 | Rounding Adj | Tota |  Rounded | 99 | Kastercard | -99.80 | GST | SR | 6X | 99.80 | 5,64 | Ant _ | Exc] | GST | 94 , 16 | No | of  Items | ==== | Thank you, Please core again, | #T96200000 | 100o 140428+"
+}

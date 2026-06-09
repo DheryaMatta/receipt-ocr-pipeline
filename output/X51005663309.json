@@ -1,0 +1,21 @@
+{
+  "file": "X51005663309.jpg",
+  "overall_confidence": 0.6605,
+  "store_name": {
+    "value": "c $(| 3",
+    "confidence": 0.1053,
+    "flagged": true
+  },
+  "date": {
+    "value": "01/02/2018",
+    "confidence": 0.9513,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "5.30",
+    "confidence": 0.9248,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "c $(| 3 | KOH | SENG | HARDWARE | 1502665-F | No . 939 | BATV LIHA, | JALAN | 51200 KuALA | {POHapur , | TEL; 03-62504769 FAX: 03-62504769 | GST NO: 0d1117650944 | TAX INVOICE | CASH | RECEIPT #: | C500044964 DATE: | 01/02/2018 | CASHIER | 9 | USER | ITEM | UZP | AMQUNT | 3674 | 10 | 0,53 | 5.30 | 5 | SR:SUGA BAG | TQTAL QWANTITY | 10 | DISC | GST | RDUNDING | ERSFL | 2 | 2g | 8 | CHANGE | GST SUMMARY | CODE | AmQUNT | Tax/AMT | SR | 5.00 | J0 | TAX | TQTAL: | DooDS S0ld ARE NQT RETUPNABLE | TKANK | XQW | 3 | &"
+}

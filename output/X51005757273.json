@@ -1,0 +1,21 @@
+{
+  "file": "X51005757273.jpg",
+  "overall_confidence": 0.836,
+  "store_name": {
+    "value": "MR _",
+    "confidence": 0.51,
+    "flagged": true
+  },
+  "date": {
+    "value": "12-03-18",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "45.00",
+    "confidence": 0.9979,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "3i803033 | MR _ | 0 , I.Y _ | (KUCHAi | SDN | BHD | (CO | :750441-W ) | LoT | 1851-4 | & | 1851-B , JALAN KPB 6 , | KawASAN PERINDUSTRIAN BALAKONG | 43300   SERI | KEMBANGAN _ | SELANGOR | (GST | Id | No | :000473792512 ) | (STRAND | MALL KOTA | DAMANSARA ) | TAX | INVOICE | PYEDRAIN | CLOG | FREE | CLDRO2 | 1OOOML | #S | WaO5 | 12 | 95562680002 10 | 3 | X | 15.00 | 45 . 00 | Item(s) | 1 | aty(s) | 3 | TOTAL | IncL . | GST@6% | RM | 45.00 | CARD | RM | 45, 00 | GST  Summary | Amt ( RH) | Tax ( RM ) | GST  SQ6X | 42 ,45 | 2.55 | T- | 12-03-18 | 14:37 | SHO2 | BO | 1 | T1 | ROoo 183898 | OPERATOR   STMT | AZMIZAN | EXCHANGE | ARE | ALLOWED | WiThin | ( | DAYS | WIth RECEIPT | STRICTLY | nO | CASH REFUND_ | Reg"
+}

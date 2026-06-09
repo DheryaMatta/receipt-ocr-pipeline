@@ -1,0 +1,28 @@
+{
+  "file": "X51005675104.jpg",
+  "overall_confidence": 0.9629,
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "25/01/2018",
+    "confidence": 0.8886,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "190.80",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "14.29",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3 | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290,JALAN AIR PANAS, | SETAPAK | 53200, KUALA LUMPUR; | TEL : 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No, | CSO0O12944 | Date' | 25/01/2018 | Cashier | USER | Time' | 14.29.00 | Salesperson | Ref. | Item | SiPrice | Amount | Tax | 1007 | 63.60 | 190.80 | SR | 12MM 4/8B PLYWOOD | Totai | T90.80 | Total Sales (Excluding GST) | 180,00 | Discount | 0.00 | Total GST | 10.80 | Rounding | 0.00 | Total Sales (Inclueive of GST) | 190.80 | CAsH | 190.80 | Change | 0.00 | GST SUMMARY | Tax Code | Amt(RM | IaxARM | SR | 180.00 | 10 80 | Total | 180.00 | 10.80 | GOODS SOLD ARE NOT RETURNABLE, | THANK YOU | Qty | Qty:"
+}

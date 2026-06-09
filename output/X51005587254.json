@@ -1,0 +1,28 @@
+{
+  "file": "X51005587254.jpg",
+  "overall_confidence": 0.5951,
+  "store_name": {
+    "value": "MYOIN MART SRI MUDA `",
+    "confidence": 0.3711,
+    "flagged": true
+  },
+  "date": {
+    "value": "13/03/2017",
+    "confidence": 0.7354,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "512.18",
+    "confidence": 0.6789,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "03-059",
+      "price": "512.18",
+      "confidence": 0.7289,
+      "flagged": false
+    }
+  ],
+  "raw_text": "TRI SHAAS SDN BHD (728515-H) | MYOIN MART SRI MUDA ` | 4-20 , Jalan Ria 25/62 Taman Sri Muda | Seksyen 25_ | 40400 Shah | Alam Selangor | Tel | 03-51217970 _ | Fax | 03-512.18059 | GST  ID: = | {4000429166592 | RECEIPT | TerminaI : | 4818 | 5505p0S004 | \"rans # | '255018 | Date | 13/03/2017 03:00:42PM | Cashier | CHt10137 | MSM | Rohini | EVEREADY  BAJ H/D 1015 SH4 AA | EA | 3 | 8999002310564 | 2 | 2,50 | 5,0) | tem Count | 2 | Tota] | 5.00 | Rounding Adjustment | 0,03 | Total After Round | 5,00 | Cash | 10,0] | CHAnGE | 5.0) | GST Rate | Amt | Exc] GST (RM) | Tax(RH) | 6% | 4.72 | 0,28 | L | = | O% | 0. 00 | 0.00 | Points | jss | Join olr_Heriar | Programme todav! | HIILL | H | Hh | 6 6 0 550 5 00 18 8 086 8 2 5 5 6 { 8 | Print Date: 13/03/2017 03;00:44PM | Note; Any request for production of full | Tax invoice must be made within 3 months | fro the clate of purchase , | If the request | Is not Iade within the prescribed | t | HYDIN may based | on | its absolut? | discretion reject the request _ | Thank You ad Piease Come Again | ling | 6 | ime | frame"
+}

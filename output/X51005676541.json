@@ -1,0 +1,28 @@
+{
+  "file": "X51005676541.jpg",
+  "overall_confidence": 0.9172,
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.9468,
+    "flagged": false
+  },
+  "date": {
+    "value": "03/01/2018",
+    "confidence": 0.8201,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "94.87",
+    "confidence": 0.9848,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": ".00",
+      "price": "10.37",
+      "confidence": 1.0,
+      "flagged": false
+    }
+  ],
+  "raw_text": "3 | 18, '0 / 011 | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290,JALAN AIR PANAS, | SETAPAK, | 53200, KUALA LUMPUR. | TEL | 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No | CSOO012514 | Date: | 03/01/2018 | Cashier | USER | Time: | 10.37.00 | Salesperson | Ref. ; | ttem | SIPrice | Amount | Tax | 1938 | 6.89 | 13.78 | SR | 4\" ROLLER SET | 1618 | 40.28 | 40.28 | SR | 7LT | 5 EMULSION PAINT | 2430 | 18.02 | 36 04 | SR | CEMEIv / | sOKG) | 22.25 | 4.77 | 4 77 | SR | PLASTIC TRAP (L) | Tail | Qty: | 94.87 | Total 'ales (Excluding GST= | 89.50 | Discount | O.00 | Total GST | 5.37 | Rounding | 0.00 | Total Sale8 (Inclusive of GST) | 94.87 | CASH | 84.87 | Change | 0.00 | GST SUMMARY | Tax Code | AmL (RM) | Iax(RM | SR | 89.50 | 5.37 | Total | 89.50 | 5.37 | GOODS SOLD ARE NOT RETURNABLE , THANK YOU. | Qty | Ti"
+}

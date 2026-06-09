@@ -1,0 +1,28 @@
+{
+  "file": "X51005675914.jpg",
+  "overall_confidence": 0.4738,
+  "store_name": {
+    "value": "BEYOND BROTHERS HARDWARE",
+    "confidence": 0.9306,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "70.00",
+    "confidence": 0.4907,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": ".00)",
+      "price": "16.43",
+      "confidence": 0.5072,
+      "flagged": true
+    }
+  ],
+  "raw_text": "BEYOND BROTHERS HARDWARE | {872981-V) | LoT 1-0-2,JLN 1/0, | DIAMOND SQUARE, | OFF JLN GOMBAK | 6*000 KUALA LUmfur | TEL . 03-40211233 | FAX . (13-40223233 | IVAN_KONGAZ@HOTMAIL COM | GST ID ' 001921974272 | TAX IVQICE | Doc No. | (500059502 | Cate | 101*/2017 | Castier | LISIR | Tinie: | 16.43.00) | Salesperson | FRexf. | (GST) | (GsT) | Item | SiPrice | SiPrice | Amouni | Tax | 1765 | 5 00 | 5,30 | 5i,3C' | SR | PENTENS FUTTY FILLER 500G | 1914 | 2.00 | 2,12 | 217 | SR | PAPAN CAT | 3801 | 8.00 | 0.48 | A4\u20ac | SR | TUPAI ROLLER 7\" ,SET) | 4184 | 37 00 | 39 2 2 | 39 2; | SR | MAXILITE 7L 14134 | 4630 | 8 OQ | 1.ij | & 48 | SR | ARRCW TaliTaPi; | Sk (OFFfk | 4485 | 4 OJu | 4 M | 4,24 | SR | SCAFPER BIASA 3 | Tolai Qy. | 87 .84 | Tatal Sah:s | e ch nly } ;T) | 64.J(1 | Discouril | 0O( | Tolal (ST | 3.84 | Rounding | 0.01 | Total Salee (Inclusive 0 GST) | 67.85; | CASH | 70.00 | 2,14; | GST SUMMAR, | Iax Code | Ant (RM) | Ier (RM | SR | 64.00 | 3 84 | Tolail | 64.00 | 3.84 | 3 | GOODS SOLD ARE NOi | RETUIRNABLE , THIANK  YOIJ. | Change"
+}

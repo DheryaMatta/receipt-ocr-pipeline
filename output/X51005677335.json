@@ -1,0 +1,21 @@
+{
+  "file": "X51005677335.jpg",
+  "overall_confidence": 0.7485,
+  "store_name": {
+    "value": "3 | 8 ( ),01.6",
+    "confidence": 0.2541,
+    "flagged": true
+  },
+  "date": {
+    "value": "24/01/2018",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "1050.00",
+    "confidence": 0.9913,
+    "flagged": false
+  },
+  "items": [],
+  "raw_text": "3 | 8 ( ),01.6 | SYARIKAT PERNIAGAAN GIN KEE | (81109-A) | NO 290, JALAN AIR PANAS, | SETAPAK | 53200, KUALA LUMPUR. | TEL | 03-40210276 | GST ID | 000750673920 | SIMPLIFIED TAX INVOICE | CASH | Doc No | CSO0012922 | Date: | 24/01/2018 | Cashier | USER | Time: | 1050.00 | Salesperson | Ref. | Item | SiPrice | Amount | Tax | 1700 | 6.36 | 38.16 | SR | PASIR HALUS ,1/i3, | 2430 | 2 | 18.02 | 36.04 | SR | CEMENT (S0KG) | Total | 74.20 | Tolal Sales (Excluding GST) | 70 00 | Discount | 0.00 | Total GST | 4.20 | Rounding | 0.00 | Total Sales (Inclueive of GST) | 74.20 | CASH | 74.20 | Change | 0.00 | GST SUMMARY | Iax Code | Amt (RM | Iax (RM) | SR | 70.00 | 4.20 | Total | 70.00 | 4.20 | GOODS SOLD ARE NOT RETURNABLE , THiANK YOU | Qty | Qty"
+}

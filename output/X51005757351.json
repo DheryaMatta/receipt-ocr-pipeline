@@ -1,0 +1,28 @@
+{
+  "file": "X51005757351.jpg",
+  "overall_confidence": 0.7693,
+  "store_name": {
+    "value": "'0zOS4",
+    "confidence": 0.3985,
+    "flagged": true
+  },
+  "date": {
+    "value": "24-03-18",
+    "confidence": 0.9453,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "14.90",
+    "confidence": 0.9642,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "RM",
+      "price": "5.10",
+      "confidence": 0.8088,
+      "flagged": false
+    }
+  ],
+  "raw_text": "'0zOS4 | MR | D.I.Y. | (M) | SDN | BHD | (CO.REG | :86067 1-0) | LoT | 1851-4 | & | 1851-B | JalAN KPB | Kawasan PERINDUSTRIAN BALAKONG | 43300  SERI | KEMBANGAN | SELANGOR | (GST | Id | No | :000306020352 ) | (IOI PUChonG) | TaX | InVOIcE | MULTIPURPOSE BROOM 737P | W/4FT | #S | wa16 | 24 | 9555221300282 | 2 X | 6 , 50 | 13 . 00 | HOSE | PUHP | C8835 1 # | #S | KE23-33-53 | 12/120 | 9074333 | 1 X | 1.90 | 1.90 | Item(s) | 2 | Qty(s) | 3 | Total | Inc1 _ | GST26X | RM | 14.90 | CASH | RM | 20 , 00 | CHANGE | RM 5.10 | GST | @6X | included | in total | RM | 0.84 | T_ | * | 24-03-18 | 18 : 02 SHO 1  2J86 | T1 | ROoo 1 12043 | OPERATOR | TRAINEE | CASHIER | EXCHANGE | ARE ALLOWED WITHIN | DAY WITH RECEIPT | STRICTLY | NO | CASH REFUND , | 318"
+}

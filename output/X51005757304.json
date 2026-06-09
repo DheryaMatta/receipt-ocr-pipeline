@@ -1,0 +1,46 @@
+{
+  "file": "X51005757304.jpg",
+  "overall_confidence": 0.7096,
+  "store_name": {
+    "value": "DAISO  JAPAN",
+    "confidence": 0.6776,
+    "flagged": true
+  },
+  "date": {
+    "value": "20/03/2018",
+    "confidence": 0.545,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "35,40",
+    "confidence": 0.9062,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "SR",
+      "price": "17,70",
+      "confidence": 0.5818,
+      "flagged": true
+    },
+    {
+      "name": "SR",
+      "price": "17,70",
+      "confidence": 0.6056,
+      "flagged": true
+    },
+    {
+      "name": "RH",
+      "price": "35,40",
+      "confidence": 0.9562,
+      "flagged": false
+    },
+    {
+      "name": "(0%)",
+      "price": "6.00",
+      "confidence": 0.5608,
+      "flagged": true
+    }
+  ],
+  "raw_text": "#000Q02  BAIFU (M) Sdn 'Bhd | COMPANY NO(8r4198-X) | DAISO  JAPAN | IOI MALL | PHONE  03-80763806 | GST   ID | 001389649920 | WELCOHE | TAX INVOICE | 20/03/2018 7 :O7pm RCPT NO . 18252 | REG:01  CSH:00000008 | 4997642045475 | Plastic spoons 8pcs | 5,90 | X | 3 | 17,70 SR | 4997642045432 | Plastic forks {pcs | 5,90 | X | 3 | 17,70 SR | SUB   TOTAL (INCL . GST) | 35 , 40 | TOTal | RH 35,40 | CASH | 50 , 00 | CHHHGE | 14,60 | 4 ITEHS SOLD | 6 | Tax Code | Amt (RM) | GST (RH) | GST | (6.000%) | 33. 40 | 2.00 | THANK   YOU~ | ~PLEASE COME AGAIN | 31202044"
+}

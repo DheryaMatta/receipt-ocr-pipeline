@@ -1,0 +1,28 @@
+{
+  "file": "X51005757292.jpg",
+  "overall_confidence": 0.9118,
+  "store_name": {
+    "value": "MR_",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "date": {
+    "value": "18-03-18",
+    "confidence": 1.0,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "6.60",
+    "confidence": 0.7354,
+    "flagged": false
+  },
+  "items": [
+    {
+      "name": "RH",
+      "price": "0.37",
+      "confidence": 0.5063,
+      "flagged": true
+    }
+  ],
+  "raw_text": "31 | 80304/ | MR_ | D.1.Y. | (M) | SDN | BHD | (CO ,REG | 86067 1-D ) | Lot | 1851-4 | & | 1851-8 | JaLAN | KPB | 6 , | KawasAN PERI NDUSTRIAN | BALAKONG | 43300  SERI | KEMBANGAH_ | SELANGOR | (GST | Id | Mo | :000306020352 ) | (ioi PUCHONg ) | ~Tax | INVOICE | PP | WATER | FTLTER | CARTRIOGE | INdOOR | 1S | +S | WA38 | 100 | 9690059 | 2 X | 3 , 30 | 6.60 | Item(s) | Qty(s) | 2 | Tota] | Inc] _ | GST@6% | RM &.60 | CaSH | RM 5@,00 | CHANGE | RH 4*,40 | GST  Q6x | included | in | tota1 | RH 0.37 | * | $ | 18-03-18 | 12:09 SHO 1 | 2J86 | T3 Ru0006(580 | OPERATOR   TRAINEE | CASHIER | EXCHANGE | ARE | ALLOHED | HiTHiN | ( | Day WITH RECEIPT _ | STRICTLY | NO | CASH REFUNO _"
+}

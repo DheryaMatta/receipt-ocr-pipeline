@@ -1,0 +1,28 @@
+{
+  "file": "X51005719904.jpg",
+  "overall_confidence": 0.5992,
+  "store_name": {
+    "value": "Yem Fresh",
+    "confidence": 0.7439,
+    "flagged": false
+  },
+  "date": {
+    "value": "2010-03-18",
+    "confidence": 0.6019,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "13.21",
+    "confidence": 0.4519,
+    "flagged": true
+  },
+  "items": [
+    {
+      "name": "001-2010-03-18:02",
+      "price": "13.21",
+      "confidence": 0.5019,
+      "flagged": true
+    }
+  ],
+  "raw_text": "Yem Fresh | No,145G , Jalar Rimbunan Raya | 1 | Laman Rimbunan Keporig, | 52100 Kua a Lumpur | Tel : (603) 6243 5520 | GST   LD-001817907200 | EI) No_ | 001-3246 | Dine In | Cate; 2018-03-I8 13:18; 48 | RC5 Uyster Mee | Rng. 90 | :Take Away | AO7 BlackSugar Ice | RH? . 50 | Fresh Mi lk | :Pear| | :Herb.J | RM3 . 0O | ;Take | S02 Pudding Soybear | RHB . 90 | Take Away | Gi ana Tata | | R82g , 30 | == | ZZZZ855 | (Bi / 1 Inclusive ot 6x GST | RMI ,66 ) | Cash | RM3O , 30 | Change | PM} , 00 | Thank   You . | Please visit US at: | Facebaok : ~Yam Fresh | S | Wifi SSID: yamfresh | Wifi Pasword: buyadr inkfirst | 001-2010-03-18 13.21:02 | Rainny | 00|-3246 [|] | Away"
+}
